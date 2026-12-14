@@ -27,4 +27,4 @@ jobs:
       - name: Build the Apps Script bundle
         run: npm run build
       - name: Bundle syntax
-        run: cp dist/Code.gs dist/Code.check.js && node --check dist/Code.check.js
+        run: cp dist/Code.gs dist/Code.check.cjs && node --check dist/Code.check.cjs
