@@ -1,1 +1,30 @@
-bmFtZTogQ0kKCm9uOgogIHB1c2g6CiAgICBicmFuY2hlczogW21haW5dCiAgcHVsbF9yZXF1ZXN0OgoKam9iczoKICBjaGVjazoKICAgIHJ1bnMtb246IHVidW50dS1sYXRlc3QKICAgIHN0ZXBzOgogICAgICAtIHVzZXM6IGFjdGlvbnMvY2hlY2tvdXRAdjQKICAgICAgLSB1c2VzOiBhY3Rpb25zL3NldHVwLW5vZGVAdjQKICAgICAgICB3aXRoOgogICAgICAgICAgbm9kZS12ZXJzaW9uOiAyMgogICAgICAgICAgY2FjaGU6IG5wbQogICAgICAtIHJ1bjogbnBtIGNpCiAgICAgIC0gbmFtZTogTGludAogICAgICAgIHJ1bjogbnBtIHJ1biBsaW50CiAgICAgIC0gbmFtZTogTm8gcmVhbCBkYXRhIGluIHRoZSByZXBvCiAgICAgICAgcnVuOiBucG0gcnVuIHZlcmlmeTpkYXRhCiAgICAgIC0gbmFtZTogTW9kdWxlIHJ1bGVzCiAgICAgICAgcnVuOiBucG0gcnVuIHZlcmlmeTptb2R1bGVzCiAgICAgIC0gbmFtZTogVGVzdHMKICAgICAgICBydW46IG5wbSB0ZXN0CiAgICAgIC0gbmFtZTogQnVpbGQgdGhlIEFwcHMgU2NyaXB0IGJ1bmRsZQogICAgICAgIHJ1bjogbnBtIHJ1biBidWlsZAogICAgICAtIG5hbWU6IEJ1bmRsZSBzeW50YXgKICAgICAgICBydW46IGNwIGRpc3QvQ29kZS5ncyBkaXN0L0NvZGUuY2hlY2suanMgJiYgbm9kZSAtLWNoZWNrIGRpc3QvQ29kZS5jaGVjay5qcwo=
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Lint
+        run: npm run lint
+      - name: No real data in the repo
+        run: npm run verify:data
+      - name: Module rules
+        run: npm run verify:modules
+      - name: Tests
+        run: npm test
+      - name: Build the Apps Script bundle
+        run: npm run build
+      - name: Bundle syntax
+        run: cp dist/Code.gs dist/Code.check.js && node --check dist/Code.check.js
