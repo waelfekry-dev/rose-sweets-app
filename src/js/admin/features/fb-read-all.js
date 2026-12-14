@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2ZiLXJlYWQtYWxsJywgZnVuY3Rpb24gKCkgewoKYXN5bmMgZnVuY3Rpb24gZmJSZWFkQWxsKCl7aWYoIUZCTC5sZW5ndGgpcmV0dXJuO3ZhciBpZHM9RkJMLmZpbHRlcihmdW5jdGlvbih4KXtyZXR1cm4gIXgucn0pLm1hcChmdW5jdGlvbih4KXtyZXR1cm4geC5pZH0pO2lmKCFpZHMubGVuZ3RoKXJldHVybjt2YXIgcj1hd2FpdCBhcGlQb3N0KHthY3Rpb246J2Zic2V0Jyx0b2tlbjp0b2soKSxvcDoncmVhZCcsaWRzOmlkc30pO2lmKHImJnIub2spe0ZCTD1BcnJheS5pc0FycmF5KHIuaXRlbXMpP3IuaXRlbXM6RkJMO2ZiRHJhdygpfWVsc2V7dmFyIG09JCgnZmJfbXNnJyk7aWYobSltLnRleHRDb250ZW50PSfZhdmC2K/YsdmG2KfYtCDZhti52YTZkdmF2YfYpy4nfX0KcmV0dXJuIFtmYlJlYWRBbGxdOwp9KTsK
+RoseApp.module('admin/fb-read-all', function () {
+
+async function fbReadAll(){if(!FBL.length)return;var ids=FBL.filter(function(x){return !x.r}).map(function(x){return x.id});if(!ids.length)return;var r=await apiPost({action:'fbset',token:tok(),op:'read',ids:ids});if(r&&r.ok){FBL=Array.isArray(r.items)?r.items:FBL;fbDraw()}else{var m=$('fb_msg');if(m)m.textContent='مقدرناش نعلّمها.'}}
+return [fbReadAll];
+});

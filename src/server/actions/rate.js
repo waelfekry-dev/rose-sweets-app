@@ -1,1 +1,7 @@
-LyoqCiAqIEFjdGlvbiBgcmF0ZWAuCiAqIFJvdXRlcjogc3JjL3NlcnZlci83NS1hcGktcG9zdC5qcyAoZGlzcGF0Y2ggdGFibGUpLgogKi8KZnVuY3Rpb24gYWN0X3JhdGUoYiwgc2MsIGluZm8pIHsKcmV0dXJuIGpzb25fKHJhdGVfKGIpKTsKfQo=
+/**
+ * Action `rate`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_rate(b, sc, info) {
+return json_(rate_(b));
+}

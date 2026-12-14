@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2Jpby1kaXNhYmxlJywgZnVuY3Rpb24gKCkgewoKYXN5bmMgZnVuY3Rpb24gYmlvRGlzYWJsZSgpe2F3YWl0IGJpb0NhbGwoJ2Jpb09mZicpO2lmKHRvaygpJiYhTFMuZ2V0KCdzd2VldHNfdG9rJykpTFMuc2V0KCdzd2VldHNfdG9rJyx0b2soKSk7YmlvUmVuZGVyKCl9CnJldHVybiBbYmlvRGlzYWJsZV07Cn0pOwo=
+RoseApp.module('admin/bio-disable', function () {
+
+async function bioDisable(){await bioCall('bioOff');if(tok()&&!LS.get('sweets_tok'))LS.set('sweets_tok',tok());bioRender()}
+return [bioDisable];
+});

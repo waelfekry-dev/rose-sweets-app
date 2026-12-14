@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2EtcmVzZW5kJywgZnVuY3Rpb24gKCkgewoKYXN5bmMgZnVuY3Rpb24gYVJlc2VuZCgpe2NvbnN0IHB3PSQoJ3JfcHcnKS52YWx1ZTtpZighcHcpeyQoJ3JfZXJyJykudGV4dENvbnRlbnQ9J9in2YPYqtioINmD2YTZhdipINin2YTYs9ixINin2YTZhNmKINin2K7Yqtix2KrZh9inICjYp9ix2KzYuSDZhNmE2K7Yt9mI2Kkg2KfZhNij2YjZhNmJINmE2Ygg2YTYstmFKSc7cmV0dXJufWNvbnN0IHI9YXdhaXQgYXBpUG9zdCh7YWN0aW9uOidhY2N0cmVzZW5kJyxlbWFpbDokKCdyX2VtJykudmFsdWUudHJpbSgpLHBhc3N3b3JkOnB3fSk7JCgncl9lcnInKS5zdHlsZS5jb2xvcj1yJiZyLm9rPycjMDcwJzonI2EwMCc7JCgncl9lcnInKS50ZXh0Q29udGVudD1yJiZyLm9rPyfYqNi52KrZhtinINmD2YjYryDYrNiv2YrYryc6YWVycihyKX0KcmV0dXJuIFthUmVzZW5kXTsKfSk7Cg==
+RoseApp.module('admin/a-resend', function () {
+
+async function aResend(){const pw=$('r_pw').value;if(!pw){$('r_err').textContent='اكتب كلمة السر اللي اخترتها (ارجع للخطوة الأولى لو لزم)';return}const r=await apiPost({action:'acctresend',email:$('r_em').value.trim(),password:pw});$('r_err').style.color=r&&r.ok?'#070':'#a00';$('r_err').textContent=r&&r.ok?'بعتنا كود جديد':aerr(r)}
+return [aResend];
+});

@@ -1,1 +1,23 @@
-LyoqCiAqIEFjdGlvbiBgbG9naW5gLgogKiBSb3V0ZXI6IHNyYy9zZXJ2ZXIvNzUtYXBpLXBvc3QuanMgKGRpc3BhdGNoIHRhYmxlKS4KICovCmZ1bmN0aW9uIGFjdF9sb2dpbihiLCBzYywgaW5mbykgewp2YXIgcHcwID0gZ2V0SnNvbl8oJ1BXJywgbnVsbCksIGxnMCA9IGdldEpzb25fKCdMRycsIHtmOiAwLCB0OiAwLCB1OiAwfSksIG5sID0gbm93XygpOwogICAgICBpZiAoIXB3MCkgcmV0dXJuIGpzb25fKHtvazogZmFsc2UsIGVycm9yOiAnbm9wdyd9KTsKICAgICAgaWYgKGxnMC51ID4gbmwpIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ3dhaXQnLCByZXRyeTogTWF0aC5jZWlsKChsZzAudSAtIG5sKSAvIDEwMDApfSk7CiAgICAgIGlmICh0eXBlb2YgYi5wYXNzd29yZCAhPT0gJ3N0cmluZycgfHwgYi5wYXNzd29yZC5sZW5ndGggPCAxIHx8IGIucGFzc3dvcmQubGVuZ3RoID4gMjAwKSByZXR1cm4ganNvbl8oe29rOiBmYWxzZSwgZXJyb3I6ICdwdyd9KTsKICAgICAgaWYgKG5sIC0gKGxnMC50IHx8IDApID4gMzYwMDAwMCkgbGcwLmYgPSAwOwogICAgICBpZiAoIXB3T2tfKGIucGFzc3dvcmQsIHB3MCkpIHsKICAgICAgICBsZzAuZiA9IChsZzAuZiB8fCAwKSArIDE7IGxnMC50ID0gbmw7IGxnMC51ID0gbmwgKyBNYXRoLm1pbigzMDAwMDAsIDUwMDAgKiBNYXRoLnBvdygyLCBsZzAuZiAtIDEpKTsKICAgICAgICBzZXRKc29uXygnTEcnLCBsZzApOwogICAgICAgIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ3B3J30pOwogICAgICB9CiAgICAgIHZhciBvdzAgPSBnZXRKc29uXygnT1dOJywge30pOwogICAgICBpZiAob3cwLmVtYWlsICYmIG93MC5lbSAmJiBkdE9rXyhiLmR0KSkgeyBwcm9wc18oKS5kZWxldGVQcm9wZXJ0eSgnTEcnKTsgcmV0dXJuIGpzb25fKGlzc3VlVG9rZW5fKCcnKSk7IH0KICAgICAgaWYgKCFvdzAuZW1haWwgfHwgIW93MC5lbSkgeyBwcm9wc18oKS5kZWxldGVQcm9wZXJ0eSgnTEcnKTsgcmV0dXJuIGpzb25fKGlzc3VlVG9rZW5fKCcnKSk7IH0KICAgICAgdmFyIGxjMCA9IG1haWxDb2RlXygpOwogICAgICBpZiAoIXNlbmRDb2RlXygn2KfZhNmF2K/ZitixJywgb3cwLmVtYWlsLCAndicsIGxjMCkpIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogTUFJTFdIWSB8fCAnbWFpbCd9KTsKICAgICAgc2V0SnNvbl8oJ0xPR0lOUEVORCcsIHtjdjogbmV3Q2RfKCd2JywgbGMwLCBvdzAuZW1haWwpfSk7CiAgICAgIHJldHVybiBqc29uXyh7b2s6IHRydWUsIHBlbmRpbmc6IHRydWV9KTsKfQo=
+/**
+ * Action `login`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_login(b, sc, info) {
+var pw0 = getJson_('PW', null), lg0 = getJson_('LG', {f: 0, t: 0, u: 0}), nl = now_();
+      if (!pw0) return json_({ok: false, error: 'nopw'});
+      if (lg0.u > nl) return json_({ok: false, error: 'wait', retry: Math.ceil((lg0.u - nl) / 1000)});
+      if (typeof b.password !== 'string' || b.password.length < 1 || b.password.length > 200) return json_({ok: false, error: 'pw'});
+      if (nl - (lg0.t || 0) > 3600000) lg0.f = 0;
+      if (!pwOk_(b.password, pw0)) {
+        lg0.f = (lg0.f || 0) + 1; lg0.t = nl; lg0.u = nl + Math.min(300000, 5000 * Math.pow(2, lg0.f - 1));
+        setJson_('LG', lg0);
+        return json_({ok: false, error: 'pw'});
+      }
+      var ow0 = getJson_('OWN', {});
+      if (ow0.email && ow0.em && dtOk_(b.dt)) { props_().deleteProperty('LG'); return json_(issueToken_('')); }
+      if (!ow0.email || !ow0.em) { props_().deleteProperty('LG'); return json_(issueToken_('')); }
+      var lc0 = mailCode_();
+      if (!sendCode_('المدير', ow0.email, 'v', lc0)) return json_({ok: false, error: MAILWHY || 'mail'});
+      setJson_('LOGINPEND', {cv: newCd_('v', lc0, ow0.email)});
+      return json_({ok: true, pending: true});
+}

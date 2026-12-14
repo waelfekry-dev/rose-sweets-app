@@ -1,1 +1,7 @@
-LyoqCiAqIEFjdGlvbiBgb3JkZXJzYC4KICogUm91dGVyOiBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzIChkaXNwYXRjaCB0YWJsZSkuCiAqLwpmdW5jdGlvbiBhY3Rfb3JkZXJzKGIsIHNjLCBpbmZvKSB7CnJldHVybiBqc29uXyh7b2s6IHRydWUsIG9yZGVyczogc3dlZXBEb25lXygpLm1hcChmdW5jdGlvbiAoeCkgeyB2YXIgeSA9IHt9OyBmb3IgKHZhciBrIGluIHgpIHsgaWYgKGsgIT09ICdzaCcgJiYgayAhPT0gJ2xoJyAmJiBrICE9PSAnZnQnKSB5W2tdID0geFtrXTsgfSByZXR1cm4geTsgfSksIGtlZXBEYXlzOiA3fSk7Cn0K
+/**
+ * Action `orders`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_orders(b, sc, info) {
+return json_({ok: true, orders: sweepDone_().map(function (x) { var y = {}; for (var k in x) { if (k !== 'sh' && k !== 'lh' && k !== 'ft') y[k] = x[k]; } return y; }), keepDays: 7});
+}

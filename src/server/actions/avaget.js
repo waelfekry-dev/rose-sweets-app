@@ -1,1 +1,9 @@
-LyoqCiAqIEFjdGlvbiBgYXZhZ2V0YC4KICogUm91dGVyOiBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzIChkaXNwYXRjaCB0YWJsZSkuCiAqLwpmdW5jdGlvbiBhY3RfYXZhZ2V0KGIsIHNjLCBpbmZvKSB7CnZhciBhdnBoMiA9IG5vcm1QaG9uZV8oYi5waCkgfHwgJyc7CiAgICAgIHZhciBhdm0yID0gZ2V0SnNvbl8oJ0FWQVMnLCB7fSk7IGlmICghYXZtMiB8fCB0eXBlb2YgYXZtMiAhPT0gJ29iamVjdCcpIGF2bTIgPSB7fTsKICAgICAgcmV0dXJuIGpzb25fKHtvazogdHJ1ZSwgaW1nOiBTdHJpbmcoYXZtMlthdnBoMl0gfHwgJycpfSk7Cn0K
+/**
+ * Action `avaget`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_avaget(b, sc, info) {
+var avph2 = normPhone_(b.ph) || '';
+      var avm2 = getJson_('AVAS', {}); if (!avm2 || typeof avm2 !== 'object') avm2 = {};
+      return json_({ok: true, img: String(avm2[avph2] || '')});
+}

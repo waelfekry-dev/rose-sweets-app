@@ -1,1 +1,4 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2FkLW5ldycsIGZ1bmN0aW9uICgpIHsKIGZ1bmN0aW9uIGFkTmV3KCl7YWRSZXNldCgpO0FELms9J2EnO2lmKCQoJ2FkX2snKSkkKCdhZF9rJykudmFsdWU9J2EnO3ZhciBtPSQoJ2FkX21zZycpO2lmKG0pe20uc3R5bGUuY29sb3I9JyMwYTcnO20udGV4dENvbnRlbnQ9J9il2LnZhNin2YYg2KzYr9mK2K8g4oCUINin2YPYqtioINin2YTYqtmB2KfYtdmK2YQg2YjYp9it2YHYuC4nfXRyeXt3aW5kb3cuc2Nyb2xsVG8oMCwwKX1jYXRjaChlKXt9fQpyZXR1cm4gW2FkTmV3XTsKfSk7Cg==
+RoseApp.module('admin/ad-new', function () {
+ function adNew(){adReset();AD.k='a';if($('ad_k'))$('ad_k').value='a';var m=$('ad_msg');if(m){m.style.color='#0a7';m.textContent='إعلان جديد — اكتب التفاصيل واحفظ.'}try{window.scrollTo(0,0)}catch(e){}}
+return [adNew];
+});

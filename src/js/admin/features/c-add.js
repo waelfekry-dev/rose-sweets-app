@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2MtYWRkJywgZnVuY3Rpb24gKCkgewoKYXN5bmMgZnVuY3Rpb24gY0FkZCgpe3RyeXthd2FpdCBjQWRkMCgpfWNhdGNoKGUpe3ZhciB4PSQoJ2NfZXJyJyk7aWYoeCl4LnRleHRDb250ZW50PSfYrdi12YQg2K7Yt9ij2Iwg2KzYsdmR2Kgg2KrYp9mG2YogW2pzOiAnK1N0cmluZyhlJiZlLm1lc3NhZ2V8fGUpLnNsaWNlKDAsNjApKyddIHIxNyd9fQpyZXR1cm4gW2NBZGRdOwp9KTsK
+RoseApp.module('admin/c-add', function () {
+
+async function cAdd(){try{await cAdd0()}catch(e){var x=$('c_err');if(x)x.textContent='حصل خطأ، جرّب تاني [js: '+String(e&&e.message||e).slice(0,60)+'] r17'}}
+return [cAdd];
+});

@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvYWMtYWRkcicsIGZ1bmN0aW9uICgpIHsKCmZ1bmN0aW9uIGFjQWRkcigpe3ZhciBtPSQoJ2FjbScpLGk9JCgnYWNfYScpLHY9aS52YWx1ZS50cmltKCkuc2xpY2UoMCwxNTApO20uc3R5bGUuY29sb3I9Jyc7aWYoIXYpe20uc3R5bGUuY29sb3I9JyNhMDAnO20udGV4dENvbnRlbnQ9J9in2YPYqtioINin2YTYudmG2YjYp9mGINin2YTYo9mI2YQuJztyZXR1cm59dmFyIGc9YWNjR2V0KCk7aWYoZy5hLmxlbmd0aD49NSl7bS5zdHlsZS5jb2xvcj0nI2EwMCc7bS50ZXh0Q29udGVudD0n2KfZhNit2K8g2KfZhNij2YLYtdmJIDUg2LnZhtin2YjZitmGLiDYp9it2LDZgSDZiNin2K3YryDYp9mE2KPZiNmELic7cmV0dXJufWlmKGcuYS5pbmRleE9mKHYpPDApZy5hLnB1c2godik7YWNjUHV0KGcpO2kudmFsdWU9Jyc7bS50ZXh0Q29udGVudD0n2KfYqti22KfZgSDYp9mE2LnZhtmI2KfZhi4nO2FjUmVuZGVyKCl9CnJldHVybiBbYWNBZGRyXTsKfSk7Cg==
+RoseApp.module('shop/ac-addr', function () {
+
+function acAddr(){var m=$('acm'),i=$('ac_a'),v=i.value.trim().slice(0,150);m.style.color='';if(!v){m.style.color='#a00';m.textContent='اكتب العنوان الأول.';return}var g=accGet();if(g.a.length>=5){m.style.color='#a00';m.textContent='الحد الأقصى 5 عناوين. احذف واحد الأول.';return}if(g.a.indexOf(v)<0)g.a.push(v);accPut(g);i.value='';m.textContent='اتضاف العنوان.';acRender()}
+return [acAddr];
+});

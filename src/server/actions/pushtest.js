@@ -1,1 +1,7 @@
-LyoqCiAqIEFjdGlvbiBgcHVzaHRlc3RgLgogKiBSb3V0ZXI6IHNyYy9zZXJ2ZXIvNzUtYXBpLXBvc3QuanMgKGRpc3BhdGNoIHRhYmxlKS4KICovCmZ1bmN0aW9uIGFjdF9wdXNodGVzdChiLCBzYywgaW5mbykgewppZiAoc2MgIT09ICdmdWxsJykgcmV0dXJuIGpzb25fKHtvazogZmFsc2UsIGVycm9yOiAnc2NvcGUnfSk7IHZhciBwdCA9IHB1c2hOb3RpZnlfKHRydWUpOyByZXR1cm4ganNvbl8oe29rOiB0cnVlLCBzZW50OiBwdC5zZW50LCBmYWlsOiBwdC5mYWlsLCBjcmVkOiBwdC5jcmVkfSk7Cn0K
+/**
+ * Action `pushtest`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_pushtest(b, sc, info) {
+if (sc !== 'full') return json_({ok: false, error: 'scope'}); var pt = pushNotify_(true); return json_({ok: true, sent: pt.sent, fail: pt.fail, cred: pt.cred});
+}

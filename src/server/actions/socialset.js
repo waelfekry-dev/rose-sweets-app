@@ -1,1 +1,19 @@
-LyoqCiAqIEFjdGlvbiBgc29jaWFsc2V0YC4KICogUm91dGVyOiBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzIChkaXNwYXRjaCB0YWJsZSkuCiAqLwpmdW5jdGlvbiBhY3Rfc29jaWFsc2V0KGIsIHNjLCBpbmZvKSB7CnZhciBzcmF3ID0gQXJyYXkuaXNBcnJheShiLml0ZW1zKSA/IGIuaXRlbXMgOiBudWxsOwogICAgICBpZiAoIXNyYXcpIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ2l0ZW1zJ30pOwogICAgICB2YXIgc2wgPSBbXTsKICAgICAgZm9yICh2YXIgc2kyID0gMDsgc2kyIDwgc3Jhdy5sZW5ndGggJiYgc2wubGVuZ3RoIDwgMTI7IHNpMisrKSB7CiAgICAgICAgdmFyIHNwID0gU3RyaW5nKChzcmF3W3NpMl0gfHwge30pLnAgfHwgJycpLnRvTG93ZXJDYXNlKCk7CiAgICAgICAgdmFyIHN1ID0gU3RyaW5nKChzcmF3W3NpMl0gfHwge30pLnUgfHwgJycpLnRyaW0oKS5zbGljZSgwLCAzMDApOwogICAgICAgIGlmICghU09DSUFMX09LX1tzcF0gfHwgIXN1KSBjb250aW51ZTsKICAgICAgICBpZiAoc3AgPT09ICd3aGF0c2FwcCcgJiYgL15bKzAtOV1bMC05ICsoKS1dezYsMjB9JC8udGVzdChzdSkpIHsgdmFyIHdkID0gc3UucmVwbGFjZSgvW14wLTldL2csICcnKTsgaWYgKHdkLmluZGV4T2YoJzAwJykgPT09IDApIHdkID0gd2Quc2xpY2UoMik7IGVsc2UgaWYgKHdkLmNoYXJBdCgwKSA9PT0gJzAnKSB3ZCA9ICcyMCcgKyB3ZC5zbGljZSgxKTsgc3UgPSAnaHR0cHM6XFx4MmZcXHgyZndhLm1lLycgKyB3ZDsgfQogICAgICAgIGlmICghL15odHRwczpcL1wvW15cczw+IiddKyQvLnRlc3Qoc3UpKSByZXR1cm4ganNvbl8oe29rOiBmYWxzZSwgZXJyb3I6ICd1cmwnLCBwOiBzcH0pOwogICAgICAgIHNsLnB1c2goe3A6IHNwLCB1OiBzdX0pOwogICAgICB9CiAgICAgIHNldEpzb25fKCdTT0NJQUwnLCBzbCk7CiAgICAgIHJldHVybiBqc29uXyh7b2s6IHRydWUsIGxpc3Q6IHNsfSk7Cn0K
+/**
+ * Action `socialset`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_socialset(b, sc, info) {
+var sraw = Array.isArray(b.items) ? b.items : null;
+      if (!sraw) return json_({ok: false, error: 'items'});
+      var sl = [];
+      for (var si2 = 0; si2 < sraw.length && sl.length < 12; si2++) {
+        var sp = String((sraw[si2] || {}).p || '').toLowerCase();
+        var su = String((sraw[si2] || {}).u || '').trim().slice(0, 300);
+        if (!SOCIAL_OK_[sp] || !su) continue;
+        if (sp === 'whatsapp' && /^[+0-9][0-9 +()-]{6,20}$/.test(su)) { var wd = su.replace(/[^0-9]/g, ''); if (wd.indexOf('00') === 0) wd = wd.slice(2); else if (wd.charAt(0) === '0') wd = '20' + wd.slice(1); su = 'https:\\x2f\\x2fwa.me/' + wd; }
+        if (!/^https:\/\/[^\s<>"']+$/.test(su)) return json_({ok: false, error: 'url', p: sp});
+        sl.push({p: sp, u: su});
+      }
+      setJson_('SOCIAL', sl);
+      return json_({ok: true, list: sl});
+}

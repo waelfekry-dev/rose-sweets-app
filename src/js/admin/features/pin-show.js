@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL3Bpbi1zaG93JywgZnVuY3Rpb24gKCkgewoKZnVuY3Rpb24gcGluU2hvdyh2KXtwd0V5ZSgncGludicsJCgncGluc2hvdycpLHYpO3RyeXskKCdwaW5mcCcpLnN0eWxlLmRpc3BsYXk9YmlvU3RhdGUoKT09PSdub25lJz8nbm9uZSc6J2ZsZXgnfWNhdGNoKGUpe319CnJldHVybiBbcGluU2hvd107Cn0pOwo=
+RoseApp.module('admin/pin-show', function () {
+
+function pinShow(v){pwEye('pinv',$('pinshow'),v);try{$('pinfp').style.display=bioState()==='none'?'none':'flex'}catch(e){}}
+return [pinShow];
+});

@@ -1,1 +1,21 @@
-LyoqCiAqIGFkbWluIHBhZ2UgcmVnaXN0cnkuCiAqCiAqIFRoZSBwYWdlIG1hcmt1cCBjYWxscyBwbGFpbiBnbG9iYWwgZnVuY3Rpb25zIChvbmNsaWNrPSJjYXJ0T3BlbigpIikuIEV2ZXJ5IG9uZSBvZiB0aGVtIGlzCiAqIHJlZ2lzdGVyZWQgaGVyZSBieSB0aGUgbW9kdWxlIHRoYXQgb3ducyBpdCwgc28gYSBtb2R1bGUgbmV2ZXIgcmVhY2hlcyBpbnRvIGFub3RoZXIgbW9kdWxlJ3MKICogaW50ZXJuYWxzLiBUaGlzIGlzIHRoZSBvbmx5IHNoYXJlZCBwbHVtYmluZyBvbiB0aGUgcGFnZS4KICovCnZhciBSb3NlQXBwID0gewogIHBhZ2U6ICdhZG1pbicsCiAgYWN0aW9uczoge30sCiAgbW9kdWxlczoge30sCiAgLyoqIFJlZ2lzdGVyIG9uZSBhY3Rpb24gdW5kZXIgaXRzIG93biBmdW5jdGlvbiBuYW1lICh0aGUgbmFtZSB0aGUgbWFya3VwIGNhbGxzKS4gKi8KICBhY3Rpb246IGZ1bmN0aW9uIChmbikgeyBSb3NlQXBwLmFjdGlvbnNbZm4ubmFtZV0gPSBmbjsgd2luZG93W2ZuLm5hbWVdID0gZm47IHJldHVybiBmbjsgfSwKICAvKiogUmVnaXN0ZXIgYSBtb2R1bGU6IGl0cyBmYWN0b3J5IHJldHVybnMgdGhlIGZ1bmN0aW9ucyB0aGUgbW9kdWxlIG93bnMuICovCiAgbW9kdWxlOiBmdW5jdGlvbiAoaWQsIGZhY3RvcnkpIHsKICAgIHZhciBmbnMgPSBmYWN0b3J5KCk7CiAgICBSb3NlQXBwLm1vZHVsZXNbaWRdID0gZm5zLm1hcChmdW5jdGlvbiAoZikgeyByZXR1cm4gZi5uYW1lOyB9KTsKICAgIGZvciAodmFyIGkgPSAwOyBpIDwgZm5zLmxlbmd0aDsgaSsrKSBSb3NlQXBwLmFjdGlvbihmbnNbaV0pOwogICAgcmV0dXJuIGZuczsKICB9Cn07Cg==
+/**
+ * admin page registry.
+ *
+ * The page markup calls plain global functions (onclick="cartOpen()"). Every one of them is
+ * registered here by the module that owns it, so a module never reaches into another module's
+ * internals. This is the only shared plumbing on the page.
+ */
+var RoseApp = {
+  page: 'admin',
+  actions: {},
+  modules: {},
+  /** Register one action under its own function name (the name the markup calls). */
+  action: function (fn) { RoseApp.actions[fn.name] = fn; window[fn.name] = fn; return fn; },
+  /** Register a module: its factory returns the functions the module owns. */
+  module: function (id, factory) {
+    var fns = factory();
+    RoseApp.modules[id] = fns.map(function (f) { return f.name; });
+    for (var i = 0; i < fns.length; i++) RoseApp.action(fns[i]);
+    return fns;
+  }
+};

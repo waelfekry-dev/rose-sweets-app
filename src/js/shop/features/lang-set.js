@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvbGFuZy1zZXQnLCBmdW5jdGlvbiAoKSB7CgpmdW5jdGlvbiBsYW5nU2V0KGwpe0xTLnNldCgnc3dlZXRzX2xhbmcnLGwpO3RyeXtzd1JlbG9hZCgpfWNhdGNoKGUpe319CnJldHVybiBbbGFuZ1NldF07Cn0pOwo=
+RoseApp.module('shop/lang-set', function () {
+
+function langSet(l){LS.set('sweets_lang',l);try{swReload()}catch(e){}}
+return [langSet];
+});

@@ -1,1 +1,4 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL29yZC1kZWwnLCBmdW5jdGlvbiAoKSB7CmFzeW5jIGZ1bmN0aW9uIG9yZERlbChpZCxidG4pe2lmKGRlbEFybSE9PWlkKXtkZWxBcm09aWQ7YnRuLnRleHRDb250ZW50PSfZhdiq2KPZg9iv2J8g2KfYtti62Lcg2KrYp9mG2YonO3JldHVybn1kZWxBcm09bnVsbDtjb25zdCByPWF3YWl0IGFwaVBvc3Qoe2FjdGlvbjonb3JkZXJkZWwnLHRva2VuOnRvaygpLGlkfSk7aWYociYmci5lcnJvcj09PSdhdXRoJyl7JCgnb3JkbXNnJykudGV4dENvbnRlbnQ9J9in2YbYqtmH2Kog2LXZhNin2K3ZitipINin2YTYr9iu2YjZhCAo2KfYqtiz2KzZkdmEINiu2LHZiNisINmF2YYg2YXZg9in2YYg2KrYp9mG2Yog2KPZiCDYudiv2ZHYqiDYp9mE2YXYr9ipKS4g2KfYtti62LcgwqvYsdis2YjYucK7INmI2KfYr9iu2YQg2KfZhNil2K/Yp9ix2Kkg2KrYp9mG2YouJztyZXR1cm59aWYociYmci5vaylvcmRPcGVuKCk7ZWxzZSAkKCdvcmRtc2cnKS50ZXh0Q29udGVudD0n2YHYtNmEINin2YTZhdiz2K0nfQpyZXR1cm4gW29yZERlbF07Cn0pOwo=
+RoseApp.module('admin/ord-del', function () {
+async function ordDel(id,btn){if(delArm!==id){delArm=id;btn.textContent='متأكد؟ اضغط تاني';return}delArm=null;const r=await apiPost({action:'orderdel',token:tok(),id});if(r&&r.error==='auth'){$('ordmsg').textContent='انتهت صلاحية الدخول (اتسجّل خروج من مكان تاني أو عدّت المدة). اضغط «رجوع» وادخل الإدارة تاني.';return}if(r&&r.ok)ordOpen();else $('ordmsg').textContent='فشل المسح'}
+return [ordDel];
+});

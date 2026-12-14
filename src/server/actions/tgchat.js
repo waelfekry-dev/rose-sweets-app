@@ -1,1 +1,14 @@
-LyoqCiAqIEFjdGlvbiBgdGdjaGF0YC4KICogUm91dGVyOiBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzIChkaXNwYXRjaCB0YWJsZSkuCiAqLwpmdW5jdGlvbiBhY3RfdGdjaGF0KGIsIHNjLCBpbmZvKSB7CnZhciB0azIgPSBwcm9wc18oKS5nZXRQcm9wZXJ0eSgnVEdfVE9LRU4nKTsKICAgICAgaWYgKCF0azIpIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ25vdG9rZW4nfSk7CiAgICAgIHZhciByMiA9IFVybEZldGNoQXBwLmZldGNoKCdodHRwczovL2FwaS50ZWxlZ3JhbS5vcmcvYm90JyArIHRrMiArICcvZ2V0VXBkYXRlcz9saW1pdD0yMCcsIHttdXRlSHR0cEV4Y2VwdGlvbnM6IHRydWV9KTsKICAgICAgdmFyIGoyID0ge307IHRyeSB7IGoyID0gSlNPTi5wYXJzZShyMi5nZXRDb250ZW50VGV4dCgpKTsgfSBjYXRjaCAoZSkge30KICAgICAgdmFyIHVwZCA9IChqMiAmJiBqMi5yZXN1bHQpIHx8IFtdOyB2YXIgY2lkID0gJyc7CiAgICAgIGZvciAodmFyIGkyID0gdXBkLmxlbmd0aCAtIDE7IGkyID49IDA7IGkyLS0pIHsgdmFyIG1tID0gdXBkW2kyXSAmJiB1cGRbaTJdLm1lc3NhZ2U7IGlmIChtbSAmJiBtbS5jaGF0ICYmIG1tLmNoYXQuaWQpIHsgY2lkID0gU3RyaW5nKG1tLmNoYXQuaWQpOyBicmVhazsgfSB9CiAgICAgIGlmIChjaWQpIHsgcHJvcHNfKCkuc2V0UHJvcGVydHkoJ1RHX0NIQVQnLCBjaWQpOyByZXR1cm4ganNvbl8oe29rOiB0cnVlLCBjaGF0OiBjaWR9KTsgfQogICAgICByZXR1cm4ganNvbl8oe29rOiBmYWxzZSwgZXJyb3I6ICdub2NoYXQnfSk7Cn0K
+/**
+ * Action `tgchat`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_tgchat(b, sc, info) {
+var tk2 = props_().getProperty('TG_TOKEN');
+      if (!tk2) return json_({ok: false, error: 'notoken'});
+      var r2 = UrlFetchApp.fetch('https://api.telegram.org/bot' + tk2 + '/getUpdates?limit=20', {muteHttpExceptions: true});
+      var j2 = {}; try { j2 = JSON.parse(r2.getContentText()); } catch (e) {}
+      var upd = (j2 && j2.result) || []; var cid = '';
+      for (var i2 = upd.length - 1; i2 >= 0; i2--) { var mm = upd[i2] && upd[i2].message; if (mm && mm.chat && mm.chat.id) { cid = String(mm.chat.id); break; } }
+      if (cid) { props_().setProperty('TG_CHAT', cid); return json_({ok: true, chat: cid}); }
+      return json_({ok: false, error: 'nochat'});
+}

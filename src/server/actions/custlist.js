@@ -1,1 +1,10 @@
-LyoqCiAqIEFjdGlvbiBgY3VzdGxpc3RgLgogKiBSb3V0ZXI6IHNyYy9zZXJ2ZXIvNzUtYXBpLXBvc3QuanMgKGRpc3BhdGNoIHRhYmxlKS4KICovCmZ1bmN0aW9uIGFjdF9jdXN0bGlzdChiLCBzYywgaW5mbykgewppZiAoc2MgIT09ICdmdWxsJykgcmV0dXJuIGpzb25fKHtvazogZmFsc2UsIGVycm9yOiAnc2NvcGUnfSk7CiAgICAgIHZhciBjbDIgPSBjdXN0c18oKS5tYXAoZnVuY3Rpb24gKHUpIHsgcmV0dXJuIHtwaG9uZTogdS5pZCwgZW1haWw6IHUuZW0gfHwgJycsIG5hbWU6IHUubmFtZSB8fCAnJywgdDogdS50IHx8IDAsIGFjdGl2ZTogdS5zdCA9PT0gJ2FjdGl2ZScsIHN0OiB1LnN0fTsgfSk7CiAgICAgIGNsMi5zb3J0KGZ1bmN0aW9uIChhMiwgYjIpIHsgcmV0dXJuIGIyLnQgLSBhMi50OyB9KTsKICAgICAgcmV0dXJuIGpzb25fKHtvazogdHJ1ZSwgdG90YWw6IGNsMi5sZW5ndGgsIGxpc3Q6IGNsMi5zbGljZSgwLCA1MDApfSk7Cn0K
+/**
+ * Action `custlist`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_custlist(b, sc, info) {
+if (sc !== 'full') return json_({ok: false, error: 'scope'});
+      var cl2 = custs_().map(function (u) { return {phone: u.id, email: u.em || '', name: u.name || '', t: u.t || 0, active: u.st === 'active', st: u.st}; });
+      cl2.sort(function (a2, b2) { return b2.t - a2.t; });
+      return json_({ok: true, total: cl2.length, list: cl2.slice(0, 500)});
+}

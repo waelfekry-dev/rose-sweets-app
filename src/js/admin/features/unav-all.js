@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL3VuYXYtYWxsJywgZnVuY3Rpb24gKCkgewoKZnVuY3Rpb24gdW5hdkFsbCgpe3ZhciBjcz1bXS5zbGljZS5jYWxsKGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3JBbGwoJyN1bmF2bGlzdCBpbnB1dFt0eXBlPWNoZWNrYm94XScpKTt2YXIgYWxsPWNzLmxlbmd0aCYmY3MuZXZlcnkoZnVuY3Rpb24oYyl7cmV0dXJuIGMuY2hlY2tlZH0pO2NzLmZvckVhY2goZnVuY3Rpb24oYyl7Yy5jaGVja2VkPSFhbGx9KTt1bmF2Q291bnQoKX0KcmV0dXJuIFt1bmF2QWxsXTsKfSk7Cg==
+RoseApp.module('admin/unav-all', function () {
+
+function unavAll(){var cs=[].slice.call(document.querySelectorAll('#unavlist input[type=checkbox]'));var all=cs.length&&cs.every(function(c){return c.checked});cs.forEach(function(c){c.checked=!all});unavCount()}
+return [unavAll];
+});

@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3Avc2hvcC13YScsIGZ1bmN0aW9uICgpIHsKCmZ1bmN0aW9uIHNob3BXYSgpe29wZW5Vcmwod2FNZSgpKX0KcmV0dXJuIFtzaG9wV2FdOwp9KTsK
+RoseApp.module('shop/shop-wa', function () {
+
+function shopWa(){openUrl(waMe())}
+return [shopWa];
+});

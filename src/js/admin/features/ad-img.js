@@ -1,1 +1,35 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2FkLWltZycsIGZ1bmN0aW9uICgpIHsKCmFzeW5jIGZ1bmN0aW9uIGFkSW1nKGlucCl7dmFyIG09JCgnYWRfaW1nbXNnJyksZj1pbnAmJmlucC5maWxlcyYmaW5wLmZpbGVzWzBdO2lmKCFmKXJldHVybjsKbS5zdHlsZS5jb2xvcj0nJzttLnRleHRDb250ZW50PSfYqNmK2LHZgdi5INin2YTYtdmI2LHYqS4uLic7CnRyeXsKIHZhciB1cmw9VVJMLmNyZWF0ZU9iamVjdFVSTChmKTsKIHZhciBpbWc9YXdhaXQgbmV3IFByb21pc2UoZnVuY3Rpb24ocmVzLHJlail7dmFyIGltPW5ldyBJbWFnZSgpO2ltLm9ubG9hZD1mdW5jdGlvbigpe3JlcyhpbSl9O2ltLm9uZXJyb3I9ZnVuY3Rpb24oKXtyZWoobmV3IEVycm9yKCdkZWNvZGUnKSl9O2ltLnNyYz11cmx9KTsKIHZhciB3MD1pbWcubmF0dXJhbFdpZHRofHxpbWcud2lkdGgsaDA9aW1nLm5hdHVyYWxIZWlnaHR8fGltZy5oZWlnaHQ7CiBpZighdzB8fCFoMCl0aHJvdyBuZXcgRXJyb3IoJ2RlY29kZScpOwogdmFyIG1heERpbT0xNDAwLHE9MC45MixvdXQ9bnVsbCxieXRlcz0wOwogZm9yKHZhciBwYXNzPTA7cGFzczw5O3Bhc3MrKyl7CiAgdmFyIHNjPU1hdGgubWluKDEsbWF4RGltL01hdGgubWF4KHcwLGgwKSk7CiAgdmFyIGM9ZG9jdW1lbnQuY3JlYXRlRWxlbWVudCgnY2FudmFzJyk7Yy53aWR0aD1NYXRoLm1heCgxLE1hdGgucm91bmQodzAqc2MpKTtjLmhlaWdodD1NYXRoLm1heCgxLE1hdGgucm91bmQoaDAqc2MpKTsKICB2YXIgZz1jLmdldENvbnRleHQoJzJkJyk7Zy5maWxsU3R5bGU9JyNmZmYnO2cuZmlsbFJlY3QoMCwwLGMud2lkdGgsYy5oZWlnaHQpO2cuZHJhd0ltYWdlKGltZywwLDAsYy53aWR0aCxjLmhlaWdodCk7CiAgdmFyIHQ9Yy50b0RhdGFVUkwoJ2ltYWdlL2pwZWcnLHEpO3ZhciBiNjQ9dC5zcGxpdCgnLCcpWzFdfHwnJzsKICBieXRlcz1NYXRoLmZsb29yKGI2NC5sZW5ndGgqMy80KS0oKGI2NC5tYXRjaCgvPSskLyl8fFsnJ10pWzBdLmxlbmd0aCk7CiAgaWYoYnl0ZXM8PTY1MDAwMCl7b3V0PXQ7YnJlYWt9CiAgaWYocT4wLjYyKXtxPU1hdGgubWF4KDAuNjIscS0wLjEyKX1lbHNle21heERpbT1NYXRoLnJvdW5kKG1heERpbSowLjc1KTtxPTAuODJ9CiB9CiB0cnl7VVJMLnJldm9rZU9iamVjdFVSTCh1cmwpfWNhdGNoKGUpe30KIGlmKCFvdXQpe20uc3R5bGUuY29sb3I9JyNhMDAnO20udGV4dENvbnRlbnQ9J9in2YTYtdmI2LHYqSDZg9io2YrYsdipINis2K/Zi9inICgnK01hdGgucm91bmQoYnl0ZXMvMTAyNCkrJyDZgy7YqCkuINis2LHZkdioINi12YjYsdipINij2LXYutixLic7cmV0dXJufQogdmFyIHVwPWF3YWl0IGFwaVBvc3Qoe2FjdGlvbjondXBsb2FkJyx0b2tlbjp0b2soKSxuYW1lOidhZC5qcGcnLGRhdGE6b3V0LnNwbGl0KCcsJylbMV19KTsKIGlmKCF1cHx8IXVwLm9rKXt2YXIgZXI9dXAmJnVwLmVycm9yO20uc3R5bGUuY29sb3I9JyNhMDAnOwogIG0udGV4dENvbnRlbnQgPSBlcj09PSdhdXRoJyA/ICfYp9mG2KrZh9iqINi12YTYp9it2YrYqSDYp9mE2K/YrtmI2YQuINin2LHYrNi5INmI2KfYr9iu2YQg2KrYp9mG2YonCiAgIDogZXI9PT0nc2l6ZScgPyAn2KfZhNi12YjYsdipINmD2KjZitix2Kkg2LnZhNmJINin2YTYs9mK2LHZgdixLiDYrNix2ZHYqCDYtdmI2LHYqSDYo9i12LrYsS4nCiAgIDogZXI9PT0nbm90IGpwZWcnID8gJ9in2YTYtdmI2LHYqSDZhdi0INio2LXZiti62Kkg2YXYr9i52YjZhdipLiDYrNix2ZHYqCBKUEcg2KPZiCBQTkcuJwogICA6IGVyPT09J3Bob3RvIGxpbWl0JyA/ICfZiNi12YTYqiDZhNmE2K3YryDYp9mE2KPZgti12Ykg2YTYudiv2K8g2KfZhNi12YjYsSDYudmE2Ykg2KfZhNiz2YrYsdmB2LEuINin2YXYs9itINi12YjYsSDZgtiv2YrZhdipINin2YTYo9mI2YQuJwogICA6IGVyPT09J2RhdGEnID8gJ9in2YTYtdmI2LHYqSDZhdi0INin2KrZgtix2Kog2LXYrS4g2KzYsdmR2Kgg2LXZiNix2Kkg2KrYp9mG2YrYqS4nCiAgIDogJ9in2YTYtdmI2LHYqSDZhdin2KrYsdmB2LnYqti0ICjYrti32KM6ICcrKGVyfHwn2LrZitixINmF2LnYsdmI2YEnKSsnKS4g2KzYsdmR2Kgg2KrYp9mG2YouJzsKICByZXR1cm59CiBBRC5pbWc9dXAudXJsO0FELmltZ0RhdGE9b3V0O20uc3R5bGUuY29sb3I9JyMwYTcnO20udGV4dENvbnRlbnQ9J9in2YTYtdmI2LHYqSDYp9iq2LHZgdi52KogKCcrTWF0aC5yb3VuZChieXRlcy8xMDI0KSsnINmDLtioKS4nO2FkVXBkKCkKfWNhdGNoKGVycil7bS5zdHlsZS5jb2xvcj0nI2EwMCc7CiBtLnRleHRDb250ZW50ID0gKGVyciYmZXJyLm1lc3NhZ2U9PT0nZGVjb2RlJykgPyAn2KfZhNmF2YTZgSDYr9mHINmF2LQg2LXZiNix2Kkg2KPZiCDYtdmK2LrYqtmHINmF2LQg2YXYr9i52YjZhdipLiDYp9iu2KrYp9ixIEpQRyDYo9mIIFBORy4nIDogJ9in2YTYtdmI2LHYqSDZhdin2KrZgtiv2LHYqti0INiq2KrZgtix2KMuINis2LHZkdioINi12YjYsdipINiq2KfZhtmK2KkuJ319CnJldHVybiBbYWRJbWddOwp9KTsK
+RoseApp.module('admin/ad-img', function () {
+
+async function adImg(inp){var m=$('ad_imgmsg'),f=inp&&inp.files&&inp.files[0];if(!f)return;
+m.style.color='';m.textContent='بيرفع الصورة...';
+try{
+ var url=URL.createObjectURL(f);
+ var img=await new Promise(function(res,rej){var im=new Image();im.onload=function(){res(im)};im.onerror=function(){rej(new Error('decode'))};im.src=url});
+ var w0=img.naturalWidth||img.width,h0=img.naturalHeight||img.height;
+ if(!w0||!h0)throw new Error('decode');
+ var maxDim=1400,q=0.92,out=null,bytes=0;
+ for(var pass=0;pass<9;pass++){
+  var sc=Math.min(1,maxDim/Math.max(w0,h0));
+  var c=document.createElement('canvas');c.width=Math.max(1,Math.round(w0*sc));c.height=Math.max(1,Math.round(h0*sc));
+  var g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);g.drawImage(img,0,0,c.width,c.height);
+  var t=c.toDataURL('image/jpeg',q);var b64=t.split(',')[1]||'';
+  bytes=Math.floor(b64.length*3/4)-((b64.match(/=+$/)||[''])[0].length);
+  if(bytes<=650000){out=t;break}
+  if(q>0.62){q=Math.max(0.62,q-0.12)}else{maxDim=Math.round(maxDim*0.75);q=0.82}
+ }
+ try{URL.revokeObjectURL(url)}catch(e){}
+ if(!out){m.style.color='#a00';m.textContent='الصورة كبيرة جدًا ('+Math.round(bytes/1024)+' ك.ب). جرّب صورة أصغر.';return}
+ var up=await apiPost({action:'upload',token:tok(),name:'ad.jpg',data:out.split(',')[1]});
+ if(!up||!up.ok){var er=up&&up.error;m.style.color='#a00';
+  m.textContent = er==='auth' ? 'انتهت صلاحية الدخول. ارجع وادخل تاني'
+   : er==='size' ? 'الصورة كبيرة على السيرفر. جرّب صورة أصغر.'
+   : er==='not jpeg' ? 'الصورة مش بصيغة مدعومة. جرّب JPG أو PNG.'
+   : er==='photo limit' ? 'وصلت للحد الأقصى لعدد الصور على السيرفر. امسح صور قديمة الأول.'
+   : er==='data' ? 'الصورة مش اتقرت صح. جرّب صورة تانية.'
+   : 'الصورة ماترفعتش (خطأ: '+(er||'غير معروف')+'). جرّب تاني.';
+  return}
+ AD.img=up.url;AD.imgData=out;m.style.color='#0a7';m.textContent='الصورة اترفعت ('+Math.round(bytes/1024)+' ك.ب).';adUpd()
+}catch(err){m.style.color='#a00';
+ m.textContent = (err&&err.message==='decode') ? 'الملف ده مش صورة أو صيغته مش مدعومة. اختار JPG أو PNG.' : 'الصورة ماتقدرتش تتقرأ. جرّب صورة تانية.'}}
+return [adImg];
+});

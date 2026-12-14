@@ -1,1 +1,7 @@
-LyoqCiAqIEFjdGlvbiBgY250c3RhdHNgLgogKiBSb3V0ZXI6IHNyYy9zZXJ2ZXIvNzUtYXBpLXBvc3QuanMgKGRpc3BhdGNoIHRhYmxlKS4KICovCmZ1bmN0aW9uIGFjdF9jbnRzdGF0cyhiLCBzYywgaW5mbykgewppZiAoc2MgIT09ICdmdWxsJykgcmV0dXJuIGpzb25fKHsgb2s6IGZhbHNlLCBlcnJvcjogJ3Njb3BlJyB9KTsgcmV0dXJuIGpzb25fKGNudFN0YXRzXygpKTsKfQo=
+/**
+ * Action `cntstats`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_cntstats(b, sc, info) {
+if (sc !== 'full') return json_({ ok: false, error: 'scope' }); return json_(cntStats_());
+}

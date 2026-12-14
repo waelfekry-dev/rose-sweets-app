@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2ZiLW1hcmsnLCBmdW5jdGlvbiAoKSB7Cgphc3luYyBmdW5jdGlvbiBmYk1hcmsoaSl7dmFyIHg9RkJMW2ldO2lmKCF4fHx4LnIpcmV0dXJuO3ZhciByPWF3YWl0IGFwaVBvc3Qoe2FjdGlvbjonZmJzZXQnLHRva2VuOnRvaygpLG9wOidyZWFkJyxpZHM6W3guaWRdfSk7aWYociYmci5vayl7RkJMPUFycmF5LmlzQXJyYXkoci5pdGVtcyk/ci5pdGVtczpGQkw7ZmJEcmF3KCl9ZWxzZXt2YXIgbT0kKCdmYl9tc2cnKTtpZihtKW0udGV4dENvbnRlbnQ9J9mF2YLYr9ix2YbYp9i0INmG2LnZhNmR2YXZh9inLid9fQpyZXR1cm4gW2ZiTWFya107Cn0pOwo=
+RoseApp.module('admin/fb-mark', function () {
+
+async function fbMark(i){var x=FBL[i];if(!x||x.r)return;var r=await apiPost({action:'fbset',token:tok(),op:'read',ids:[x.id]});if(r&&r.ok){FBL=Array.isArray(r.items)?r.items:FBL;fbDraw()}else{var m=$('fb_msg');if(m)m.textContent='مقدرناش نعلّمها.'}}
+return [fbMark];
+});

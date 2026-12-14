@@ -1,1 +1,54 @@
-IyEvdXNyL2Jpbi9lbnYgbm9kZQovKioKICogTW9kdWxlIHJ1bGVzLCBlbmZvcmNlZCBvbiBldmVyeSBwdXNoOgogKiAgLSBlYWNoIHBhZ2UgbG9hZHM6IHJlZ2lzdHJ5LCBzaGFyZWQsIG9uZSBmaWxlIHBlciBidXR0b24gbW9kdWxlLCB0aGVuIHN0YXRlOwogKiAgLSBldmVyeSBtb2R1bGUgZmlsZSBkZWNsYXJlcyBvbmx5IGZ1bmN0aW9ucyBhbmQgcmV0dXJucyBleGFjdGx5IHRob3NlIGZ1bmN0aW9uczsKICogIC0gbm8gZnVuY3Rpb24gaXMgcmVnaXN0ZXJlZCBieSB0d28gbW9kdWxlcyAobm8gZHVwbGljYXRlZCBidXR0b24gbG9naWMpOwogKiAgLSB0aGUgc3RhdGUgZmlsZSBob2xkcyBzdGF0ZSBvbmx5LCBuZXZlciBjb2RlOwogKiAgLSBldmVyeSBzZXJ2ZXIgYWN0aW9uIGZpbGUgaXMgcmVhY2hhYmxlIGZyb20gdGhlIFBPU1Qgcm91dGVyLgogKi8KaW1wb3J0IGZzIGZyb20gJ25vZGU6ZnMnOwppbXBvcnQgcGF0aCBmcm9tICdub2RlOnBhdGgnOwppbXBvcnQgKiBhcyBhY29ybiBmcm9tICdhY29ybic7CmltcG9ydCB7IFJPT1QgfSBmcm9tICcuLi90ZXN0cy9oZWxwZXJzL2dhcy5tanMnOwppbXBvcnQgeyBjaGVja01vZHVsZSB9IGZyb20gJy4uL3Rlc3RzL2hlbHBlcnMvbW9kdWxlcy5tanMnOwoKY29uc3QgcHJvYmxlbXMgPSBbXTsKZm9yIChjb25zdCBwYWdlIG9mIFsnc2hvcCcsICdhZG1pbiddKSB7CiAgY29uc3QgZGlyID0gcGF0aC5qb2luKFJPT1QsICdzcmMvanMnLCBwYWdlKTsKICBjb25zdCBtYW5pZmVzdCA9IEpTT04ucGFyc2UoZnMucmVhZEZpbGVTeW5jKHBhdGguam9pbihkaXIsICdtYW5pZmVzdC5qc29uJyksICd1dGY4JykpOwogIGNvbnN0IHNjcmlwdHMgPSBtYW5pZmVzdC5zY3JpcHRzOwogIGlmIChzY3JpcHRzWzBdICE9PSAnMDAtcmVnaXN0cnkuanMnKSBwcm9ibGVtcy5wdXNoKGAke3BhZ2V9OiByZWdpc3RyeSBtdXN0IGxvYWQgZmlyc3RgKTsKICBpZiAoc2NyaXB0c1tzY3JpcHRzLmxlbmd0aCAtIDFdICE9PSAnOTAtc3RhdGUuanMnKSBwcm9ibGVtcy5wdXNoKGAke3BhZ2V9OiBzdGF0ZSBtdXN0IGxvYWQgbGFzdGApOwogIGNvbnN0IHNlZW4gPSBuZXcgTWFwKCk7CiAgZm9yIChjb25zdCBmIG9mIHNjcmlwdHMpIHsKICAgIGlmIChmID09PSAnMDAtcmVnaXN0cnkuanMnKSBjb250aW51ZTsKICAgIGNvbnN0IHJlbCA9IGBzcmMvanMvJHtwYWdlfS8ke2Z9YDsKICAgIGlmIChmID09PSAnOTAtc3RhdGUuanMnKSB7CiAgICAgIGNvbnN0IGFzdCA9IGFjb3JuLnBhcnNlKGZzLnJlYWRGaWxlU3luYyhwYXRoLmpvaW4oUk9PVCwgcmVsKSwgJ3V0ZjgnKSwgeyBlY21hVmVyc2lvbjogMjAyMiB9KTsKICAgICAgY29uc3QgZm5zID0gYXN0LmJvZHkuZmlsdGVyKG4gPT4gbi50eXBlID09PSAnRnVuY3Rpb25EZWNsYXJhdGlvbicpOwogICAgICBpZiAoZm5zLmxlbmd0aCkgcHJvYmxlbXMucHVzaChgJHtyZWx9OiBmdW5jdGlvbnMgYmVsb25nIGluIGEgbW9kdWxlLCBub3QgaW4gdGhlIHN0YXRlIGZpbGVgKTsKICAgICAgY29udGludWU7CiAgICB9CiAgICBjb25zdCBpZCA9IGYgPT09ICcxMC1zaGFyZWQuanMnID8gYCR7cGFnZX0vc2hhcmVkYCA6IGAke3BhZ2V9LyR7Zi5yZXBsYWNlKC9eZmVhdHVyZXNcLy8sICcnKS5yZXBsYWNlKC9cLmpzJC8sICcnKX1gOwogICAgdHJ5IHsKICAgICAgY29uc3QgeyBmdW5jdGlvbnMgfSA9IGNoZWNrTW9kdWxlKHJlbCwgaWQpOwogICAgICBmb3IgKGNvbnN0IGZuIG9mIGZ1bmN0aW9ucykgewogICAgICAgIGlmIChzZWVuLmhhcyhmbikpIHByb2JsZW1zLnB1c2goYCR7cmVsfTogJHtmbn0gaXMgYWxyZWFkeSByZWdpc3RlcmVkIGJ5ICR7c2Vlbi5nZXQoZm4pfWApOwogICAgICAgIHNlZW4uc2V0KGZuLCByZWwpOwogICAgICB9CiAgICB9IGNhdGNoIChlKSB7IHByb2JsZW1zLnB1c2goZS5tZXNzYWdlKTsgfQogIH0KfQpjb25zdCByb3V0ZXIgPSBmcy5yZWFkRmlsZVN5bmMocGF0aC5qb2luKFJPT1QsICdzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzJyksICd1dGY4Jyk7CmNvbnN0IGRpc3BhdGNoZWQgPSBuZXcgU2V0KFsuLi5yb3V0ZXIubWF0Y2hBbGwoL2lmIFwoYlwuYWN0aW9uID09PSAnKFthLXowLTlfXSspJ1wpIHJldHVybiBhY3RfL2cpXS5tYXAobSA9PiBtWzFdKSk7CmNvbnN0IGZpbGVzID0gZnMucmVhZGRpclN5bmMocGF0aC5qb2luKFJPT1QsICdzcmMvc2VydmVyL2FjdGlvbnMnKSkuZmlsdGVyKGYgPT4gZi5lbmRzV2l0aCgnLmpzJykpLm1hcChmID0+IGYucmVwbGFjZSgvXC5qcyQvLCAnJykpOwpmb3IgKGNvbnN0IGYgb2YgZmlsZXMpIGlmICghZGlzcGF0Y2hlZC5oYXMoZikpIHByb2JsZW1zLnB1c2goYHNyYy9zZXJ2ZXIvYWN0aW9ucy8ke2Z9LmpzIGlzIG5ldmVyIGRpc3BhdGNoZWRgKTsKZm9yIChjb25zdCBhIG9mIGRpc3BhdGNoZWQpIGlmICghZmlsZXMuaW5jbHVkZXMoYSkpIHByb2JsZW1zLnB1c2goYGFjdGlvbiAke2F9IGhhcyBubyBmaWxlIGluIHNyYy9zZXJ2ZXIvYWN0aW9uc2ApOwoKaWYgKHByb2JsZW1zLmxlbmd0aCkgewogIGNvbnNvbGUuZXJyb3IoYG1vZHVsZSBydWxlczogJHtwcm9ibGVtcy5sZW5ndGh9IHByb2JsZW0ocylgKTsKICBmb3IgKGNvbnN0IHAgb2YgcHJvYmxlbXMpIGNvbnNvbGUuZXJyb3IoJyAgLSAnICsgcCk7CiAgcHJvY2Vzcy5leGl0KDEpOwp9CmNvbnNvbGUubG9nKGBtb2R1bGUgcnVsZXM6IG9rICgke2ZpbGVzLmxlbmd0aH0gc2VydmVyIGFjdGlvbnMpYCk7Cg==
+#!/usr/bin/env node
+/**
+ * Module rules, enforced on every push:
+ *  - each page loads: registry, shared, one file per button module, then state;
+ *  - every module file declares only functions and returns exactly those functions;
+ *  - no function is registered by two modules (no duplicated button logic);
+ *  - the state file holds state only, never code;
+ *  - every server action file is reachable from the POST router.
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+import * as acorn from 'acorn';
+import { ROOT } from '../tests/helpers/gas.mjs';
+import { checkModule } from '../tests/helpers/modules.mjs';
+
+const problems = [];
+for (const page of ['shop', 'admin']) {
+  const dir = path.join(ROOT, 'src/js', page);
+  const manifest = JSON.parse(fs.readFileSync(path.join(dir, 'manifest.json'), 'utf8'));
+  const scripts = manifest.scripts;
+  if (scripts[0] !== '00-registry.js') problems.push(`${page}: registry must load first`);
+  if (scripts[scripts.length - 1] !== '90-state.js') problems.push(`${page}: state must load last`);
+  const seen = new Map();
+  for (const f of scripts) {
+    if (f === '00-registry.js') continue;
+    const rel = `src/js/${page}/${f}`;
+    if (f === '90-state.js') {
+      const ast = acorn.parse(fs.readFileSync(path.join(ROOT, rel), 'utf8'), { ecmaVersion: 2022 });
+      const fns = ast.body.filter(n => n.type === 'FunctionDeclaration');
+      if (fns.length) problems.push(`${rel}: functions belong in a module, not in the state file`);
+      continue;
+    }
+    const id = f === '10-shared.js' ? `${page}/shared` : `${page}/${f.replace(/^features\//, '').replace(/\.js$/, '')}`;
+    try {
+      const { functions } = checkModule(rel, id);
+      for (const fn of functions) {
+        if (seen.has(fn)) problems.push(`${rel}: ${fn} is already registered by ${seen.get(fn)}`);
+        seen.set(fn, rel);
+      }
+    } catch (e) { problems.push(e.message); }
+  }
+}
+const router = fs.readFileSync(path.join(ROOT, 'src/server/75-api-post.js'), 'utf8');
+const dispatched = new Set([...router.matchAll(/if \(b\.action === '([a-z0-9_]+)'\) return act_/g)].map(m => m[1]));
+const files = fs.readdirSync(path.join(ROOT, 'src/server/actions')).filter(f => f.endsWith('.js')).map(f => f.replace(/\.js$/, ''));
+for (const f of files) if (!dispatched.has(f)) problems.push(`src/server/actions/${f}.js is never dispatched`);
+for (const a of dispatched) if (!files.includes(a)) problems.push(`action ${a} has no file in src/server/actions`);
+
+if (problems.length) {
+  console.error(`module rules: ${problems.length} problem(s)`);
+  for (const p of problems) console.error('  - ' + p);
+  process.exit(1);
+}
+console.log(`module rules: ok (${files.length} server actions)`);

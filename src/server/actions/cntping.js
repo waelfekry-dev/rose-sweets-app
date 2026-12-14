@@ -1,1 +1,7 @@
-LyoqCiAqIEFjdGlvbiBgY250cGluZ2AuCiAqIFJvdXRlcjogc3JjL3NlcnZlci83NS1hcGktcG9zdC5qcyAoZGlzcGF0Y2ggdGFibGUpLgogKi8KZnVuY3Rpb24gYWN0X2NudHBpbmcoYiwgc2MsIGluZm8pIHsKcmV0dXJuIGpzb25fKGNudFBpbmdfKGIpKTsKfQo=
+/**
+ * Action `cntping`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_cntping(b, sc, info) {
+return json_(cntPing_(b));
+}

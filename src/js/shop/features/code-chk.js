@@ -1,1 +1,7 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvY29kZS1jaGsnLCBmdW5jdGlvbiAoKSB7Cgphc3luYyBmdW5jdGlvbiBjb2RlQ2hrKCl7dmFyIGM9JCgnb19jb2RlJykudmFsdWUudHJpbSgpLG09JCgnb19jbScpO2lmKCFjKXtjb2RlUmVzZXQoKTtzaG93KHRydWUpO3JldHVybn1tLnN0eWxlLmNvbG9yPScnO20udGV4dENvbnRlbnQ9J9io2YbYqtij2YPYryDZhdmGINin2YTZg9mI2K8uLi4nO3ZhciByPW51bGw7dHJ5e3I9YXdhaXQgYXBpUG9zdCh7YWN0aW9uOidjb2RlY2hlY2snLGNvZGU6Y30pfWNhdGNoKGUpe30KaWYociYmci5vayYmci5wY3Q+MCl7Q09ERT17YzpTdHJpbmcoci5jfHxjKS50b1VwcGVyQ2FzZSgpLHBjdDpOdW1iZXIoci5wY3QpfTttLnN0eWxlLmNvbG9yPScjMTQ0NTFmJzttLnRleHRDb250ZW50PSfYqtmFINiq2LfYqNmK2YIg2KfZhNmD2YjYrzog2K7YtdmFICcrQ09ERS5wY3QrJyUnfWVsc2V7Q09ERT1udWxsO20uc3R5bGUuY29sb3I9JyNhMDAnO20udGV4dENvbnRlbnQ9IXI/J9mF2KfZgtiv2LHZhtin2LQg2YbYqtij2YPYryDZhdmGINin2YTZg9mI2K8uINiq2KPZg9ivINmF2YYg2KfZhNmG2Kog2YjYrNix2ZHYqCDYqtin2YbZii4nOihyLmVycm9yPT09J2J1c3knPyfZhdit2KfZiNmE2KfYqiDZg9iq2YrYsS4g2KzYsdmR2Kgg2KjYudivINi02YjZitipLic6J9in2YTZg9mI2K8g2YXYtCDYtdit2YrYrSDYo9mIINmF2YbYqtmH2YouJyl9CnNob3codHJ1ZSl9CnJldHVybiBbY29kZUNoa107Cn0pOwo=
+RoseApp.module('shop/code-chk', function () {
+
+async function codeChk(){var c=$('o_code').value.trim(),m=$('o_cm');if(!c){codeReset();show(true);return}m.style.color='';m.textContent='بنتأكد من الكود...';var r=null;try{r=await apiPost({action:'codecheck',code:c})}catch(e){}
+if(r&&r.ok&&r.pct>0){CODE={c:String(r.c||c).toUpperCase(),pct:Number(r.pct)};m.style.color='#14451f';m.textContent='تم تطبيق الكود: خصم '+CODE.pct+'%'}else{CODE=null;m.style.color='#a00';m.textContent=!r?'ماقدرناش نتأكد من الكود. تأكد من النت وجرّب تاني.':(r.error==='busy'?'محاولات كتير. جرّب بعد شوية.':'الكود مش صحيح أو منتهي.')}
+show(true)}
+return [codeChk];
+});

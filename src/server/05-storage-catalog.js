@@ -1,1 +1,22 @@
-LyoqCiAqIENodW5rZWQgY2F0YWxvZyBzdG9yYWdlLgogKiBHZW5lcmF0ZWQgZnJvbSB0aGUgc2luZ2xlLWZpbGUgQXBwcyBTY3JpcHQgc291cmNlOyBlYWNoIGZpbGUgaXMgYSBzbGljZSBvZiB0aGUgc2FtZSBwcm9qZWN0LgogKi8KCgp2YXIgQ0hVTksgPSA4MDAwLCBNQVhfQ0FUQUxPRyA9IDI1MDAwMDsKCmZ1bmN0aW9uIHdyaXRlQ2F0YWxvZ18ob2JqKSB7CiAgdmFyIHN0ciA9IEpTT04uc3RyaW5naWZ5KG9iaiksIHAgPSBwcm9wc18oKSwgbiA9IE1hdGguY2VpbChzdHIubGVuZ3RoIC8gQ0hVTkspIHx8IDEsIG9sZCA9IE51bWJlcihwLmdldFByb3BlcnR5KCdDQVRfTicpIHx8IDApOwogIHZhciBvID0ge307CiAgZm9yICh2YXIgaSA9IDA7IGkgPCBuOyBpKyspIG9bJ0NBVF8nICsgaV0gPSBzdHIuc3Vic3RyKGkgKiBDSFVOSywgQ0hVTkspOwogIG8uQ0FUX04gPSBTdHJpbmcobik7CiAgcC5zZXRQcm9wZXJ0aWVzKG8pOwogIGZvciAodmFyIGogPSBuOyBqIDwgb2xkOyBqKyspIHAuZGVsZXRlUHJvcGVydHkoJ0NBVF8nICsgaik7Cn0KCmZ1bmN0aW9uIHJlYWRDYXRhbG9nXygpIHsKICB2YXIgcCA9IHByb3BzXygpLCBuID0gTnVtYmVyKHAuZ2V0UHJvcGVydHkoJ0NBVF9OJykgfHwgMCksIHN0ciA9ICcnOwogIGZvciAodmFyIGkgPSAwOyBpIDwgbjsgaSsrKSBzdHIgKz0gcC5nZXRQcm9wZXJ0eSgnQ0FUXycgKyBpKSB8fCAnJzsKICByZXR1cm4gc3RyIHx8IEpTT04uc3RyaW5naWZ5KHtpdGVtczogW119KTsKfQo=
+/**
+ * Chunked catalog storage.
+ * Generated from the single-file Apps Script source; each file is a slice of the same project.
+ */
+
+
+var CHUNK = 8000, MAX_CATALOG = 250000;
+
+function writeCatalog_(obj) {
+  var str = JSON.stringify(obj), p = props_(), n = Math.ceil(str.length / CHUNK) || 1, old = Number(p.getProperty('CAT_N') || 0);
+  var o = {};
+  for (var i = 0; i < n; i++) o['CAT_' + i] = str.substr(i * CHUNK, CHUNK);
+  o.CAT_N = String(n);
+  p.setProperties(o);
+  for (var j = n; j < old; j++) p.deleteProperty('CAT_' + j);
+}
+
+function readCatalog_() {
+  var p = props_(), n = Number(p.getProperty('CAT_N') || 0), str = '';
+  for (var i = 0; i < n; i++) str += p.getProperty('CAT_' + i) || '';
+  return str || JSON.stringify({items: []});
+}

@@ -1,1 +1,59 @@
-LyoqCiAqIENvbnN0YW50cywgc2NyaXB0IHByb3BlcnRpZXMgYW5kIEpTT04gaGVscGVycy4KICogR2VuZXJhdGVkIGZyb20gdGhlIHNpbmdsZS1maWxlIEFwcHMgU2NyaXB0IHNvdXJjZTsgZWFjaCBmaWxlIGlzIGEgc2xpY2Ugb2YgdGhlIHNhbWUgcHJvamVjdC4KICovCi8qKgogKiBTd2VldHMgc2hvcCBjYXRhbG9nIGJhY2tlbmQ6IEdvb2dsZSBBcHBzIFNjcmlwdCB3ZWIgYXBwLCBydW5zIGluIHRoZSBzaG9wIG93bmVyJ3Mgb3duIEdvb2dsZSBhY2NvdW50LgogKgogKiBTZWN1cml0eSBtb2RlbAogKiAgLSBQdWJsaWM6IG9ubHkgR0VUIChyZWFkIHRoZSBjYXRhbG9nIEpTT04pLiBOb3RoaW5nIHNlY3JldCBpcyBldmVyIHJldHVybmVkIGJ5IEdFVC4KICogIC0gT3duZXIgd3JpdGVzIG5lZWQgYSBERVZJQ0UgVE9LRU4gKGFib3V0IDI0MCByYW5kb20gYml0cykuIFRoZSBhcHAgbmV2ZXIgY29udGFpbnMgYW4gYWRtaW4gc2VjcmV0LgogKiAgLSBBIGRldmljZSBpcyBwYWlyZWQgd2l0aCBhIG9uZS10aW1lIHBhaXJpbmcgY29kZSB0aGF0IG9ubHkgc29tZW9uZSBzaWduZWQgaW4gdG8gdGhlIG93bmVyJ3MgR29vZ2xlIGFjY291bnQKICogICAgY2FuIGNyZWF0ZSAocnVuIGNyZWF0ZVBhaXJpbmdDb2RlKCkgaW4gdGhlIHNjcmlwdCBlZGl0b3IpLiBBIGNvZGUgbGl2ZXMgMTAgbWludXRlcywgd29ya3Mgb25jZSwgYW5kCiAqICAgIGlzIGludmFsaWRhdGVkIGFmdGVyIDUgd3JvbmcgdHJpZXMuIE9ubHkgU0hBLTI1NiBoYXNoZXMgb2YgY29kZXMgYW5kIHRva2VucyBhcmUgc3RvcmVkLgogKiAgLSBPcHRpb25hbCBvd25lciBwYXNzd29yZDogc3RvcmVkIG9ubHkgYXMgYSBzYWx0ZWQgc2NyeXB0IHZlcmlmaWVyIChOPTJeMTcscj04LHA9MSwgQG5vYmxlL2hhc2hlcywgYnVuZGxlZCBiZWxvdykuCiAqICAgIFdyb25nIGd1ZXNzZXMgYmFjayBvZmYgZ2xvYmFsbHkgKDVzIGRvdWJsaW5nIHRvIDVtaW4pOyB0aGUgYmFja29mZiBuZXZlciBibG9ja3MgZXhpc3RpbmcgZGV2aWNlIHRva2VucyBvciBwYWlyaW5nLgogKiAgLSBUb2tlbnMgZXhwaXJlIGFmdGVyIDMwIGRheXMgKGZpeGVkLCBubyByZW5ld2FsKSwgYXQgbW9zdCA1IGRldmljZXMsIHJldm9rZUFsbCgpIHdpcGVzIHRoZW0uIExvc3QgcGhvbmUgb3IgZm9yZ290dGVuIHBhaXJpbmc6CiAqICAgIHJ1biByZXZva2VBbGwoKSAvIGNyZWF0ZVBhaXJpbmdDb2RlKCkgYWdhaW4gZnJvbSB0aGUgb3duZXIncyBHb29nbGUgYWNjb3VudC4KICogIC0gQmVjYXVzZSB0b2tlbnMgYXJlIGhpZ2gtZW50cm9weSB0aGVyZSBpcyBubyBsb2Nrb3V0IG9uIHRva2VuIGNoZWNrcywgc28gc3RyYW5nZXJzIGNhbid0IGxvY2sgdGhlIG93bmVyIG91dC4KICoKICogU2V0dXAgKG93bmVyJ3MgR29vZ2xlIGFjY291bnQpOiBwYXN0ZSB0aGlzIGZpbGUgaW4gYSBuZXcgQXBwcyBTY3JpcHQgcHJvamVjdCwgcnVuIHNldHVwKCkgb25jZSBhbmQgYXBwcm92ZQogKiB0aGUgbmFycm93IERyaXZlIHNjb3BlIChkcml2ZS5maWxlLCBzZWUgYXBwc3NjcmlwdC5qc29uOyBuZWVkcyB0aGUgRHJpdmUgYWR2YW5jZWQgc2VydmljZSB2MyksIHRoZW4gRGVwbG95ID4gTmV3IGRlcGxveW1lbnQgPiBXZWIgYXBwID4gRXhlY3V0ZSBhczogTWUsIFdobyBoYXMgYWNjZXNzOiBBbnlvbmUuCiAqIFB1dCB0aGUgL2V4ZWMgVVJMIGludG8gU0hPUC5hcGlVcmwgaW4gdGhlIGFwcC4KICoKICogQVBJOiBHRVQgP2FjdGlvbj1jYXRhbG9nIC0+IHtpdGVtczpbLi4uXX0uICBQT1NUIGJvZHkgaXMgSlNPTiBzZW50IGFzIHRleHQvcGxhaW4gKG5vIENPUlMgcHJlZmxpZ2h0KToKICogICB7YWN0aW9uOidwYWlyJyxjb2RlfSAtPiB7b2ssdG9rZW59IHwge2FjdGlvbjonYXV0aCcsdG9rZW59IHwge2FjdGlvbjonbG9nb3V0Jyx0b2tlbn0KICogICB7YWN0aW9uOidvcmRlcicsaWQsbmFtZSxwaG9uZSxub3RlLGxvYz86e2xhdCxsbmcsYWNjLHR9LHByZXY/LGxpbmVzOlt7aWQscX1dfSAocHVibGljLCB2YWxpZGF0ZWQsIHJhdGUgbGltaXRlZCkgLT4ge29rLGlkfQogKiAgIGN1c3RvbWVyIG93biBvcmRlcjoge2FjdGlvbjonbXlvcmRlcicsaWQsc2VjfSB8IHthY3Rpb246J29yZGVybW9kJyxpZCxzZWMsb3A6J2VkaXQnfCdjYW5jZWwnLHJ2LG5hbWUscGhvbmUsbm90ZSxsaW5lc307IG93bmVyOiB7YWN0aW9uOidvcmRlcnByZXAnLHRva2VuLGlkLG9ufQogKiAgIG93bmVyOiB7YWN0aW9uOidvcmRlcnMnLHRva2VufSB8IHthY3Rpb246J29yZGVyZG9uZScsdG9rZW4saWQsZG9uZX0gfCB7YWN0aW9uOidvcmRlcmRlbCcsdG9rZW4saWR9ICAgKHYxMjogdGhlIHJlYWQtb25seSBzdGFmZiB0b2tlbiBtYXkgY2FsbCBvcmRlcmRvbmUgd2l0aCBkb25lOnRydWUgb25seSwgb24gYSBub24tY2FuY2VsbGVkIG9yZGVyKQogKiAgIHthY3Rpb246J3NhdmUnLHRva2VuLGl0ZW1zfSB8IHthY3Rpb246J3VwbG9hZCcsdG9rZW4sbmFtZSxkYXRhKGJhc2U2NCBKUEVHKX0gLT4ge29rLHVybH0KICovCnZhciBNQVhfSVRFTVMgPSAyMDAsIE1BWF9QSE9UT1MgPSAxMiwgTUFYX0JPRFkgPSAxMjAwMDAwLCBNQVhfSU1HX0JZVEVTID0gNzAwMDAwLCBNQVhfVE9UQUxfUEhPVE9TID0gNjAwOwoKdmFyIFRPS0VOX0RBWVMgPSAzMCwgTUFYX0RFVklDRVMgPSA1LCBNQVhfT1JERVJfREVWSUNFUyA9IDMsIENPREVfTUlOVVRFUyA9IDEwLCBDT0RFX1RSSUVTID0gNTsKCnZhciBBTFBIQUJFVCA9ICdBQkNERUZHSEpLTU5QUVJTVFVWV1hZWjIzNDU2Nzg5JzsKCgpmdW5jdGlvbiBwcm9wc18oKSB7IHJldHVybiBQcm9wZXJ0aWVzU2VydmljZS5nZXRTY3JpcHRQcm9wZXJ0aWVzKCk7IH0KCmZ1bmN0aW9uIG5vd18oKSB7IHJldHVybiBuZXcgRGF0ZSgpLmdldFRpbWUoKTsgfQoKZnVuY3Rpb24gaGFzaF8ocykgewogIHJldHVybiBVdGlsaXRpZXMuYmFzZTY0RW5jb2RlV2ViU2FmZShVdGlsaXRpZXMuY29tcHV0ZURpZ2VzdChVdGlsaXRpZXMuRGlnZXN0QWxnb3JpdGhtLlNIQV8yNTYsIHMsIFV0aWxpdGllcy5DaGFyc2V0LlVURl84KSk7Cn0KCmZ1bmN0aW9uIGpzb25fKG8pIHsgcmV0dXJuIENvbnRlbnRTZXJ2aWNlLmNyZWF0ZVRleHRPdXRwdXQoSlNPTi5zdHJpbmdpZnkobykpLnNldE1pbWVUeXBlKENvbnRlbnRTZXJ2aWNlLk1pbWVUeXBlLkpTT04pOyB9CgpmdW5jdGlvbiBnZXRKc29uXyhrLCBkKSB7IHZhciB2ID0gcHJvcHNfKCkuZ2V0UHJvcGVydHkoayk7IHRyeSB7IHJldHVybiB2ID8gSlNPTi5wYXJzZSh2KSA6IGQ7IH0gY2F0Y2ggKGUpIHsgcmV0dXJuIGQ7IH0gfQoKZnVuY3Rpb24gc2V0SnNvbl8oaywgdikgeyBwcm9wc18oKS5zZXRQcm9wZXJ0eShrLCBKU09OLnN0cmluZ2lmeSh2KSk7IH0KCgpmdW5jdGlvbiBzZXR1cCgpIHsKICB2YXIgcCA9IHByb3BzXygpOwogIGlmICghcC5nZXRQcm9wZXJ0eSgnRk9MREVSX0lEJykpIHsKICAgIHAuc2V0UHJvcGVydHkoJ0ZPTERFUl9JRCcsIERyaXZlLkZpbGVzLmNyZWF0ZSh7bmFtZTogJ1N3ZWV0cyBhcHAgcGhvdG9zJywgbWltZVR5cGU6ICdhcHBsaWNhdGlvbi92bmQuZ29vZ2xlLWFwcHMuZm9sZGVyJ30pLmlkKTsKICB9CiAgaWYgKCFwLmdldFByb3BlcnR5KCdDQVRfTicpKSB3cml0ZUNhdGFsb2dfKHtpdGVtczogW119KTsKfQo=
+/**
+ * Constants, script properties and JSON helpers.
+ * Generated from the single-file Apps Script source; each file is a slice of the same project.
+ */
+/**
+ * Sweets shop catalog backend: Google Apps Script web app, runs in the shop owner's own Google account.
+ *
+ * Security model
+ *  - Public: only GET (read the catalog JSON). Nothing secret is ever returned by GET.
+ *  - Owner writes need a DEVICE TOKEN (about 240 random bits). The app never contains an admin secret.
+ *  - A device is paired with a one-time pairing code that only someone signed in to the owner's Google account
+ *    can create (run createPairingCode() in the script editor). A code lives 10 minutes, works once, and
+ *    is invalidated after 5 wrong tries. Only SHA-256 hashes of codes and tokens are stored.
+ *  - Optional owner password: stored only as a salted scrypt verifier (N=2^17,r=8,p=1, @noble/hashes, bundled below).
+ *    Wrong guesses back off globally (5s doubling to 5min); the backoff never blocks existing device tokens or pairing.
+ *  - Tokens expire after 30 days (fixed, no renewal), at most 5 devices, revokeAll() wipes them. Lost phone or forgotten pairing:
+ *    run revokeAll() / createPairingCode() again from the owner's Google account.
+ *  - Because tokens are high-entropy there is no lockout on token checks, so strangers can't lock the owner out.
+ *
+ * Setup (owner's Google account): paste this file in a new Apps Script project, run setup() once and approve
+ * the narrow Drive scope (drive.file, see appsscript.json; needs the Drive advanced service v3), then Deploy > New deployment > Web app > Execute as: Me, Who has access: Anyone.
+ * Put the /exec URL into SHOP.apiUrl in the app.
+ *
+ * API: GET ?action=catalog -> {items:[...]}.  POST body is JSON sent as text/plain (no CORS preflight):
+ *   {action:'pair',code} -> {ok,token} | {action:'auth',token} | {action:'logout',token}
+ *   {action:'order',id,name,phone,note,loc?:{lat,lng,acc,t},prev?,lines:[{id,q}]} (public, validated, rate limited) -> {ok,id}
+ *   customer own order: {action:'myorder',id,sec} | {action:'ordermod',id,sec,op:'edit'|'cancel',rv,name,phone,note,lines}; owner: {action:'orderprep',token,id,on}
+ *   owner: {action:'orders',token} | {action:'orderdone',token,id,done} | {action:'orderdel',token,id}   (v12: the read-only staff token may call orderdone with done:true only, on a non-cancelled order)
+ *   {action:'save',token,items} | {action:'upload',token,name,data(base64 JPEG)} -> {ok,url}
+ */
+var MAX_ITEMS = 200, MAX_PHOTOS = 12, MAX_BODY = 1200000, MAX_IMG_BYTES = 700000, MAX_TOTAL_PHOTOS = 600;
+
+var TOKEN_DAYS = 30, MAX_DEVICES = 5, MAX_ORDER_DEVICES = 3, CODE_MINUTES = 10, CODE_TRIES = 5;
+
+var ALPHABET = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
+
+
+function props_() { return PropertiesService.getScriptProperties(); }
+
+function now_() { return new Date().getTime(); }
+
+function hash_(s) {
+  return Utilities.base64EncodeWebSafe(Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, s, Utilities.Charset.UTF_8));
+}
+
+function json_(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }
+
+function getJson_(k, d) { var v = props_().getProperty(k); try { return v ? JSON.parse(v) : d; } catch (e) { return d; } }
+
+function setJson_(k, v) { props_().setProperty(k, JSON.stringify(v)); }
+
+
+function setup() {
+  var p = props_();
+  if (!p.getProperty('FOLDER_ID')) {
+    p.setProperty('FOLDER_ID', Drive.Files.create({name: 'Sweets app photos', mimeType: 'application/vnd.google-apps.folder'}).id);
+  }
+  if (!p.getProperty('CAT_N')) writeCatalog_({items: []});
+}

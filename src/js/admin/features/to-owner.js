@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL3RvLW93bmVyJywgZnVuY3Rpb24gKCkgewoKYXN5bmMgZnVuY3Rpb24gdG9Pd25lcigpe3dpbmRvdy5fX3BrPTE7aWYoc3RvaygpKXt0cnl7YXdhaXQgYXBpUG9zdCh7YWN0aW9uOidsb2dvdXQnLHRva2VuOnN0b2soKX0pfWNhdGNoKGUpe31MUy5kZWwoJ3N3ZWV0c19zdG9rJyl9dHJ5e2F3YWl0IGJpb0NhbGwoJ3B1c2hPZmYnKX1jYXRjaChlKXt9TFMuZGVsKCdzd2VldHNfcHN0Jyk7cGluT3BlbigpOyQoJ3Bpbm1vZGUnKS50ZXh0Q29udGVudD0n2KfYqtiz2KzZkdmEINiu2LHZiNisINin2YTZhdmI2LjZgS4g2KrZhtio2YrZh9in2Kog2KfZhNi32YTYqNin2Kog2LnZhNmJINin2YTZhdmI2KjYp9mK2YQg2K/ZhyDZiNin2YLZgdipINmE2K3YryDZhdinINiq2K/YrtmEINmD2KfZhNmF2K/ZitixINio2YbYrNin2K0uJ30KcmV0dXJuIFt0b093bmVyXTsKfSk7Cg==
+RoseApp.module('admin/to-owner', function () {
+
+async function toOwner(){window.__pk=1;if(stok()){try{await apiPost({action:'logout',token:stok()})}catch(e){}LS.del('sweets_stok')}try{await bioCall('pushOff')}catch(e){}LS.del('sweets_pst');pinOpen();$('pinmode').textContent='اتسجّل خروج الموظف. تنبيهات الطلبات على الموبايل ده واقفة لحد ما تدخل كالمدير بنجاح.'}
+return [toOwner];
+});

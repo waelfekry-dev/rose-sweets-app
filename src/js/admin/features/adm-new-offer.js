@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2FkbS1uZXctb2ZmZXInLCBmdW5jdGlvbiAoKSB7CgpmdW5jdGlvbiBhZG1OZXdPZmZlcigpe2FkUmVzZXQoKTtBRC5rPSdvJztpZigkKCdhZF9rJykpJCgnYWRfaycpLnZhbHVlPSdvJztwYWdlKCdhZG0nKTt2YXIgbT0kKCdhZF9tc2cnKTtpZihtKXttLnN0eWxlLmNvbG9yPScjMGE3JzttLnRleHRDb250ZW50PSfYudix2LYg2KzYr9mK2K8g4oCUINit2K/YryDYp9mE2LXZhtmBINmI2KfZg9iq2Kgg2KfZhNiz2LnYsSDZgtio2YQg2YjYqNi52K8g2KfZhNiu2LXZhS4nfXRyeXt3aW5kb3cuc2Nyb2xsVG8oMCwwKX1jYXRjaChlKXt9fQpyZXR1cm4gW2FkbU5ld09mZmVyXTsKfSk7Cg==
+RoseApp.module('admin/adm-new-offer', function () {
+
+function admNewOffer(){adReset();AD.k='o';if($('ad_k'))$('ad_k').value='o';page('adm');var m=$('ad_msg');if(m){m.style.color='#0a7';m.textContent='عرض جديد — حدد الصنف واكتب السعر قبل وبعد الخصم.'}try{window.scrollTo(0,0)}catch(e){}}
+return [admNewOffer];
+});

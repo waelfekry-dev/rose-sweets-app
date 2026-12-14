@@ -1,1 +1,7 @@
-Uk9TRSBTV0VFVFMgc2hvcCBhcHAg4oCUIHB1YmxpYyBzb3VyY2UgY29weS4KQ29weXJpZ2h0IChjKSAyMDI2IFdhZWwgRmVrcnkuIExpY2Vuc2VkIHVuZGVyIHRoZSBNSVQgTGljZW5zZSAoc2VlIExJQ0VOU0UpLgoKVGhpcyBwcm9qZWN0IHZlbmRvcnMgQG5vYmxlL2hhc2hlcyAoc2NyeXB0ICsgc2hhMjU2KSwgTUlUIExpY2Vuc2UsCkNvcHlyaWdodCAoYykgMjAyMiBQYXVsIE1pbGxlciAoaHR0cHM6Ly9naXRodWIuY29tL3BhdWxtaWxsci9ub2JsZS1oYXNoZXMpLgpUaGUgdmVuZG9yZWQgY29weSBsaXZlcyBpbiBzcmMvc2VydmVyLzg4LXZlbmRvci1ub2JsZS1zY3J5cHQuanMgYW5kIGlzIHVzZWQgb25seSB0bwpjb21wdXRlIGFuZCB2ZXJpZnkgdGhlIHNob3Agb3duZXIncyBwYXNzd29yZCB2ZXJpZmllci4K
+ROSE SWEETS shop app — public source copy.
+Copyright (c) 2026 Wael Fekry. Licensed under the MIT License (see LICENSE).
+
+This project vendors @noble/hashes (scrypt + sha256), MIT License,
+Copyright (c) 2022 Paul Miller (https://github.com/paulmillr/noble-hashes).
+The vendored copy lives in src/server/88-vendor-noble-scrypt.js and is used only to
+compute and verify the shop owner's password verifier.

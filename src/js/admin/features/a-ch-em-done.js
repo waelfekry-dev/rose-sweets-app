@@ -1,1 +1,6 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2EtY2gtZW0tZG9uZScsIGZ1bmN0aW9uICgpIHsKCmFzeW5jIGZ1bmN0aW9uIGFDaEVtRG9uZSgpe2NvbnN0IHI9YXdhaXQgYXBpUG9zdCh7YWN0aW9uOidjaGVtYWlsZG9uZScsdG9rZW46bXlUb2soKSxjb2RlOiQoJ21fZWMnKS52YWx1ZS50cmltKCl9KTskKCdtX2VycicpLnN0eWxlLmNvbG9yPXImJnIub2s/JyMwNzAnOicjYTAwJzsKaWYociYmci5vayl7JCgnbV9zMicpLnN0eWxlLmRpc3BsYXk9J25vbmUnOyQoJ21fbmVtJykudmFsdWU9Jyc7JCgnbV9wdzInKS52YWx1ZT0nJzskKCdtX2VycicpLnRleHRDb250ZW50PSfYp9mE2KXZitmF2YrZhCDYp9iq2KPZg9ivINmI2KfYqtit2YHYuC4nfWVsc2UgJCgnbV9lcnInKS50ZXh0Q29udGVudD1hZXJyKHIpfQpyZXR1cm4gW2FDaEVtRG9uZV07Cn0pOwo=
+RoseApp.module('admin/a-ch-em-done', function () {
+
+async function aChEmDone(){const r=await apiPost({action:'chemaildone',token:myTok(),code:$('m_ec').value.trim()});$('m_err').style.color=r&&r.ok?'#070':'#a00';
+if(r&&r.ok){$('m_s2').style.display='none';$('m_nem').value='';$('m_pw2').value='';$('m_err').textContent='الإيميل اتأكد واتحفظ.'}else $('m_err').textContent=aerr(r)}
+return [aChEmDone];
+});

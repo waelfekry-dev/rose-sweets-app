@@ -1,1 +1,7 @@
-aW1wb3J0IHsgdGVzdCB9IGZyb20gJ25vZGU6dGVzdCc7CmltcG9ydCB7IGNoZWNrTW9kdWxlIH0gZnJvbSAnLi4vLi4vaGVscGVycy9tb2R1bGVzLm1qcyc7Cgp0ZXN0KCdtb2R1bGUgc2hvcC9jb2RlLWNoayBpcyBzZWxmLWNvbnRhaW5lZCcsICgpID0+IHsKICBjb25zdCB7IGZ1bmN0aW9ucyB9ID0gY2hlY2tNb2R1bGUoJ3NyYy9qcy9zaG9wL2ZlYXR1cmVzL2NvZGUtY2hrLmpzJywgJ3Nob3AvY29kZS1jaGsnKTsKICBpZiAoIWZ1bmN0aW9ucy5sZW5ndGgpIHRocm93IG5ldyBFcnJvcignbW9kdWxlIHJlZ2lzdGVycyBubyBmdW5jdGlvbicpOwp9KTsK
+import { test } from 'node:test';
+import { checkModule } from '../../helpers/modules.mjs';
+
+test('module shop/code-chk is self-contained', () => {
+  const { functions } = checkModule('src/js/shop/features/code-chk.js', 'shop/code-chk');
+  if (!functions.length) throw new Error('module registers no function');
+});

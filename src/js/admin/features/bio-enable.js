@@ -1,1 +1,7 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2Jpby1lbmFibGUnLCBmdW5jdGlvbiAoKSB7CgpmdW5jdGlvbiBiaW9DYWxsKGZuLGEpe3JldHVybiBuZXcgUHJvbWlzZShyZXM9PntpZighKHdpbmRvdy5OYXRpdmUmJk5hdGl2ZVtmbl0pKXJldHVybiByZXMoe2U6J25vbmUnfSk7Y29uc3QgaWQ9J3InKygrK3NlcSk7cGVuZFtpZF09dD0+e3RyeXtyZXMoSlNPTi5wYXJzZSh0KSl9Y2F0Y2goZSl7cmVzKHtlOidlcnInfSl9fTtpZihhPT09dW5kZWZpbmVkKU5hdGl2ZVtmbl0oaWQpO2Vsc2UgTmF0aXZlW2ZuXShpZCxhKX0pfQoKYXN5bmMgZnVuY3Rpb24gYmlvRW5hYmxlKCl7Y29uc3QgbT0kKCdiaW9tc2cnKTtpZihtKW0udGV4dENvbnRlbnQ9Jyc7Y29uc3Qgcj1hd2FpdCBiaW9DYWxsKCdiaW9FbmFibGUnLHRvaygpKTtpZihyJiZyLm9rKXtMUy5kZWwoJ3N3ZWV0c190b2snKTtiaW9SZW5kZXIoKX1lbHNlIGlmKG0pbS50ZXh0Q29udGVudD1yJiZyLmU9PT0nY2FuY2VsJz8n2KfYqtmE2LrZiSc6J9mF2KfZgtiv2LHZhtin2LQg2YbZgdi52ZHZhCDYp9mE2YjYtC/Yp9mE2KjYtdmF2Kkg2LnZhNmJINin2YTZhdmI2KjYp9mK2YQg2K/Zhyd9CnJldHVybiBbYmlvQ2FsbCwgYmlvRW5hYmxlXTsKfSk7Cg==
+RoseApp.module('admin/bio-enable', function () {
+
+function bioCall(fn,a){return new Promise(res=>{if(!(window.Native&&Native[fn]))return res({e:'none'});const id='r'+(++seq);pend[id]=t=>{try{res(JSON.parse(t))}catch(e){res({e:'err'})}};if(a===undefined)Native[fn](id);else Native[fn](id,a)})}
+
+async function bioEnable(){const m=$('biomsg');if(m)m.textContent='';const r=await bioCall('bioEnable',tok());if(r&&r.ok){LS.del('sweets_tok');bioRender()}else if(m)m.textContent=r&&r.e==='cancel'?'اتلغى':'ماقدرناش نفعّل الوش/البصمة على الموبايل ده'}
+return [bioCall, bioEnable];
+});

@@ -1,1 +1,18 @@
-LyoqCiAqIEFjdGlvbiBgb3JkZXJwYXlgLgogKiBSb3V0ZXI6IHNyYy9zZXJ2ZXIvNzUtYXBpLXBvc3QuanMgKGRpc3BhdGNoIHRhYmxlKS4KICovCmZ1bmN0aW9uIGFjdF9vcmRlcnBheShiLCBzYywgaW5mbykgewp2YXIgeWlkID0gU3RyaW5nKGIuaWQgfHwgJycpLCB5c3QgPSBTdHJpbmcoYi5zdCB8fCAnJyksIHlhbSA9IE51bWJlcihiLmFtdCksIHlmID0gZmFsc2U7CiAgICAgIGlmICghL14odW5wYWlkfHBhaWR8cGFydHxyZWopJC8udGVzdCh5c3QpKSByZXR1cm4ganNvbl8oe29rOiBmYWxzZSwgZXJyb3I6ICdzdCd9KTsKICAgICAgdmFyIHlvID0gc3dlZXBEb25lXygpOwogICAgICB5by5mb3JFYWNoKGZ1bmN0aW9uICh4KSB7CiAgICAgICAgaWYgKHguaWQgIT09IHlpZCkgcmV0dXJuOyB5ZiA9IHRydWU7CiAgICAgICAgdmFyIG9wMCA9ICh4LnBheSAmJiB0eXBlb2YgeC5wYXkgPT09ICdvYmplY3QnKSA/IHgucGF5IDoge307CiAgICAgICAgaWYgKHlzdCA9PT0gJ3VucGFpZCcpIHsgZGVsZXRlIHgucGF5OyB9IGVsc2UgeyB4LnBheSA9IHtzdDogeXN0LCBhbXQ6ICh5c3QgPT09ICdwYXJ0JyAmJiBpc0Zpbml0ZSh5YW0pICYmIHlhbSA+IDApID8gTWF0aC5yb3VuZCh5YW0gKiAxMDApIC8gMTAwIDogMCwgdDogbm93XygpfTsgaWYgKG9wMC5yZWYpIHgucGF5LnJlZiA9IG9wMC5yZWY7IGlmIChvcDAucHJvb2YpIHgucGF5LnByb29mID0gb3AwLnByb29mOyBpZiAob3AwLnVwZikgeC5wYXkudXBmID0gb3AwLnVwZjsgfQogICAgICB9KTsKICAgICAgaWYgKCF5ZikgcmV0dXJuIGpzb25fKHtvazogZmFsc2UsIGVycm9yOiAnbWlzc2luZyd9KTsKICAgICAgd3JpdGVPcmRlcnNfKHlvKTsKICAgICAgdHJ5IHsgaWYgKHlzdCA9PT0gJ3BhaWQnKSB5by5mb3JFYWNoKGZ1bmN0aW9uICh4KSB7IGlmICh4LmlkID09PSB5aWQgJiYgeC5mdCkgY3VzdFB1c2hfKHguZnQsICfYqtmFINiq2KPZg9mK2K8g2KfZhNiv2YHYuScpOyB9KTsgfSBjYXRjaCAoZWM0KSB7fQogICAgICByZXR1cm4ganNvbl8oe29rOiB0cnVlfSk7Cn0K
+/**
+ * Action `orderpay`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_orderpay(b, sc, info) {
+var yid = String(b.id || ''), yst = String(b.st || ''), yam = Number(b.amt), yf = false;
+      if (!/^(unpaid|paid|part|rej)$/.test(yst)) return json_({ok: false, error: 'st'});
+      var yo = sweepDone_();
+      yo.forEach(function (x) {
+        if (x.id !== yid) return; yf = true;
+        var op0 = (x.pay && typeof x.pay === 'object') ? x.pay : {};
+        if (yst === 'unpaid') { delete x.pay; } else { x.pay = {st: yst, amt: (yst === 'part' && isFinite(yam) && yam > 0) ? Math.round(yam * 100) / 100 : 0, t: now_()}; if (op0.ref) x.pay.ref = op0.ref; if (op0.proof) x.pay.proof = op0.proof; if (op0.upf) x.pay.upf = op0.upf; }
+      });
+      if (!yf) return json_({ok: false, error: 'missing'});
+      writeOrders_(yo);
+      try { if (yst === 'paid') yo.forEach(function (x) { if (x.id === yid && x.ft) custPush_(x.ft, 'تم تأكيد الدفع'); }); } catch (ec4) {}
+      return json_({ok: true});
+}

@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2N4LW9wZW4nLCBmdW5jdGlvbiAoKSB7Cgphc3luYyBmdW5jdGlvbiBjeE9wZW4oKXtwYWdlKCdjeHAnKTskKCdjeF9sbScpLnRleHRDb250ZW50PScnO2NvbnN0IHI9YXdhaXQgYXBpUG9zdCh7YWN0aW9uOidjeGdldCcsdG9rZW46dG9rKCl9KTtpZighcnx8IXIub2speyQoJ2N4X2xtJykudGV4dENvbnRlbnQ9ciYmci5lcnJvcj09PSdhdXRoJz8n2KfZhtiq2YfYqiDYtdmE2KfYrdmK2Kkg2KfZhNiv2K7ZiNmELiDYp9ix2KzYuSDZiNin2K/YrtmEINiq2KfZhtmKJzon2YXZgtiv2LHYqti0INij2K3ZhdmR2YQuINis2LHZkdioINiq2KfZhtmKJztyZXR1cm59Q1hEPXI7Y3hEcmF3KCl9CnJldHVybiBbY3hPcGVuXTsKfSk7Cg==
+RoseApp.module('admin/cx-open', function () {
+
+async function cxOpen(){page('cxp');$('cx_lm').textContent='';const r=await apiPost({action:'cxget',token:tok()});if(!r||!r.ok){$('cx_lm').textContent=r&&r.error==='auth'?'انتهت صلاحية الدخول. ارجع وادخل تاني':'مقدرتش أحمّل. جرّب تاني';return}CXD=r;cxDraw()}
+return [cxOpen];
+});

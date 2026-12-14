@@ -1,1 +1,7 @@
-LyoqCiAqIEFjdGlvbiBgY3hnZXRgLgogKiBSb3V0ZXI6IHNyYy9zZXJ2ZXIvNzUtYXBpLXBvc3QuanMgKGRpc3BhdGNoIHRhYmxlKS4KICovCmZ1bmN0aW9uIGFjdF9jeGdldChiLCBzYywgaW5mbykgewpyZXR1cm4ganNvbl8oe29rOiB0cnVlLCBsb3k6IGxveUNmZ18oKSwgc3ViczogZ2V0SnNvbl8oJ1NVQlMnLCBbXSksIHJhdGVzOiByYXRlc0dldF8oKX0pOwp9Cg==
+/**
+ * Action `cxget`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_cxget(b, sc, info) {
+return json_({ok: true, loy: loyCfg_(), subs: getJson_('SUBS', []), rates: ratesGet_()});
+}

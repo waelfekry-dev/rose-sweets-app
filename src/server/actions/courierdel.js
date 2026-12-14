@@ -1,1 +1,13 @@
-LyoqCiAqIEFjdGlvbiBgY291cmllcmRlbGAuCiAqIFJvdXRlcjogc3JjL3NlcnZlci83NS1hcGktcG9zdC5qcyAoZGlzcGF0Y2ggdGFibGUpLgogKi8KZnVuY3Rpb24gYWN0X2NvdXJpZXJkZWwoYiwgc2MsIGluZm8pIHsKaWYgKHNjICE9PSAnZnVsbCcpIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ3Njb3BlJ30pOwogICAgICB2YXIgZGQgPSBTdHJpbmcoYi5pZCB8fCAnJyksIGRkbCA9IGNvdXJpZXJzXygpLCBkZm91bmQgPSBmYWxzZTsKICAgICAgdmFyIGRrZWVwID0gZGRsLmZpbHRlcihmdW5jdGlvbiAoYykgeyBpZiAoU3RyaW5nKGMuaWQpID09PSBkZCkgeyBkZm91bmQgPSB0cnVlOyByZXR1cm4gZmFsc2U7IH0gcmV0dXJuIHRydWU7IH0pOwogICAgICBpZiAoIWRmb3VuZCkgcmV0dXJuIGpzb25fKHtvazogZmFsc2UsIGVycm9yOiAnbWlzc2luZyd9KTsKICAgICAgc2F2ZUNvdXJpZXJzXyhka2VlcCk7CiAgICAgIHRyeSB7IHZhciBkc2lkID0gZGQ7IHNldEpzb25fKCdUT0tFTlMnLCBnZXRKc29uXygnVE9LRU5TJywgW10pLmZpbHRlcihmdW5jdGlvbiAoeCkgeyByZXR1cm4gISh4LmsgPT09ICdkJyAmJiBTdHJpbmcoeC51KSA9PT0gZHNpZCk7IH0pKTsgfSBjYXRjaCAoZSkge30KICAgICAgcmV0dXJuIGpzb25fKHtvazogdHJ1ZSwgbGlzdDogZGtlZXAubWFwKGZ1bmN0aW9uIChjKSB7IHJldHVybiB7aWQ6IGMuaWQsIG5hbWU6IGMubmFtZSwgcGhvbmU6IGMucGhvbmUgfHwgJycsIGNvZGU6IFN0cmluZyhjLmNvZGUpLCBvbjogYy5vbiAhPT0gZmFsc2V9OyB9KX0pOwp9Cg==
+/**
+ * Action `courierdel`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_courierdel(b, sc, info) {
+if (sc !== 'full') return json_({ok: false, error: 'scope'});
+      var dd = String(b.id || ''), ddl = couriers_(), dfound = false;
+      var dkeep = ddl.filter(function (c) { if (String(c.id) === dd) { dfound = true; return false; } return true; });
+      if (!dfound) return json_({ok: false, error: 'missing'});
+      saveCouriers_(dkeep);
+      try { var dsid = dd; setJson_('TOKENS', getJson_('TOKENS', []).filter(function (x) { return !(x.k === 'd' && String(x.u) === dsid); })); } catch (e) {}
+      return json_({ok: true, list: dkeep.map(function (c) { return {id: c.id, name: c.name, phone: c.phone || '', code: String(c.code), on: c.on !== false}; })});
+}

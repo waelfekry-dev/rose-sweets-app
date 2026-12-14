@@ -1,1 +1,232 @@
-LyoqCiAqIE9yZGVyIHN0b3JhZ2UsIHZhbGlkYXRpb24gYW5kIG9yZGVyIHBsYWNlbWVudC4KICogR2VuZXJhdGVkIGZyb20gdGhlIHNpbmdsZS1maWxlIEFwcHMgU2NyaXB0IHNvdXJjZTsgZWFjaCBmaWxlIGlzIGEgc2xpY2Ugb2YgdGhlIHNhbWUgcHJvamVjdC4KICovCgoKCi8vIC0tLS0tLS0tLS0gY3VzdG9tZXIgb3JkZXJzIChzdG9yZWQgcHJpdmF0ZWx5IGluIHNjcmlwdCBwcm9wZXJ0aWVzLCBjaHVua2VkOyBuZXZlciByZXR1cm5lZCBieSBHRVQpIC0tLS0tLS0tLS0KdmFyIE1BWF9PUkRFUlMgPSAxMDAsIE1BWF9PUkRfQ0hBUlMgPSAxMjAwMDAsIE9SRF9IT1VSX0dMT0JBTCA9IDMwLCBPUkRfSE9VUl9QSE9ORSA9IDM7Cgp2YXIgT1JEX1AgPSAnT1JEXyc7Cgp2YXIgT1JEX0JLID0gJ0JLXyc7CgovKiogU3RyaWN0IHJlYWQuIE5ldmVyIHJldHVybnMgYW4gZW1wdHkgbGlzdCBhcyBhIHN0YW5kLWluIGZvciBhIGZhaWxlZCByZWFkLiAqLwpmdW5jdGlvbiByZWFkT3JkZXJzU3RyaWN0XygpIHsKICB2YXIgcCA9IHByb3BzXygpLCBuID0gTnVtYmVyKHAuZ2V0UHJvcGVydHkoT1JEX1AgKyAnTicpIHx8IDApOwogIGlmICghbikgcmV0dXJuIHsgb2s6IHRydWUsIGxpc3Q6IFtdLCByYXc6ICcnIH07CiAgdmFyIHN0ciA9ICcnOwogIGZvciAodmFyIGkgPSAwOyBpIDwgbjsgaSsrKSB7CiAgICB2YXIgcGFydCA9IHAuZ2V0UHJvcGVydHkoT1JEX1AgKyBpKTsKICAgIGlmICh0eXBlb2YgcGFydCAhPT0gJ3N0cmluZycpIHJldHVybiB7IG9rOiBmYWxzZSwgZXJyOiAnbWlzc2luZ19jaHVua18nICsgaSB9OwogICAgc3RyICs9IHBhcnQ7CiAgfQogIGlmICghc3RyKSByZXR1cm4geyBvazogZmFsc2UsIGVycjogJ2VtcHR5X3dpdGhfbicgfTsKICB2YXIgYTsKICB0cnkgeyBhID0gSlNPTi5wYXJzZShzdHIpOyB9IGNhdGNoIChlKSB7IHJldHVybiB7IG9rOiBmYWxzZSwgZXJyOiAncGFyc2UnIH07IH0KICBpZiAoIUFycmF5LmlzQXJyYXkoYSkpIHJldHVybiB7IG9rOiBmYWxzZSwgZXJyOiAnbm90X2FycmF5JyB9OwogIHJldHVybiB7IG9rOiB0cnVlLCBsaXN0OiBhLCByYXc6IHN0ciB9Owp9CgovKiogUmVhZHMgb3JkZXJzLiBUaHJvd3Mgb24gYSBmYWlsZWQgcmVhZDsgbmV2ZXIgdHJlYXRzIGEgZmFpbHVyZSBhcyAibm8gb3JkZXJzIi4gKi8KZnVuY3Rpb24gcmVhZE9yZGVyc18oKSB7CiAgdmFyIHIgPSByZWFkT3JkZXJzU3RyaWN0XygpOwogIGlmICghci5vaykgdGhyb3cgbmV3IEVycm9yKCdPUkRFUlNfUkVBRF9GQUlMRUQ6JyArIHIuZXJyKTsKICByZXR1cm4gci5saXN0Owp9CgovKiogS2VlcHMgYSBmdWxsIHNuYXBzaG90IG9mIHRoZSBjdXJyZW50IG9yZGVycyBKU09OIGluIERyaXZlIHNvIGEgYmFkIHdyaXRlIGNhbiBiZSB1bmRvbmUuICovCi8qKiBDcmVhdGVzIHRoZSB2ZXJ5IGZpcnN0IGJhY2t1cCBzbmFwc2hvdCBpZiBub25lIGV4aXN0cyB5ZXQgKGJlZm9yZSBhbnkgd3JpdGUgY2FuIGhhcHBlbikuICovCi8qKiBDcmVhdGVzIHRoZSB2ZXJ5IGZpcnN0IGJhY2t1cCBzbmFwc2hvdCBpZiBub25lIGV4aXN0cyB5ZXQgKGJlZm9yZSBhbnkgd3JpdGUgY2FuIGhhcHBlbikuICovCmZ1bmN0aW9uIGVuc3VyZUJhY2t1cF8obGlzdCkgewogIHRyeSB7IGlmICghcHJvcHNfKCkuZ2V0UHJvcGVydHkoT1JEX0JLICsgJ04nKSkgYmFja3VwT3JkZXJzXyhKU09OLnN0cmluZ2lmeShsaXN0IHx8IFtdKSk7IH0gY2F0Y2ggKGUpIHt9Cn0KCi8qKiBGdWxsIHNuYXBzaG90IG9mIHRoZSBjdXJyZW50IG9yZGVycyBKU09OIGtlcHQgaW4gc2NyaXB0IHByb3BlcnRpZXMgKGxhc3QgMyBzbG90cyksIHZlcmlmaWVkIGFmdGVyIHdyaXRlLiAqLwpmdW5jdGlvbiBiYWNrdXBPcmRlcnNfKHJhdykgewogIHRyeSB7CiAgICB2YXIgcCA9IHByb3BzXygpLCBzID0gU3RyaW5nKHJhdyB8fCAnJyk7CiAgICB2YXIgbiA9IE51bWJlcihwLmdldFByb3BlcnR5KE9SRF9CSyArICdOJykgfHwgMCksIHNsb3QgPSBuICUgMzsKICAgIHZhciBwYXJ0cyA9IE1hdGguY2VpbChzLmxlbmd0aCAvIENIVU5LKSB8fCAxLCBvID0ge30sIGk7CiAgICBmb3IgKGkgPSAwOyBpIDwgNDA7IGkrKykgeyBpZiAocC5nZXRQcm9wZXJ0eShPUkRfQksgKyBzbG90ICsgJ18nICsgaSkgIT09IG51bGwpIHAuZGVsZXRlUHJvcGVydHkoT1JEX0JLICsgc2xvdCArICdfJyArIGkpOyB9CiAgICBmb3IgKGkgPSAwOyBpIDwgcGFydHM7IGkrKykgb1tPUkRfQksgKyBzbG90ICsgJ18nICsgaV0gPSBzLnN1YnN0cihpICogQ0hVTkssIENIVU5LKTsKICAgIG9bT1JEX0JLICsgc2xvdCArICdfTiddID0gU3RyaW5nKHBhcnRzKTsKICAgIG9bT1JEX0JLICsgc2xvdCArICdfQVQnXSA9IG5ldyBEYXRlKCkudG9JU09TdHJpbmcoKTsKICAgIG9bT1JEX0JLICsgJ04nXSA9IFN0cmluZyhuICsgMSk7CiAgICBwLnNldFByb3BlcnRpZXMobyk7CiAgICB2YXIgYmFjayA9ICcnOwogICAgZm9yIChpID0gMDsgaSA8IHBhcnRzOyBpKyspIGJhY2sgKz0gcC5nZXRQcm9wZXJ0eShPUkRfQksgKyBzbG90ICsgJ18nICsgaSkgfHwgJyc7CiAgICByZXR1cm4gYmFjayA9PT0gczsKICB9IGNhdGNoIChlKSB7IHJldHVybiBmYWxzZTsgfQp9CgpmdW5jdGlvbiBvcmRCYWtJbmZvXygpIHsKICB2YXIgcCA9IHByb3BzXygpLCBuID0gTnVtYmVyKHAuZ2V0UHJvcGVydHkoT1JEX0JLICsgJ04nKSB8fCAwKSwgY3VyID0gcmVhZE9yZGVyc1N0cmljdF8oKTsKICB2YXIgb3V0ID0geyBvazogdHJ1ZSwgY291bnQ6IG4sIGF0OiAnJywgbGVuOiAwLCBzYW1lOiBmYWxzZSB9OwogIGlmICghbikgcmV0dXJuIG91dDsKICB2YXIgc2xvdCA9IChuIC0gMSkgJSAzLCBwYXJ0cyA9IE51bWJlcihwLmdldFByb3BlcnR5KE9SRF9CSyArIHNsb3QgKyAnX04nKSB8fCAwKSwgc3RyID0gJycsIGk7CiAgZm9yIChpID0gMDsgaSA8IHBhcnRzOyBpKyspIHN0ciArPSBwLmdldFByb3BlcnR5KE9SRF9CSyArIHNsb3QgKyAnXycgKyBpKSB8fCAnJzsKICBvdXQuYXQgPSBwLmdldFByb3BlcnR5KE9SRF9CSyArIHNsb3QgKyAnX0FUJykgfHwgJyc7CiAgb3V0LmxlbiA9IHN0ci5sZW5ndGg7CiAgb3V0LnNhbWUgPSBjdXIub2sgPyAoc3RyID09PSBKU09OLnN0cmluZ2lmeShjdXIubGlzdCkpIDogZmFsc2U7CiAgcmV0dXJuIG91dDsKfQoKZnVuY3Rpb24gd3JpdGVPcmRlcnNfKGFyciwgYWxsb3dFbXB0eSkgewogIHZhciBjdXIgPSByZWFkT3JkZXJzU3RyaWN0XygpOwogIGlmICghY3VyLm9rKSB0aHJvdyBuZXcgRXJyb3IoJ09SREVSU19XUklURV9CTE9DS0VEX1JFQURfRkFJTEVEOicgKyBjdXIuZXJyKTsKICBpZiAoIUFycmF5LmlzQXJyYXkoYXJyKSkgdGhyb3cgbmV3IEVycm9yKCdPUkRFUlNfV1JJVEVfQkFEX0xJU1QnKTsKICBpZiAoIWFyci5sZW5ndGggJiYgY3VyLmxpc3QubGVuZ3RoID4gMSAmJiAhYWxsb3dFbXB0eSkgdGhyb3cgbmV3IEVycm9yKCdPUkRFUlNfV1JJVEVfUkVGVVNFRF9FTVBUWScpOwogIGlmICghYmFja3VwT3JkZXJzXyhjdXIucmF3KSkgdGhyb3cgbmV3IEVycm9yKCdPUkRFUlNfQkFDS1VQX0ZBSUxFRCcpOwogIHZhciBzdHIgPSBKU09OLnN0cmluZ2lmeShhcnIpLCBwID0gcHJvcHNfKCksIG4gPSBNYXRoLmNlaWwoc3RyLmxlbmd0aCAvIENIVU5LKSB8fCAxLCBvbGQgPSBOdW1iZXIocC5nZXRQcm9wZXJ0eShPUkRfUCArICdOJykgfHwgMCksIG8gPSB7fTsKICBmb3IgKHZhciBpID0gMDsgaSA8IG47IGkrKykgb1tPUkRfUCArIGldID0gc3RyLnN1YnN0cihpICogQ0hVTkssIENIVU5LKTsKICBvW09SRF9QICsgJ04nXSA9IFN0cmluZyhuKTsKICBwLnNldFByb3BlcnRpZXMobyk7CiAgZm9yICh2YXIgaiA9IG47IGogPCBvbGQ7IGorKykgcC5kZWxldGVQcm9wZXJ0eShPUkRfUCArIGopOwogIHZhciBjaGsgPSByZWFkT3JkZXJzU3RyaWN0XygpOwogIGlmICghY2hrLm9rIHx8IEpTT04uc3RyaW5naWZ5KGNoay5saXN0KSAhPT0gc3RyKSB0aHJvdyBuZXcgRXJyb3IoJ09SREVSU19XUklURV9WRVJJRllfRkFJTEVEJyk7CiAgcmV0dXJuIHRydWU7Cn0KCi8qKiBDYW5vbmljYWwgcGhvbmU6IGRpZ2l0cyBvbmx5LCBFZ3lwdGlhbiArMjAgLyAwMDIwIC8gMjAgZm9ybXMgYmVjb21lIDAxeHh4eHh4eHh4LiBSZXR1cm5zICcnIGlmIGludmFsaWQuICovCmZ1bmN0aW9uIG5vcm1QaG9uZV8ocCkgewogIHZhciBzID0gU3RyaW5nKHAgfHwgJycpLnJlcGxhY2UoL1tcdTA2NjAtXHUwNjY5XS9nLCBmdW5jdGlvbiAoYykgeyByZXR1cm4gU3RyaW5nKGMuY2hhckNvZGVBdCgwKSAtIDE2MzIpOyB9KS5yZXBsYWNlKC9bXHUwNkYwLVx1MDZGOV0vZywgZnVuY3Rpb24gKGMpIHsgcmV0dXJuIFN0cmluZyhjLmNoYXJDb2RlQXQoMCkgLSAxNzc2KTsgfSk7IC8vIGFyLWRpZ2l0cwogIHMgPSBzLnJlcGxhY2UoL1tcc1wtKCkuXS9nLCAnJyk7CiAgaWYgKHMuY2hhckF0KDApID09PSAnKycpIHMgPSBzLnNsaWNlKDEpOyBlbHNlIGlmIChzLnNsaWNlKDAsIDIpID09PSAnMDAnKSBzID0gcy5zbGljZSgyKTsKICB2YXIgbSA9IC9eMjAoMVxkezl9KSQvLmV4ZWMocyk7CiAgaWYgKG0pIHMgPSAnMCcgKyBtWzFdOwogIGlmICghL14wMVswMTI1XVxkezh9JC8udGVzdChzKSkgcmV0dXJuICcnOwogIHJldHVybiBzOwp9CgovKiogT3duZXItYXBwcm92ZWQgcnVsZTogYW4gb3JkZXIgdGhlIG93bmVyIG1hcmtlZCBkb25lIGlzIGRlbGV0ZWQgNyBkYXlzIGFmdGVyIHRoZSBtYXJrLiBPbmx5IGRvbmU9PT10cnVlIG9yZGVycyB3aXRoIGEgc3RvcmVkIG1hcmsgdGltZSBhcmUgZXZlciByZW1vdmVkOyBwZW5kaW5nIG9yIHVuLW1hcmtlZCBvcmRlcnMgbmV2ZXIgYXJlLgogKiAgUnVucyBpbnNpZGUgbm9ybWFsIHJlcXVlc3RzIChhbHJlYWR5IHVuZGVyIHRoZSBzY3JpcHQgbG9jayksIHNvIHRoZXJlIGlzIG5vIGJhY2tncm91bmQgdHJpZ2dlciBhbmQgbm8gZXh0cmEgcGVybWlzc2lvbi4gT3JkZXJzIG1hcmtlZCBkb25lIGJlZm9yZSB0aGlzIHJ1bGUgaGF2ZSBubyBtYXJrIHRpbWUgeWV0OiB0aGV5IGdldCBvbmUgbm93IGFuZCBzdGFydCB0aGVpciA3IGRheXMgdGhlbi4gKi8KdmFyIERPTkVfS0VFUF9NUyA9IDcgKiA4NjQwMDAwMDsKCmZ1bmN0aW9uIHN3ZWVwRG9uZV8oKSB7CiAgdmFyIGEgPSByZWFkT3JkZXJzXygpLCBuMCA9IG5vd18oKSwgY2hhbmdlZCA9IGZhbHNlLCBrZWVwID0gW107CiAgZW5zdXJlQmFja3VwXyhhKTsKICBmb3IgKHZhciBpID0gMDsgaSA8IGEubGVuZ3RoOyBpKyspIHsKICAgIHZhciB4ID0gYVtpXTsKICAgIGlmICh0eXBlb2YgeC5jeCA9PT0gJ251bWJlcicgJiYgbjAgLSB4LmN4ID49IERPTkVfS0VFUF9NUykgeyBjaGFuZ2VkID0gdHJ1ZTsgcHJvb2ZUcmFzaF8oeCk7IGNvbnRpbnVlOyB9CiAgICBpZiAoeC5kb25lID09PSB0cnVlKSB7CiAgICAgIGlmICh0eXBlb2YgeC5kdCAhPT0gJ251bWJlcicpIHsgeC5kdCA9IG4wOyBjaGFuZ2VkID0gdHJ1ZTsgfQogICAgICBlbHNlIGlmIChuMCAtIHguZHQgPj0gRE9ORV9LRUVQX01TKSB7IGNoYW5nZWQgPSB0cnVlOyBwcm9vZlRyYXNoXyh4KTsgY29udGludWU7IH0KICAgIH0KICAgIGtlZXAucHVzaCh4KTsKICB9CiAgaWYgKGNoYW5nZWQpIHdyaXRlT3JkZXJzXyhrZWVwLCB0cnVlKTsKICByZXR1cm4ga2VlcDsKfQoKLyoqIFB1YmxpYywgdmFsaWRhdGVkIGFnYWluc3QgdGhlIHNlcnZlciBjYXRhbG9nLiBSZXR1cm5zIHtvayxpZH0gb25seSBhZnRlciB0aGUgb3JkZXIgaXMgc3RvcmVkLiAqLwpmdW5jdGlvbiBwbGFjZU9yZGVyXyhiKSB7CiAgdmFyIGlkID0gU3RyaW5nKGIuaWQgfHwgJycpOwogIGlmICghL15bQS1aYS16MC05Xy1dezEyLDQwfSQvLnRlc3QoaWQpKSByZXR1cm4ge29rOiBmYWxzZSwgZXJyb3I6ICdiYWQnfTsKICB2YXIgbmFtZSA9IFN0cmluZyhiLm5hbWUgfHwgJycpLnJlcGxhY2UoL1xzKy9nLCAnICcpLnRyaW0oKS5zbGljZSgwLCA2MCk7CiAgdmFyIHBob25lID0gbm9ybVBob25lXyhiLnBob25lKTsKICB2YXIgbm90ZSA9IFN0cmluZyhiLm5vdGUgfHwgJycpLnRyaW0oKS5zbGljZSgwLCAzMDApOwogIGlmICghbmFtZSB8fCAhcGhvbmUpIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ2NvbnRhY3QnfTsKICBpZiAoIUFycmF5LmlzQXJyYXkoYi5saW5lcykgfHwgYi5saW5lcy5sZW5ndGggPCAxIHx8IGIubGluZXMubGVuZ3RoID4gMzApIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ2xpbmVzJ307CiAgdmFyIHJhdyA9IGIubGluZXMubWFwKGZ1bmN0aW9uIChsKSB7IGwgPSBsIHx8IHt9OyByZXR1cm4gW1N0cmluZyhsLmlkKSwgTnVtYmVyKGwucSldOyB9KS5zb3J0KCk7CiAgdmFyIHJsMCA9IG51bGw7CiAgaWYgKGIubG9jICYmIHR5cGVvZiBiLmxvYyA9PT0gJ29iamVjdCcpIHJsMCA9IFtNYXRoLnJvdW5kKE51bWJlcihiLmxvYy5sYXQpICogMWU1KSAvIDFlNSwgTWF0aC5yb3VuZChOdW1iZXIoYi5sb2MubG5nKSAqIDFlNSkgLyAxZTUsIE51bWJlcihiLmxvYy5hY2MpXTsKICB2YXIgcGgwID0gaGFzaF8oSlNPTi5zdHJpbmdpZnkoW25hbWUsIHBob25lLCBub3RlLCByYXcsIHJsMF0pKTsKICB2YXIgb3JkZXJzID0gc3dlZXBEb25lXygpOwogIC8vIElkZW1wb3RlbnQgcmV0cnkgZmlyc3Q6IGFuIGFscmVhZHkgc3RvcmVkIGlkIG5ldmVyIGZhaWxzIG9uIGNhdGFsb2cgY2hhbmdlcywgdGltZSBvciByYXRlIGxpbWl0cy4KICBmb3IgKHZhciBrID0gMDsgayA8IG9yZGVycy5sZW5ndGg7IGsrKykgewogICAgaWYgKG9yZGVyc1trXS5pZCA9PT0gaWQpIHJldHVybiBvcmRlcnNba10ucGggPT09IHBoMCA/IHtvazogdHJ1ZSwgaWQ6IGlkLCBkdXA6IHRydWV9IDoge29rOiBmYWxzZSwgZXJyb3I6ICdjb25mbGljdCd9OwogIH0KICB2YXIgbG9jID0gbnVsbDsKICBpZiAoYi5sb2MpIHsKICAgIHZhciBsYSA9IE51bWJlcihiLmxvYy5sYXQpLCBsbyA9IE51bWJlcihiLmxvYy5sbmcpLCBhYyA9IE51bWJlcihiLmxvYy5hY2MpLCBsdCA9IE51bWJlcihiLmxvYy50KTsKICAgIGlmICh0eXBlb2YgYi5sb2MubGF0ICE9PSAnbnVtYmVyJyB8fCB0eXBlb2YgYi5sb2MubG5nICE9PSAnbnVtYmVyJyB8fCB0eXBlb2YgYi5sb2MuYWNjICE9PSAnbnVtYmVyJyB8fCB0eXBlb2YgYi5sb2MudCAhPT0gJ251bWJlcicpIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ2xvYyd9OwogICAgaWYgKHR5cGVvZiBiLmxvYyAhPT0gJ29iamVjdCcgfHwgIWlzRmluaXRlKGxhKSB8fCAhaXNGaW5pdGUobG8pIHx8IGxhIDwgLTkwIHx8IGxhID4gOTAgfHwgbG8gPCAtMTgwIHx8IGxvID4gMTgwIHx8IChsYSA9PT0gMCAmJiBsbyA9PT0gMCkpIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ2xvYyd9OwogICAgaWYgKCFpc0Zpbml0ZShhYykgfHwgYWMgPCAwIHx8IGFjID4gMTAwMDAwKSByZXR1cm4ge29rOiBmYWxzZSwgZXJyb3I6ICdsb2MnfTsKICAgIGlmICghaXNGaW5pdGUobHQpIHx8IG5vd18oKSAtIGx0ID4gMTUgKiA2MDAwMCB8fCBsdCAtIG5vd18oKSA+IDUgKiA2MDAwMCkgcmV0dXJuIHtvazogZmFsc2UsIGVycm9yOiAnbG9jJ307CiAgICBsb2MgPSB7bGF0OiBNYXRoLnJvdW5kKGxhICogMWU1KSAvIDFlNSwgbG5nOiBNYXRoLnJvdW5kKGxvICogMWU1KSAvIDFlNSwgYWNjOiBNYXRoLnJvdW5kKGFjKX07CiAgfQogIHZhciBjYXQgPSB7fTsKICB0cnkgeyBKU09OLnBhcnNlKHJlYWRDYXRhbG9nXygpKS5pdGVtcy5mb3JFYWNoKGZ1bmN0aW9uICh4KSB7IGNhdFt4LmlkXSA9IHg7IH0pOyB9IGNhdGNoIChlKSB7IHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ2NhdGFsb2cnfTsgfQogIHZhciBsaW5lcyA9IFtdLCBzZWVuID0ge307CiAgZm9yICh2YXIgaSA9IDA7IGkgPCBiLmxpbmVzLmxlbmd0aDsgaSsrKSB7CiAgICB2YXIgbCA9IGIubGluZXNbaV0gfHwge30sIGl0ID0gY2F0W1N0cmluZyhsLmlkKV0sIHEgPSBOdW1iZXIobC5xKTsKICAgIGlmICghaXQgfHwgaXQuYXZhaWxhYmxlID09PSBmYWxzZSB8fCBzZWVuW2l0LmlkXSB8fCAhcU9rXyhxLCBpdC51bml0KSkgcmV0dXJuIHtvazogZmFsc2UsIGVycm9yOiAnbGluZXMnfTsKICAgIHNlZW5baXQuaWRdID0gMTsKICAgIGxpbmVzLnB1c2goe2lkOiBpdC5pZCwgbjogaXQubmFtZSwgcTogcSwgdTogaXQudW5pdCB8fCAnJywgcDogaXQucHJpY2UgPT09IHVuZGVmaW5lZCA/IG51bGwgOiBpdC5wcmljZX0pOwogIH0KICB2YXIgbjAgPSBub3dfKCksIHJsID0gZ2V0SnNvbl8oJ09STCcsIFtdKS5maWx0ZXIoZnVuY3Rpb24gKHgpIHsgcmV0dXJuIG4wIC0geC50IDwgMzYwMDAwMDsgfSksIHBoID0gaGFzaF8ocGhvbmUpLnNsaWNlKDAsIDEwKSwgc2FtZSA9IDA7CiAgcmwuZm9yRWFjaChmdW5jdGlvbiAoeCkgeyBpZiAoeC5wID09PSBwaCkgc2FtZSsrOyB9KTsKICBpZiAocmwubGVuZ3RoID49IE9SRF9IT1VSX0dMT0JBTCB8fCBzYW1lID49IE9SRF9IT1VSX1BIT05FKSByZXR1cm4ge29rOiBmYWxzZSwgZXJyb3I6ICdidXN5J307CiAgdmFyIG8gPSB7aWQ6IGlkLCB0OiBuMCwgbmFtZTogbmFtZSwgcGhvbmU6IHBob25lLCBub3RlOiBub3RlLCBsaW5lczogbGluZXMsIGRvbmU6IGZhbHNlLCBwaDogcGgwfTsKICBpZiAoYi5wbSA9PT0gJ25vdycgfHwgYi5wbSA9PT0gJ2NvZCcpIG8ucG0gPSBiLnBtOwogIG8uc3JjID0gYi5zcmMgPT09ICd3YScgPyAnd2EnIDogJ2FwcCc7CiAgaWYgKC9eW0EtWmEtejAtOV8tXXsyMiw2NH0kLy50ZXN0KFN0cmluZyhiLnNlYyB8fCAnJykpKSB7IG8uc2ggPSBoYXNoXygnT1MnICsgU3RyaW5nKGIuc2VjKSk7IG8ucnYgPSAwOyB9CiAgaWYgKC9eW0EtWmEtejAtOV8tXXsxMiw0MH0kLy50ZXN0KFN0cmluZyhiLnByZXYgfHwgJycpKSkgby5wcmV2ID0gU3RyaW5nKGIucHJldik7CiAgaWYgKGxvYykgby5sb2MgPSBsb2M7CiAgaWYgKC9eW0EtWmEtejAtOV8tXXsxNiw2NH0kLy50ZXN0KFN0cmluZyhiLmxrIHx8ICcnKSkpIG8ubGsgPSBsa2hfKGIubGspOwogIGlmIChiLnVzZVAgPT09IHRydWUpIHsKICAgIHZhciBsYyA9IGxveUNmZ18oKSwgbGUgPSBsb3lHZXRfKHBob25lKTsKICAgIGlmICghbGMub24gfHwgIWxjLnJ4IHx8ICFsYy5yeSB8fCAhby5sayB8fCAhbGUuaCB8fCBsZS5oICE9PSBvLmxrIHx8IChOdW1iZXIobGUucCkgfHwgMCkgPCBsYy5yeCkgcmV0dXJuIHtvazogZmFsc2UsIGVycm9yOiAncG9pbnRzJ307CiAgICBvLnBkID0gbGMucnk7IG8ucHUgPSBsYy5yeDsKICB9CiAgaWYgKHN1YkFjdGl2ZV8ocGhvbmUpICYmIHN1YkRldk9rXyhwaG9uZSwgby5saykpIHsgby5zdWIgPSAxOyBvLmZlZSA9IDA7IH0KICBpZiAoU3RyaW5nKGIuY29kZSB8fCAnJykudHJpbSgpKSB7IHZhciBjZGYgPSBjb2RlRmluZF8oYi5jb2RlKTsgaWYgKCFjZGYpIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ2NvZGUnfTsKICAgIGlmIChjZGYucmVxICYmIGNkZi5yZXEuaWQpIHsgdmFyIHJxID0gMDsgbGluZXMuZm9yRWFjaChmdW5jdGlvbiAobG4pIHsgaWYgKGxuLmlkID09PSBjZGYucmVxLmlkKSBycSArPSBsbi5xOyB9KTsgaWYgKHJxIDwgKGNkZi5yZXEubWluIHx8IDEpKSByZXR1cm4ge29rOiBmYWxzZSwgZXJyb3I6ICdjb2RlY29uZCd9OyB9CiAgICBvLmRpc2MgPSB7YzogY2RmLmMsIHBjdDogY2RmLnBjdH07IGlmIChjZGYudGd0KSBvLmRpc2MudGd0ID0gY2RmLnRndDsgfQogIGlmICgvXltBLVphLXowLTlfOlwtXXs1MCw0MDB9JC8udGVzdChTdHJpbmcoYi5mdG9rZW4gfHwgJycpKSkgby5mdCA9IFN0cmluZyhiLmZ0b2tlbik7CiAgaWYgKG8ucG0gPT09ICdub3cnKSB7CiAgICB2YXIgcHJmID0gU3RyaW5nKGIucGF5cmVmIHx8ICcnKS50cmltKCkuc2xpY2UoMCwgMjAwKTsKICAgIGlmIChwcmYucmVwbGFjZSgvXHMvZywgJycpLmxlbmd0aCA8IDQpIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ3BheXJlZid9OwogICAgdmFyIHByYiA9IGIucGF5cHJvb2YgPyBwcm9vZlNhdmVfKGIucGF5cHJvb2YpIDogbnVsbDsKICAgIGlmIChiLnBheW9rID09PSB0cnVlIHx8IHByZiB8fCAocHJiICYmIHByYi5vaykpIHsKICAgICAgby5wYXkgPSB7c3Q6ICdjdXN0JywgcmVmOiBwcmYsIGltZzogJycsIHQ6IG5vd18oKX07CiAgICAgIGlmIChwcmIgJiYgcHJiLm9rKSBvLnBheS5wcm9vZiA9IHByYi5wcm9vZjsgZWxzZSBpZiAocHJiKSBvLnBheS51cGYgPSB0cnVlOwogICAgfQogIH0KICBvcmRlcnMucHVzaChvKTsKICBpZiAob3JkZXJzLmxlbmd0aCA+IE1BWF9PUkRFUlMgfHwgSlNPTi5zdHJpbmdpZnkob3JkZXJzKS5sZW5ndGggPiBNQVhfT1JEX0NIQVJTKSByZXR1cm4ge29rOiBmYWxzZSwgZXJyb3I6ICdmdWxsJ307CiAgd3JpdGVPcmRlcnNfKG9yZGVycyk7CiAgdHJ5IHsgdGdOZXdPcmRlcl8obyk7IH0gY2F0Y2ggKGUpIHt9CiAgaWYgKG8ucHUpIGxveUFkZF8ocGhvbmUsIC1vLnB1KTsKICBybC5wdXNoKHt0OiBuMCwgcDogcGh9KTsgc2V0SnNvbl8oJ09STCcsIHJsKTsKICB0cnkgewogICAgdmFyIHN0cSA9IHZzdFJlYWRfKCk7CiAgICBzdHEub3JkKys7CiAgICB2YXIgY3EgPSBoYXNoXygnQ1AnICsgcGhvbmUpLnNsaWNlKDAsIDEyKTsKICAgIGlmIChzdHEuY3VzdC5pbmRleE9mKGNxKSA8IDApIHsgc3RxLmN1c3QucHVzaChjcSk7IGlmIChzdHEuY3VzdC5sZW5ndGggPiAzMDAwKSBzdHEuY3VzdC5zaGlmdCgpOyB9CiAgICBzZXRKc29uXygnVlNUJywgc3RxKTsKICB9IGNhdGNoIChlOSkge30KICByZXR1cm4ge29rOiB0cnVlLCBpZDogaWQsIHBtOiBvLnBtIHx8IG51bGwsIHByb21vOiBwcm9tb0Zvcl8obGluZXMpLCBwZDogby5wZCB8fCAwLCBzdWI6IG8uc3ViID8gMSA6IDB9Owp9CgoKZnVuY3Rpb24genpNZXRhMjAoKSB7IHNldEFwcE1ldGEoMjAsICdhcHAtZGVtby5hcGsnLCAnREVNT19BUEtfRklMRV9JRCcpOyBMb2dnZXIubG9nKCdNRVRBICcgKyBKU09OLnN0cmluZ2lmeShhcHBNZXRhXygpKSk7IH0KCmZ1bmN0aW9uIHJlY291bnRQaG90b3NfKCkgewogIHZhciBmaWQgPSBwcm9wc18oKS5nZXRQcm9wZXJ0eSgnRk9MREVSX0lEJyksIG4gPSAwLCB0b2sgPSBudWxsOwogIGlmICghZmlkKSByZXR1cm4gTnVtYmVyKHByb3BzXygpLmdldFByb3BlcnR5KCdQSE9UT19DT1VOVCcpIHx8IDApOwogIGRvIHsKICAgIHZhciByID0gRHJpdmUuRmlsZXMubGlzdCh7cTogIiciICsgZmlkICsgIicgaW4gcGFyZW50cyBhbmQgdHJhc2hlZCA9IGZhbHNlIGFuZCBtaW1lVHlwZSAhPSAnYXBwbGljYXRpb24vdm5kLmdvb2dsZS1hcHBzLmZvbGRlciciLCBwYWdlU2l6ZTogMTAwMCwgZmllbGRzOiAnbmV4dFBhZ2VUb2tlbiwgZmlsZXMoaWQpJywgcGFnZVRva2VuOiB0b2t9KTsKICAgIG4gKz0gKHIuZmlsZXMgfHwgW10pLmxlbmd0aDsgdG9rID0gci5uZXh0UGFnZVRva2VuIHx8IG51bGw7CiAgfSB3aGlsZSAodG9rKTsKICBwcm9wc18oKS5zZXRQcm9wZXJ0eSgnUEhPVE9fQ09VTlQnLCBTdHJpbmcobikpOwogIHJldHVybiBuOwp9CgpmdW5jdGlvbiB6elJlY291bnQoKSB7IHZhciBiZWZvcmUgPSBwcm9wc18oKS5nZXRQcm9wZXJ0eSgnUEhPVE9fQ09VTlQnKTsgdmFyIG4gPSByZWNvdW50UGhvdG9zXygpOyBMb2dnZXIubG9nKCdSRUNPVU5UIGJlZm9yZT0nICsgYmVmb3JlICsgJyBub3c9JyArIG4pOyB9CgoKZnVuY3Rpb24gc2F2ZUltZ18oZGF0YSwgbm0pIHsKICB2YXIgdG90YWwgPSBOdW1iZXIocHJvcHNfKCkuZ2V0UHJvcGVydHkoJ1BIT1RPX0NPVU5UJykgfHwgMCk7CiAgaWYgKHRvdGFsID49IE1BWF9UT1RBTF9QSE9UT1MpIHsgdG90YWwgPSByZWNvdW50UGhvdG9zXygpOyBpZiAodG90YWwgPj0gTUFYX1RPVEFMX1BIT1RPUykgcmV0dXJuIHtvazogZmFsc2UsIGVycm9yOiAncGhvdG8gbGltaXQnfTsgfQogIHZhciBieXRlcyA9IFV0aWxpdGllcy5iYXNlNjREZWNvZGUoZGF0YSk7CiAgaWYgKGJ5dGVzLmxlbmd0aCA+IE1BWF9JTUdfQllURVMpIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ3NpemUnfTsKICBpZiAoYnl0ZXMubGVuZ3RoIDwgNCB8fCBieXRlc1swXSAhPT0gLTEgfHwgYnl0ZXNbMV0gIT09IC00MCB8fCBieXRlc1syXSAhPT0gLTEpIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ25vdCBqcGVnJ307CiAgdmFyIGJsb2IgPSBVdGlsaXRpZXMubmV3QmxvYihieXRlcywgJ2ltYWdlL2pwZWcnLCBTdHJpbmcobm0gfHwgJ3AuanBnJykucmVwbGFjZSgvW15cdy4tXS9nLCAnXycpLnNsaWNlKDAsIDYwKSk7CiAgdmFyIGZpbGUgPSBEcml2ZS5GaWxlcy5jcmVhdGUoe25hbWU6IGJsb2IuZ2V0TmFtZSgpLCBtaW1lVHlwZTogJ2ltYWdlL2pwZWcnLCBwYXJlbnRzOiBbcHJvcHNfKCkuZ2V0UHJvcGVydHkoJ0ZPTERFUl9JRCcpXX0sIGJsb2IpOwogIERyaXZlLlBlcm1pc3Npb25zLmNyZWF0ZSh7cm9sZTogJ3JlYWRlcicsIHR5cGU6ICdhbnlvbmUnfSwgZmlsZS5pZCk7CiAgcHJvcHNfKCkuc2V0UHJvcGVydHkoJ1BIT1RPX0NPVU5UJywgU3RyaW5nKHRvdGFsICsgMSkpOwogIHJldHVybiB7b2s6IHRydWUsIHVybDogJ2h0dHBzOi8vZHJpdmUuZ29vZ2xlLmNvbS90aHVtYm5haWw/aWQ9JyArIGZpbGUuaWQgKyAnJnN6PXc5MDAnfTsKfQo=
+/**
+ * Order storage, validation and order placement.
+ * Generated from the single-file Apps Script source; each file is a slice of the same project.
+ */
+
+
+
+// ---------- customer orders (stored privately in script properties, chunked; never returned by GET) ----------
+var MAX_ORDERS = 100, MAX_ORD_CHARS = 120000, ORD_HOUR_GLOBAL = 30, ORD_HOUR_PHONE = 3;
+
+var ORD_P = 'ORD_';
+
+var ORD_BK = 'BK_';
+
+/** Strict read. Never returns an empty list as a stand-in for a failed read. */
+function readOrdersStrict_() {
+  var p = props_(), n = Number(p.getProperty(ORD_P + 'N') || 0);
+  if (!n) return { ok: true, list: [], raw: '' };
+  var str = '';
+  for (var i = 0; i < n; i++) {
+    var part = p.getProperty(ORD_P + i);
+    if (typeof part !== 'string') return { ok: false, err: 'missing_chunk_' + i };
+    str += part;
+  }
+  if (!str) return { ok: false, err: 'empty_with_n' };
+  var a;
+  try { a = JSON.parse(str); } catch (e) { return { ok: false, err: 'parse' }; }
+  if (!Array.isArray(a)) return { ok: false, err: 'not_array' };
+  return { ok: true, list: a, raw: str };
+}
+
+/** Reads orders. Throws on a failed read; never treats a failure as "no orders". */
+function readOrders_() {
+  var r = readOrdersStrict_();
+  if (!r.ok) throw new Error('ORDERS_READ_FAILED:' + r.err);
+  return r.list;
+}
+
+/** Keeps a full snapshot of the current orders JSON in Drive so a bad write can be undone. */
+/** Creates the very first backup snapshot if none exists yet (before any write can happen). */
+/** Creates the very first backup snapshot if none exists yet (before any write can happen). */
+function ensureBackup_(list) {
+  try { if (!props_().getProperty(ORD_BK + 'N')) backupOrders_(JSON.stringify(list || [])); } catch (e) {}
+}
+
+/** Full snapshot of the current orders JSON kept in script properties (last 3 slots), verified after write. */
+function backupOrders_(raw) {
+  try {
+    var p = props_(), s = String(raw || '');
+    var n = Number(p.getProperty(ORD_BK + 'N') || 0), slot = n % 3;
+    var parts = Math.ceil(s.length / CHUNK) || 1, o = {}, i;
+    for (i = 0; i < 40; i++) { if (p.getProperty(ORD_BK + slot + '_' + i) !== null) p.deleteProperty(ORD_BK + slot + '_' + i); }
+    for (i = 0; i < parts; i++) o[ORD_BK + slot + '_' + i] = s.substr(i * CHUNK, CHUNK);
+    o[ORD_BK + slot + '_N'] = String(parts);
+    o[ORD_BK + slot + '_AT'] = new Date().toISOString();
+    o[ORD_BK + 'N'] = String(n + 1);
+    p.setProperties(o);
+    var back = '';
+    for (i = 0; i < parts; i++) back += p.getProperty(ORD_BK + slot + '_' + i) || '';
+    return back === s;
+  } catch (e) { return false; }
+}
+
+function ordBakInfo_() {
+  var p = props_(), n = Number(p.getProperty(ORD_BK + 'N') || 0), cur = readOrdersStrict_();
+  var out = { ok: true, count: n, at: '', len: 0, same: false };
+  if (!n) return out;
+  var slot = (n - 1) % 3, parts = Number(p.getProperty(ORD_BK + slot + '_N') || 0), str = '', i;
+  for (i = 0; i < parts; i++) str += p.getProperty(ORD_BK + slot + '_' + i) || '';
+  out.at = p.getProperty(ORD_BK + slot + '_AT') || '';
+  out.len = str.length;
+  out.same = cur.ok ? (str === JSON.stringify(cur.list)) : false;
+  return out;
+}
+
+function writeOrders_(arr, allowEmpty) {
+  var cur = readOrdersStrict_();
+  if (!cur.ok) throw new Error('ORDERS_WRITE_BLOCKED_READ_FAILED:' + cur.err);
+  if (!Array.isArray(arr)) throw new Error('ORDERS_WRITE_BAD_LIST');
+  if (!arr.length && cur.list.length > 1 && !allowEmpty) throw new Error('ORDERS_WRITE_REFUSED_EMPTY');
+  if (!backupOrders_(cur.raw)) throw new Error('ORDERS_BACKUP_FAILED');
+  var str = JSON.stringify(arr), p = props_(), n = Math.ceil(str.length / CHUNK) || 1, old = Number(p.getProperty(ORD_P + 'N') || 0), o = {};
+  for (var i = 0; i < n; i++) o[ORD_P + i] = str.substr(i * CHUNK, CHUNK);
+  o[ORD_P + 'N'] = String(n);
+  p.setProperties(o);
+  for (var j = n; j < old; j++) p.deleteProperty(ORD_P + j);
+  var chk = readOrdersStrict_();
+  if (!chk.ok || JSON.stringify(chk.list) !== str) throw new Error('ORDERS_WRITE_VERIFY_FAILED');
+  return true;
+}
+
+/** Canonical phone: digits only, Egyptian +20 / 0020 / 20 forms become 01xxxxxxxxx. Returns '' if invalid. */
+function normPhone_(p) {
+  var s = String(p || '').replace(/[\u0660-\u0669]/g, function (c) { return String(c.charCodeAt(0) - 1632); }).replace(/[\u06F0-\u06F9]/g, function (c) { return String(c.charCodeAt(0) - 1776); }); // ar-digits
+  s = s.replace(/[\s\-().]/g, '');
+  if (s.charAt(0) === '+') s = s.slice(1); else if (s.slice(0, 2) === '00') s = s.slice(2);
+  var m = /^20(1\d{9})$/.exec(s);
+  if (m) s = '0' + m[1];
+  if (!/^01[0125]\d{8}$/.test(s)) return '';
+  return s;
+}
+
+/** Owner-approved rule: an order the owner marked done is deleted 7 days after the mark. Only done===true orders with a stored mark time are ever removed; pending or un-marked orders never are.
+ *  Runs inside normal requests (already under the script lock), so there is no background trigger and no extra permission. Orders marked done before this rule have no mark time yet: they get one now and start their 7 days then. */
+var DONE_KEEP_MS = 7 * 86400000;
+
+function sweepDone_() {
+  var a = readOrders_(), n0 = now_(), changed = false, keep = [];
+  ensureBackup_(a);
+  for (var i = 0; i < a.length; i++) {
+    var x = a[i];
+    if (typeof x.cx === 'number' && n0 - x.cx >= DONE_KEEP_MS) { changed = true; proofTrash_(x); continue; }
+    if (x.done === true) {
+      if (typeof x.dt !== 'number') { x.dt = n0; changed = true; }
+      else if (n0 - x.dt >= DONE_KEEP_MS) { changed = true; proofTrash_(x); continue; }
+    }
+    keep.push(x);
+  }
+  if (changed) writeOrders_(keep, true);
+  return keep;
+}
+
+/** Public, validated against the server catalog. Returns {ok,id} only after the order is stored. */
+function placeOrder_(b) {
+  var id = String(b.id || '');
+  if (!/^[A-Za-z0-9_-]{12,40}$/.test(id)) return {ok: false, error: 'bad'};
+  var name = String(b.name || '').replace(/\s+/g, ' ').trim().slice(0, 60);
+  var phone = normPhone_(b.phone);
+  var note = String(b.note || '').trim().slice(0, 300);
+  if (!name || !phone) return {ok: false, error: 'contact'};
+  if (!Array.isArray(b.lines) || b.lines.length < 1 || b.lines.length > 30) return {ok: false, error: 'lines'};
+  var raw = b.lines.map(function (l) { l = l || {}; return [String(l.id), Number(l.q)]; }).sort();
+  var rl0 = null;
+  if (b.loc && typeof b.loc === 'object') rl0 = [Math.round(Number(b.loc.lat) * 1e5) / 1e5, Math.round(Number(b.loc.lng) * 1e5) / 1e5, Number(b.loc.acc)];
+  var ph0 = hash_(JSON.stringify([name, phone, note, raw, rl0]));
+  var orders = sweepDone_();
+  // Idempotent retry first: an already stored id never fails on catalog changes, time or rate limits.
+  for (var k = 0; k < orders.length; k++) {
+    if (orders[k].id === id) return orders[k].ph === ph0 ? {ok: true, id: id, dup: true} : {ok: false, error: 'conflict'};
+  }
+  var loc = null;
+  if (b.loc) {
+    var la = Number(b.loc.lat), lo = Number(b.loc.lng), ac = Number(b.loc.acc), lt = Number(b.loc.t);
+    if (typeof b.loc.lat !== 'number' || typeof b.loc.lng !== 'number' || typeof b.loc.acc !== 'number' || typeof b.loc.t !== 'number') return {ok: false, error: 'loc'};
+    if (typeof b.loc !== 'object' || !isFinite(la) || !isFinite(lo) || la < -90 || la > 90 || lo < -180 || lo > 180 || (la === 0 && lo === 0)) return {ok: false, error: 'loc'};
+    if (!isFinite(ac) || ac < 0 || ac > 100000) return {ok: false, error: 'loc'};
+    if (!isFinite(lt) || now_() - lt > 15 * 60000 || lt - now_() > 5 * 60000) return {ok: false, error: 'loc'};
+    loc = {lat: Math.round(la * 1e5) / 1e5, lng: Math.round(lo * 1e5) / 1e5, acc: Math.round(ac)};
+  }
+  var cat = {};
+  try { JSON.parse(readCatalog_()).items.forEach(function (x) { cat[x.id] = x; }); } catch (e) { return {ok: false, error: 'catalog'}; }
+  var lines = [], seen = {};
+  for (var i = 0; i < b.lines.length; i++) {
+    var l = b.lines[i] || {}, it = cat[String(l.id)], q = Number(l.q);
+    if (!it || it.available === false || seen[it.id] || !qOk_(q, it.unit)) return {ok: false, error: 'lines'};
+    seen[it.id] = 1;
+    lines.push({id: it.id, n: it.name, q: q, u: it.unit || '', p: it.price === undefined ? null : it.price});
+  }
+  var n0 = now_(), rl = getJson_('ORL', []).filter(function (x) { return n0 - x.t < 3600000; }), ph = hash_(phone).slice(0, 10), same = 0;
+  rl.forEach(function (x) { if (x.p === ph) same++; });
+  if (rl.length >= ORD_HOUR_GLOBAL || same >= ORD_HOUR_PHONE) return {ok: false, error: 'busy'};
+  var o = {id: id, t: n0, name: name, phone: phone, note: note, lines: lines, done: false, ph: ph0};
+  if (b.pm === 'now' || b.pm === 'cod') o.pm = b.pm;
+  o.src = b.src === 'wa' ? 'wa' : 'app';
+  if (/^[A-Za-z0-9_-]{22,64}$/.test(String(b.sec || ''))) { o.sh = hash_('OS' + String(b.sec)); o.rv = 0; }
+  if (/^[A-Za-z0-9_-]{12,40}$/.test(String(b.prev || ''))) o.prev = String(b.prev);
+  if (loc) o.loc = loc;
+  if (/^[A-Za-z0-9_-]{16,64}$/.test(String(b.lk || ''))) o.lk = lkh_(b.lk);
+  if (b.useP === true) {
+    var lc = loyCfg_(), le = loyGet_(phone);
+    if (!lc.on || !lc.rx || !lc.ry || !o.lk || !le.h || le.h !== o.lk || (Number(le.p) || 0) < lc.rx) return {ok: false, error: 'points'};
+    o.pd = lc.ry; o.pu = lc.rx;
+  }
+  if (subActive_(phone) && subDevOk_(phone, o.lk)) { o.sub = 1; o.fee = 0; }
+  if (String(b.code || '').trim()) { var cdf = codeFind_(b.code); if (!cdf) return {ok: false, error: 'code'};
+    if (cdf.req && cdf.req.id) { var rq = 0; lines.forEach(function (ln) { if (ln.id === cdf.req.id) rq += ln.q; }); if (rq < (cdf.req.min || 1)) return {ok: false, error: 'codecond'}; }
+    o.disc = {c: cdf.c, pct: cdf.pct}; if (cdf.tgt) o.disc.tgt = cdf.tgt; }
+  if (/^[A-Za-z0-9_:\-]{50,400}$/.test(String(b.ftoken || ''))) o.ft = String(b.ftoken);
+  if (o.pm === 'now') {
+    var prf = String(b.payref || '').trim().slice(0, 200);
+    if (prf.replace(/\s/g, '').length < 4) return {ok: false, error: 'payref'};
+    var prb = b.payproof ? proofSave_(b.payproof) : null;
+    if (b.payok === true || prf || (prb && prb.ok)) {
+      o.pay = {st: 'cust', ref: prf, img: '', t: now_()};
+      if (prb && prb.ok) o.pay.proof = prb.proof; else if (prb) o.pay.upf = true;
+    }
+  }
+  orders.push(o);
+  if (orders.length > MAX_ORDERS || JSON.stringify(orders).length > MAX_ORD_CHARS) return {ok: false, error: 'full'};
+  writeOrders_(orders);
+  try { tgNewOrder_(o); } catch (e) {}
+  if (o.pu) loyAdd_(phone, -o.pu);
+  rl.push({t: n0, p: ph}); setJson_('ORL', rl);
+  try {
+    var stq = vstRead_();
+    stq.ord++;
+    var cq = hash_('CP' + phone).slice(0, 12);
+    if (stq.cust.indexOf(cq) < 0) { stq.cust.push(cq); if (stq.cust.length > 3000) stq.cust.shift(); }
+    setJson_('VST', stq);
+  } catch (e9) {}
+  return {ok: true, id: id, pm: o.pm || null, promo: promoFor_(lines), pd: o.pd || 0, sub: o.sub ? 1 : 0};
+}
+
+
+function zzMeta20() { setAppMeta(20, 'app-demo.apk', 'DEMO_APK_FILE_ID'); Logger.log('META ' + JSON.stringify(appMeta_())); }
+
+function recountPhotos_() {
+  var fid = props_().getProperty('FOLDER_ID'), n = 0, tok = null;
+  if (!fid) return Number(props_().getProperty('PHOTO_COUNT') || 0);
+  do {
+    var r = Drive.Files.list({q: "'" + fid + "' in parents and trashed = false and mimeType != 'application/vnd.google-apps.folder'", pageSize: 1000, fields: 'nextPageToken, files(id)', pageToken: tok});
+    n += (r.files || []).length; tok = r.nextPageToken || null;
+  } while (tok);
+  props_().setProperty('PHOTO_COUNT', String(n));
+  return n;
+}
+
+function zzRecount() { var before = props_().getProperty('PHOTO_COUNT'); var n = recountPhotos_(); Logger.log('RECOUNT before=' + before + ' now=' + n); }
+
+
+function saveImg_(data, nm) {
+  var total = Number(props_().getProperty('PHOTO_COUNT') || 0);
+  if (total >= MAX_TOTAL_PHOTOS) { total = recountPhotos_(); if (total >= MAX_TOTAL_PHOTOS) return {ok: false, error: 'photo limit'}; }
+  var bytes = Utilities.base64Decode(data);
+  if (bytes.length > MAX_IMG_BYTES) return {ok: false, error: 'size'};
+  if (bytes.length < 4 || bytes[0] !== -1 || bytes[1] !== -40 || bytes[2] !== -1) return {ok: false, error: 'not jpeg'};
+  var blob = Utilities.newBlob(bytes, 'image/jpeg', String(nm || 'p.jpg').replace(/[^\w.-]/g, '_').slice(0, 60));
+  var file = Drive.Files.create({name: blob.getName(), mimeType: 'image/jpeg', parents: [props_().getProperty('FOLDER_ID')]}, blob);
+  Drive.Permissions.create({role: 'reader', type: 'anyone'}, file.id);
+  props_().setProperty('PHOTO_COUNT', String(total + 1));
+  return {ok: true, url: 'https://drive.google.com/thumbnail?id=' + file.id + '&sz=w900'};
+}

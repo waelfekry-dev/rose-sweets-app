@@ -1,1 +1,4 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvcHctZXllJywgZnVuY3Rpb24gKCkgewpmdW5jdGlvbiBwd0V5ZShiKXt2YXIgaT1iLnBhcmVudEVsZW1lbnQucXVlcnlTZWxlY3RvcignaW5wdXQnKTt2YXIgcz1pLnR5cGU9PT0ncGFzc3dvcmQnO2kudHlwZT1zPyd0ZXh0JzoncGFzc3dvcmQnO2IuaW5uZXJIVE1MPXM/RVlFX09GRjpFWUV9CnJldHVybiBbcHdFeWVdOwp9KTsK
+RoseApp.module('shop/pw-eye', function () {
+function pwEye(b){var i=b.parentElement.querySelector('input');var s=i.type==='password';i.type=s?'text':'password';b.innerHTML=s?EYE_OFF:EYE}
+return [pwEye];
+});

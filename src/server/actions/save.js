@@ -1,1 +1,29 @@
-LyoqCiAqIEFjdGlvbiBgc2F2ZWAuCiAqIFJvdXRlcjogc3JjL3NlcnZlci83NS1hcGktcG9zdC5qcyAoZGlzcGF0Y2ggdGFibGUpLgogKi8KZnVuY3Rpb24gYWN0X3NhdmUoYiwgc2MsIGluZm8pIHsKaWYgKCFBcnJheS5pc0FycmF5KGIuaXRlbXMpIHx8IGIuaXRlbXMubGVuZ3RoID4gTUFYX0lURU1TKSByZXR1cm4ganNvbl8oe29rOiBmYWxzZSwgZXJyb3I6ICdpdGVtcyd9KTsKICAgICAgdmFyIHNlZW4gPSB7fSwgaXRlbXMgPSBbXTsKICAgICAgZm9yICh2YXIgaSA9IDA7IGkgPCBiLml0ZW1zLmxlbmd0aDsgaSsrKSB7CiAgICAgICAgdmFyIHggPSBiLml0ZW1zW2ldIHx8IHt9OwogICAgICAgIHZhciBpZCA9IFN0cmluZyh4LmlkIHx8ICcnKS5yZXBsYWNlKC9bXlx3LV0vZywgJycpLnNsaWNlKDAsIDQwKSwgbmFtZSA9IFN0cmluZyh4Lm5hbWUgfHwgJycpLnRyaW0oKS5zbGljZSgwLCA2MCksCiAgICAgICAgICAgIGNhdCA9IFN0cmluZyh4LmNhdGVnb3J5IHx8ICcnKS50cmltKCkuc2xpY2UoMCwgNDApOwogICAgICAgIGlmICghaWQgfHwgc2VlbltpZF0gfHwgIW5hbWUgfHwgIWNhdCkgY29udGludWU7CiAgICAgICAgc2VlbltpZF0gPSAxOwogICAgICAgIHZhciBwbiA9ICh4LnByaWNlID09PSBudWxsIHx8IHgucHJpY2UgPT09ICcnIHx8IHgucHJpY2UgPT09IHVuZGVmaW5lZCkgPyBudWxsIDogTnVtYmVyKHgucHJpY2UpOwogICAgICAgIGl0ZW1zLnB1c2goewogICAgICAgICAgaWQ6IGlkLCBjYXRlZ29yeTogY2F0LCBuYW1lOiBuYW1lLCBlbjogU3RyaW5nKHguZW4gfHwgJycpLnRyaW0oKS5zbGljZSgwLCA2MCksIGNhdEVuOiBTdHJpbmcoeC5jYXRFbiB8fCAnJykudHJpbSgpLnNsaWNlKDAsIDQwKSwgbm90ZXM6IFN0cmluZyh4Lm5vdGVzIHx8ICcnKS5zbGljZSgwLCAxMDApLAogICAgICAgICAgcHJpY2U6IChwbiAhPT0gbnVsbCAmJiBpc0Zpbml0ZShwbikgJiYgcG4gPj0gMCkgPyBwbiA6IG51bGwsCiAgICAgICAgICB1bml0OiBTdHJpbmcoeC51bml0IHx8ICcnKS5zbGljZSgwLCAyMCksIGF2YWlsYWJsZTogeC5hdmFpbGFibGUgIT09IGZhbHNlLAogICAgICAgICAgcGhvdG9zOiAoQXJyYXkuaXNBcnJheSh4LnBob3RvcykgPyB4LnBob3RvcyA6IFtdKS5tYXAoU3RyaW5nKS5maWx0ZXIoZnVuY3Rpb24gKHUpIHsKICAgICAgICAgICAgcmV0dXJuIC9eaHR0cHM6XC9cL2RyaXZlXC5nb29nbGVcLmNvbVwvdGh1bWJuYWlsXD9pZD1bXHctXSsmc3o9d1xkKyQvLnRlc3QodSk7CiAgICAgICAgICB9KS5zbGljZSgwLCBNQVhfUEhPVE9TKQogICAgICAgIH0pOwogICAgICB9CiAgICAgIGlmICghaXRlbXMubGVuZ3RoICYmIGIuaXRlbXMubGVuZ3RoKSByZXR1cm4ganNvbl8oe29rOiBmYWxzZSwgZXJyb3I6ICdpdGVtcyd9KTsKICAgICAgdmFyIG91dCA9IHtpdGVtczogaXRlbXN9OwogICAgICBpZiAoSlNPTi5zdHJpbmdpZnkob3V0KS5sZW5ndGggPiBNQVhfQ0FUQUxPRykgcmV0dXJuIGpzb25fKHtvazogZmFsc2UsIGVycm9yOiAnY2F0YWxvZyB0b28gYmlnJ30pOwogICAgICB3cml0ZUNhdGFsb2dfKG91dCk7CiAgICAgIHJldHVybiBqc29uXyh7b2s6IHRydWV9KTsKfQo=
+/**
+ * Action `save`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_save(b, sc, info) {
+if (!Array.isArray(b.items) || b.items.length > MAX_ITEMS) return json_({ok: false, error: 'items'});
+      var seen = {}, items = [];
+      for (var i = 0; i < b.items.length; i++) {
+        var x = b.items[i] || {};
+        var id = String(x.id || '').replace(/[^\w-]/g, '').slice(0, 40), name = String(x.name || '').trim().slice(0, 60),
+            cat = String(x.category || '').trim().slice(0, 40);
+        if (!id || seen[id] || !name || !cat) continue;
+        seen[id] = 1;
+        var pn = (x.price === null || x.price === '' || x.price === undefined) ? null : Number(x.price);
+        items.push({
+          id: id, category: cat, name: name, en: String(x.en || '').trim().slice(0, 60), catEn: String(x.catEn || '').trim().slice(0, 40), notes: String(x.notes || '').slice(0, 100),
+          price: (pn !== null && isFinite(pn) && pn >= 0) ? pn : null,
+          unit: String(x.unit || '').slice(0, 20), available: x.available !== false,
+          photos: (Array.isArray(x.photos) ? x.photos : []).map(String).filter(function (u) {
+            return /^https:\/\/drive\.google\.com\/thumbnail\?id=[\w-]+&sz=w\d+$/.test(u);
+          }).slice(0, MAX_PHOTOS)
+        });
+      }
+      if (!items.length && b.items.length) return json_({ok: false, error: 'items'});
+      var out = {items: items};
+      if (JSON.stringify(out).length > MAX_CATALOG) return json_({ok: false, error: 'catalog too big'});
+      writeCatalog_(out);
+      return json_({ok: true});
+}

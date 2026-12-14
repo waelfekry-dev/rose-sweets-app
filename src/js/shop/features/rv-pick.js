@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvcnYtcGljaycsIGZ1bmN0aW9uICgpIHsKCmZ1bmN0aW9uIHJ2UGljayhuKXtpZihMUy5nZXQoJ3N3ZWV0c19yZG9uZScpKXJldHVybjtSVlM9bjtydlN0YXJzKCl9CnJldHVybiBbcnZQaWNrXTsKfSk7Cg==
+RoseApp.module('shop/rv-pick', function () {
+
+function rvPick(n){if(LS.get('sweets_rdone'))return;RVS=n;rvStars()}
+return [rvPick];
+});

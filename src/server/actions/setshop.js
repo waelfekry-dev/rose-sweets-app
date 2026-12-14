@@ -1,1 +1,11 @@
-LyoqCiAqIEFjdGlvbiBgc2V0c2hvcGAuCiAqIFJvdXRlcjogc3JjL3NlcnZlci83NS1hcGktcG9zdC5qcyAoZGlzcGF0Y2ggdGFibGUpLgogKi8KZnVuY3Rpb24gYWN0X3NldHNob3AoYiwgc2MsIGluZm8pIHsKdmFyIHNuID0gU3RyaW5nKGIubmFtZSB8fCAnJykudHJpbSgpLnNsaWNlKDAsIDYwKTsKICAgICAgdmFyIHN3ID0gU3RyaW5nKGIud2hhdHNhcHAgfHwgJycpLnJlcGxhY2UoL1tcc1wtKCldL2csICcnKTsKICAgICAgaWYgKHN3ICYmICEvXlwrP1xkezgsMTV9JC8udGVzdChzdykpIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ3doYXRzYXBwJ30pOwogICAgICBzZXRKc29uXygnU0hPUElORk8nLCB7bmFtZTogc24sIHdoYXRzYXBwOiBzd30pOwogICAgICByZXR1cm4ganNvbl8oe29rOiB0cnVlfSk7Cn0K
+/**
+ * Action `setshop`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_setshop(b, sc, info) {
+var sn = String(b.name || '').trim().slice(0, 60);
+      var sw = String(b.whatsapp || '').replace(/[\s\-()]/g, '');
+      if (sw && !/^\+?\d{8,15}$/.test(sw)) return json_({ok: false, error: 'whatsapp'});
+      setJson_('SHOPINFO', {name: sn, whatsapp: sw});
+      return json_({ok: true});
+}

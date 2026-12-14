@@ -1,1 +1,15 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvdHJrLW9wZW4nLCBmdW5jdGlvbiAoKSB7CgpmdW5jdGlvbiB0cmtPcGVuKGlkKXt0cnl7bmF2T3BlblBhZ2UoJ3RyaycpfWNhdGNoKGUpe31wYWdlKCd0cmsnKTsKdmFyIGE9bXlHZXQoKSxtaW5lPSQoJ3Rya19taW5lJyksaGludD0kKCd0cmtfaGludCcpLGk9JCgndHJrX2lkJykscD0kKCd0cmtfcGgnKSxtPSQoJ3Rya19tc2cnKSxvPSQoJ3Rya19vdXQnKTsKdmFyIHBoPScnO3RyeXtwaD1MUy5nZXQoJ3N3ZWV0c19waCcpfHwnJ31jYXRjaChlKXt9CmlmKG0pbS50ZXh0Q29udGVudD0nJztpZihvKW8uaW5uZXJIVE1MPScnO2lmKHApcC52YWx1ZT1waDsKdmFyIHBpY2s9aWQ/U3RyaW5nKGlkKTooYS5sZW5ndGg/U3RyaW5nKGFbMF0uaWQpOicnKTsKaWYobWluZSl7bWluZS5pbm5lckhUTUw9YS5sZW5ndGg/KCc8ZGl2IGNsYXNzPSJmaW5lIiBzdHlsZT0ibWFyZ2luOjAgMCA2cHgiPti32YTYqNin2KrZgyDYudmE2Ykg2KfZhNmF2YjYqNin2YrZhCDYr9mHIOKAlCDYp9i22LrYtyDYudmE2Ykg2KfZhNi32YTYqCDYqti02YjZgSDYrdin2YTYqtmHOjwvZGl2PicrYS5tYXAoZnVuY3Rpb24oeCl7dmFyIG9uPShTdHJpbmcoeC5pZCk9PT1waWNrKTtyZXR1cm4gJzxidXR0b24gY2xhc3M9ImJ0bicrKG9uPycnOicgc2VjJykrJyIgc3R5bGU9Im1hcmdpbi1ib3R0b206NnB4O2ZvbnQtc2l6ZToxM3B4O3BhZGRpbmc6OXB4IDEycHgiIG9uY2xpY2s9InRya1BpY2soXCcnK1N0cmluZyh4LmlkKS5yZXBsYWNlKC9bXjAtOWEtekEtWl0vZywnJykrJ1wnKSI+2LfZhNioICMnK2VzYyhyZWYoeC5pZCkpKycgwrcgJytuZXcgRGF0ZSh4LnQpLnRvTG9jYWxlRGF0ZVN0cmluZygnYXItRUctdS1udS1sYXRuJykrJzwvYnV0dG9uPid9KS5qb2luKCcnKSk6Jyd9CmlmKGhpbnQpaGludC5zdHlsZS5kaXNwbGF5PWEubGVuZ3RoPydub25lJzonJzsKaWYoaSlpLnZhbHVlPXBpY2s/cmVmKHBpY2spOicnOwppZihwaWNrJiZwaCl7dHJrR28oKTtyZXR1cm59CmlmKHBpY2smJmkpdHJ5e2kuZm9jdXMoKX1jYXRjaChlKXt9Cn0KcmV0dXJuIFt0cmtPcGVuXTsKfSk7Cg==
+RoseApp.module('shop/trk-open', function () {
+
+function trkOpen(id){try{navOpenPage('trk')}catch(e){}page('trk');
+var a=myGet(),mine=$('trk_mine'),hint=$('trk_hint'),i=$('trk_id'),p=$('trk_ph'),m=$('trk_msg'),o=$('trk_out');
+var ph='';try{ph=LS.get('sweets_ph')||''}catch(e){}
+if(m)m.textContent='';if(o)o.innerHTML='';if(p)p.value=ph;
+var pick=id?String(id):(a.length?String(a[0].id):'');
+if(mine){mine.innerHTML=a.length?('<div class="fine" style="margin:0 0 6px">طلباتك على الموبايل ده — اضغط على الطلب تشوف حالته:</div>'+a.map(function(x){var on=(String(x.id)===pick);return '<button class="btn'+(on?'':' sec')+'" style="margin-bottom:6px;font-size:13px;padding:9px 12px" onclick="trkPick(\''+String(x.id).replace(/[^0-9a-zA-Z]/g,'')+'\')">طلب #'+esc(ref(x.id))+' · '+new Date(x.t).toLocaleDateString('ar-EG-u-nu-latn')+'</button>'}).join('')):''}
+if(hint)hint.style.display=a.length?'none':'';
+if(i)i.value=pick?ref(pick):'';
+if(pick&&ph){trkGo();return}
+if(pick&&i)try{i.focus()}catch(e){}
+}
+return [trkOpen];
+});

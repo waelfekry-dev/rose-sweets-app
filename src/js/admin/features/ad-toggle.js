@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2FkLXRvZ2dsZScsIGZ1bmN0aW9uICgpIHsKCmFzeW5jIGZ1bmN0aW9uIGFkVG9nZ2xlKGkpe3ZhciBsaXN0PUFEUy5zbGljZSgpO2lmKCFsaXN0W2ldKXJldHVybjtsaXN0W2ldLnB1Yj0hbGlzdFtpXS5wdWI7dmFyIHI9YXdhaXQgYXBpUG9zdCh7YWN0aW9uOidhZHNldCcsdG9rZW46dG9rKCksaXRlbXM6bGlzdH0pO3ZhciBtPSQoJ2FkX21zZycpO2lmKHImJnIub2spe0FEUz1BcnJheS5pc0FycmF5KHIubGlzdCk/ci5saXN0Omxpc3Q7YWRMaXN0KCk7bS5zdHlsZS5jb2xvcj0nIzBhNyc7bS50ZXh0Q29udGVudD1BRFNbaV0mJkFEU1tpXS5wdWI/J9in2YTYpdi52YTYp9mGINin2KrZhti02LEuJzon2KfZhNil2LnZhNin2YYg2LHYrNi5INmF2LPZiNiv2KkuJ31lbHNle20uc3R5bGUuY29sb3I9JyNhMDAnO20udGV4dENvbnRlbnQ9J9mF2KfZgtiv2LHZhtin2LQg2YbYutmK2ZHYsSDYp9mE2K3Yp9mE2KkuINis2LHZkdioINiq2KfZhtmKJ319CnJldHVybiBbYWRUb2dnbGVdOwp9KTsK
+RoseApp.module('admin/ad-toggle', function () {
+
+async function adToggle(i){var list=ADS.slice();if(!list[i])return;list[i].pub=!list[i].pub;var r=await apiPost({action:'adset',token:tok(),items:list});var m=$('ad_msg');if(r&&r.ok){ADS=Array.isArray(r.list)?r.list:list;adList();m.style.color='#0a7';m.textContent=ADS[i]&&ADS[i].pub?'الإعلان اتنشر.':'الإعلان رجع مسودة.'}else{m.style.color='#a00';m.textContent='ماقدرناش نغيّر الحالة. جرّب تاني'}}
+return [adToggle];
+});

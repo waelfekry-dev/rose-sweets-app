@@ -1,1 +1,7 @@
-LyoqCiAqIEFjdGlvbiBgcHVzaHVucmVnYC4KICogUm91dGVyOiBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzIChkaXNwYXRjaCB0YWJsZSkuCiAqLwpmdW5jdGlvbiBhY3RfcHVzaHVucmVnKGIsIHNjLCBpbmZvKSB7CnB1c2hVbnJlZ18oaW5mby5oKTsgcmV0dXJuIGpzb25fKHtvazogdHJ1ZX0pOwp9Cg==
+/**
+ * Action `pushunreg`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_pushunreg(b, sc, info) {
+pushUnreg_(info.h); return json_({ok: true});
+}

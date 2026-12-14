@@ -1,1 +1,7 @@
-LyoqCiAqIEFjdGlvbiBgY250cmVxYC4KICogUm91dGVyOiBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzIChkaXNwYXRjaCB0YWJsZSkuCiAqLwpmdW5jdGlvbiBhY3RfY250cmVxKGIsIHNjLCBpbmZvKSB7CmlmIChzYyAhPT0gJ2Z1bGwnKSByZXR1cm4ganNvbl8oeyBvazogZmFsc2UsIGVycm9yOiAnc2NvcGUnIH0pOyB2YXIgZWsgPSBbXTsgdHJ5IHsgZWsgPSBPYmplY3Qua2V5cyhlIHx8IHt9KTsgfSBjYXRjaCAoZTkpIHt9IHJldHVybiBqc29uXyh7IG9rOiB0cnVlLCBrZXlzOiBlaywgcGQ6IChlICYmIGUucG9zdERhdGEpID8gT2JqZWN0LmtleXMoZS5wb3N0RGF0YSkgOiBbXSwgbGVuOiAoZSAmJiBlLmNvbnRlbnRMZW5ndGgpIHx8IDAgfSk7Cn0K
+/**
+ * Action `cntreq`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_cntreq(b, sc, info) {
+if (sc !== 'full') return json_({ ok: false, error: 'scope' }); var ek = []; try { ek = Object.keys(e || {}); } catch (e9) {} return json_({ ok: true, keys: ek, pd: (e && e.postData) ? Object.keys(e.postData) : [], len: (e && e.contentLength) || 0 });
+}

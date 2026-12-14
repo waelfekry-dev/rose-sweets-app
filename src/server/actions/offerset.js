@@ -1,1 +1,20 @@
-LyoqCiAqIEFjdGlvbiBgb2ZmZXJzZXRgLgogKiBSb3V0ZXI6IHNyYy9zZXJ2ZXIvNzUtYXBpLXBvc3QuanMgKGRpc3BhdGNoIHRhYmxlKS4KICovCmZ1bmN0aW9uIGFjdF9vZmZlcnNldChiLCBzYywgaW5mbykgewp2YXIgb3JhdyA9IEFycmF5LmlzQXJyYXkoYi5pdGVtcykgPyBiLml0ZW1zIDogbnVsbDsKICAgICAgaWYgKCFvcmF3IHx8IG9yYXcubGVuZ3RoID4gMzApIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ2l0ZW1zJ30pOwogICAgICB2YXIgb2wgPSBbXSwgb3NlZW4gPSB7fTsKICAgICAgZm9yICh2YXIgb2kgPSAwOyBvaSA8IG9yYXcubGVuZ3RoOyBvaSsrKSB7CiAgICAgICAgdmFyIG94ID0gb3Jhd1tvaV0gfHwge30sIG90bCA9IFN0cmluZyhveC50IHx8ICcnKS50cmltKCkuc2xpY2UoMCwgNjApLCBvdHggPSBTdHJpbmcob3gueCB8fCAnJykudHJpbSgpLnNsaWNlKDAsIDMwMCk7CiAgICAgICAgaWYgKCFvdGwpIGNvbnRpbnVlOwogICAgICAgIHZhciBvaWQyID0gU3RyaW5nKG94LmlkIHx8ICcnKS5yZXBsYWNlKC9bXlx3LV0vZywgJycpLnNsaWNlKDAsIDIwKTsgaWYgKCFvaWQyIHx8IG9zZWVuW29pZDJdKSBvaWQyID0gJ28nICsgbm93XygpLnRvU3RyaW5nKDM2KSArIG9pOyBvc2VlbltvaWQyXSA9IDE7CiAgICAgICAgdmFyIG9leCA9IE51bWJlcihveC5leHApIHx8IDA7IGlmIChvZXggJiYgb2V4IDwgbm93XygpIC0gODY0MDAwMDApIG9leCA9IDA7CiAgICAgICAgdmFyIG9pbWcgPSBTdHJpbmcob3guaW1nIHx8ICcnKS50cmltKCkuc2xpY2UoMCwgMzAwKTsKICAgICAgICBpZiAob2ltZyAmJiAhL15odHRwczpcL1wvW2EtejAtOS4tXSpnb29nbGVcLmNvbVwvLy50ZXN0KG9pbWcpKSBvaW1nID0gJyc7CiAgICAgICAgb2wucHVzaCh7aWQ6IG9pZDIsIHQ6IG90bCwgeDogb3R4LCBleHA6IG9leCwgaW1nOiBvaW1nLCBpdGVtSWQ6IFN0cmluZyhveC5pdGVtSWQgfHwgJycpLnJlcGxhY2UoL1teQS1aYS16MC05Xy1dL2csICcnKS5zbGljZSgwLCA0MCl9KTsKICAgICAgfQogICAgICBzZXRKc29uXygnT0ZGRVJTJywgb2wpOwogICAgICByZXR1cm4ganNvbl8oe29rOiB0cnVlLCBsaXN0OiBvbH0pOwp9Cg==
+/**
+ * Action `offerset`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_offerset(b, sc, info) {
+var oraw = Array.isArray(b.items) ? b.items : null;
+      if (!oraw || oraw.length > 30) return json_({ok: false, error: 'items'});
+      var ol = [], oseen = {};
+      for (var oi = 0; oi < oraw.length; oi++) {
+        var ox = oraw[oi] || {}, otl = String(ox.t || '').trim().slice(0, 60), otx = String(ox.x || '').trim().slice(0, 300);
+        if (!otl) continue;
+        var oid2 = String(ox.id || '').replace(/[^\w-]/g, '').slice(0, 20); if (!oid2 || oseen[oid2]) oid2 = 'o' + now_().toString(36) + oi; oseen[oid2] = 1;
+        var oex = Number(ox.exp) || 0; if (oex && oex < now_() - 86400000) oex = 0;
+        var oimg = String(ox.img || '').trim().slice(0, 300);
+        if (oimg && !/^https:\/\/[a-z0-9.-]*google\.com\//.test(oimg)) oimg = '';
+        ol.push({id: oid2, t: otl, x: otx, exp: oex, img: oimg, itemId: String(ox.itemId || '').replace(/[^A-Za-z0-9_-]/g, '').slice(0, 40)});
+      }
+      setJson_('OFFERS', ol);
+      return json_({ok: true, list: ol});
+}

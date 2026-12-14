@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL29yZC1yZWFkeScsIGZ1bmN0aW9uICgpIHsKCmFzeW5jIGZ1bmN0aW9uIG9yZFJlYWR5KGlkLG9uKXtjb25zdCByPWF3YWl0IGFwaVBvc3Qoe2FjdGlvbjonb3JkZXJyZWFkeScsdG9rZW46dG9rKCl8fHN0b2soKSxpZCxvbn0pO2lmKHImJnIuZXJyb3I9PT0nYXV0aCcpeyQoJ29yZG1zZycpLnRleHRDb250ZW50PSfYp9mG2KrZh9iqINi12YTYp9it2YrYqSDYp9mE2K/YrtmI2YQuINin2LbYuti3IMKr2LHYrNmI2LnCuyDZiNin2K/YrtmEINiq2KfZhtmKLic7aWYoIXRvaygpKUxTLmRlbCgnc3dlZXRzX3N0b2snKTtyZXR1cm59aWYociYmci5lcnJvcj09PSdzY29wZScpeyQoJ29yZG1zZycpLnRleHRDb250ZW50PSfYp9mE2KrYrdiv2YrYqyDYr9mHINmF2LQg2YXYqtin2K0g2YTZhNmF2YjYuNmBLiDYp9io2YTZkdi6INin2YTZhdiv2YrYsS4nO3JldHVybn1pZihyJiZyLm9rKW9yZE9wZW4oKTtlbHNlICQoJ29yZG1zZycpLnRleHRDb250ZW50PXImJnIuZXJyb3I9PT0nY2xvc2VkJz8n2KfZhNi32YTYqCDYp9iq2YTYutmJINij2Ygg2KfYqtmC2YHZhCc6J9mB2LTZhCDYp9mE2KrYrdiv2YrYqyd9CnJldHVybiBbb3JkUmVhZHldOwp9KTsK
+RoseApp.module('admin/ord-ready', function () {
+
+async function ordReady(id,on){const r=await apiPost({action:'orderready',token:tok()||stok(),id,on});if(r&&r.error==='auth'){$('ordmsg').textContent='انتهت صلاحية الدخول. اضغط «رجوع» وادخل تاني.';if(!tok())LS.del('sweets_stok');return}if(r&&r.error==='scope'){$('ordmsg').textContent='التحديث ده مش متاح للموظف. ابلّغ المدير.';return}if(r&&r.ok)ordOpen();else $('ordmsg').textContent=r&&r.error==='closed'?'الطلب اتلغى أو اتقفل':'فشل التحديث'}
+return [ordReady];
+});

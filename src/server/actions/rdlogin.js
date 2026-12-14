@@ -1,1 +1,16 @@
-LyoqCiAqIEFjdGlvbiBgcmRsb2dpbmAuCiAqIFJvdXRlcjogc3JjL3NlcnZlci83NS1hcGktcG9zdC5qcyAoZGlzcGF0Y2ggdGFibGUpLgogKi8KZnVuY3Rpb24gYWN0X3JkbG9naW4oYiwgc2MsIGluZm8pIHsKdmFyIHJsYyA9IENhY2hlU2VydmljZS5nZXRTY3JpcHRDYWNoZSgpLCBybGsgPSBOdW1iZXIocmxjLmdldCgnUkRMRycpIHx8IDApOwogICAgICBpZiAocmxrID49IDQwKSByZXR1cm4ganNvbl8oe29rOiBmYWxzZSwgZXJyb3I6ICdidXN5J30pOwogICAgICBybGMucHV0KCdSRExHJywgU3RyaW5nKHJsayArIDEpLCA2MDApOwogICAgICB2YXIgcmxjb2RlID0gU3RyaW5nKGIuY29kZSB8fCAnJykucmVwbGFjZSgvW14wLTldL2csICcnKTsKICAgICAgaWYgKHJsY29kZS5sZW5ndGggPCA0IHx8IHJsY29kZS5sZW5ndGggPiA4KSByZXR1cm4ganNvbl8oe29rOiBmYWxzZSwgZXJyb3I6ICdjb2RlJ30pOwogICAgICB2YXIgcmxmID0gbnVsbDsKICAgICAgY291cmllcnNfKCkuZm9yRWFjaChmdW5jdGlvbiAoYykgeyBpZiAoYyAmJiBjLm9uICE9PSBmYWxzZSAmJiBTdHJpbmcoYy5jb2RlKSA9PT0gcmxjb2RlKSBybGYgPSBjOyB9KTsKICAgICAgaWYgKCFybGYpIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ2NvZGUnfSk7CiAgICAgIHZhciBybHQgPSBpc3N1ZVRva2VuXygnZCcsIHJsZi5pZCk7CiAgICAgIHJldHVybiBqc29uXyh7b2s6IHRydWUsIHRva2VuOiBybHQudG9rZW4sIG5hbWU6IHJsZi5uYW1lLCBpZDogcmxmLmlkfSk7Cn0K
+/**
+ * Action `rdlogin`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_rdlogin(b, sc, info) {
+var rlc = CacheService.getScriptCache(), rlk = Number(rlc.get('RDLG') || 0);
+      if (rlk >= 40) return json_({ok: false, error: 'busy'});
+      rlc.put('RDLG', String(rlk + 1), 600);
+      var rlcode = String(b.code || '').replace(/[^0-9]/g, '');
+      if (rlcode.length < 4 || rlcode.length > 8) return json_({ok: false, error: 'code'});
+      var rlf = null;
+      couriers_().forEach(function (c) { if (c && c.on !== false && String(c.code) === rlcode) rlf = c; });
+      if (!rlf) return json_({ok: false, error: 'code'});
+      var rlt = issueToken_('d', rlf.id);
+      return json_({ok: true, token: rlt.token, name: rlf.name, id: rlf.id});
+}

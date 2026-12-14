@@ -1,1 +1,8 @@
-LyoqCiAqIEFjdGlvbiBgbG95c2V0YC4KICogUm91dGVyOiBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzIChkaXNwYXRjaCB0YWJsZSkuCiAqLwpmdW5jdGlvbiBhY3RfbG95c2V0KGIsIHNjLCBpbmZvKSB7CnNldEpzb25fKCdMT1knLCB7b246IGIub24gPT09IHRydWUsIHBwbzogTWF0aC5tYXgoMCwgTWF0aC5taW4oMTAwMCwgTWF0aC5mbG9vcihOdW1iZXIoYi5wcG8pKSB8fCAwKSksIHJ4OiBNYXRoLm1heCgwLCBNYXRoLm1pbigxMDAwMDAsIE1hdGguZmxvb3IoTnVtYmVyKGIucngpKSB8fCAwKSksIHJ5OiBNYXRoLm1heCgwLCBNYXRoLm1pbigxMDAwMDAsIE1hdGguZmxvb3IoTnVtYmVyKGIucnkpKSB8fCAwKSl9KTsKICAgICAgcmV0dXJuIGpzb25fKHtvazogdHJ1ZSwgbG95OiBsb3lDZmdfKCl9KTsKfQo=
+/**
+ * Action `loyset`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_loyset(b, sc, info) {
+setJson_('LOY', {on: b.on === true, ppo: Math.max(0, Math.min(1000, Math.floor(Number(b.ppo)) || 0)), rx: Math.max(0, Math.min(100000, Math.floor(Number(b.rx)) || 0)), ry: Math.max(0, Math.min(100000, Math.floor(Number(b.ry)) || 0))});
+      return json_({ok: true, loy: loyCfg_()});
+}

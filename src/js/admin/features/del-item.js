@@ -1,1 +1,6 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2RlbC1pdGVtJywgZnVuY3Rpb24gKCkgewoKYXN5bmMgZnVuY3Rpb24gZGVsSXRlbSgpe2lmKCFlZGl0aW5nKXJldHVybjtjb25zdCBpdGVtcz1JVEVNUy5maWx0ZXIoeD0+eC5pZCE9PWVkaXRpbmcpO2lmKCFpdGVtcy5sZW5ndGgpeyQoJ2VfbXNnJykudGV4dENvbnRlbnQ9J9mE2KfYstmFINmK2YHYttmEINi12YbZgSDZiNin2K3YryDYudmE2Ykg2KfZhNij2YLZhCc7cmV0dXJufQpjb25zdCBlcnI9YXdhaXQgcGVyc2lzdChpdGVtcyk7aWYoZXJyKXskKCdlX21zZycpLnRleHRDb250ZW50PWVycjtyZXR1cm59b3duUmVuZGVyKCk7cGFnZSgnaXRlbXMnKX0KcmV0dXJuIFtkZWxJdGVtXTsKfSk7Cg==
+RoseApp.module('admin/del-item', function () {
+
+async function delItem(){if(!editing)return;const items=ITEMS.filter(x=>x.id!==editing);if(!items.length){$('e_msg').textContent='لازم يفضل صنف واحد على الأقل';return}
+const err=await persist(items);if(err){$('e_msg').textContent=err;return}ownRender();page('items')}
+return [delItem];
+});

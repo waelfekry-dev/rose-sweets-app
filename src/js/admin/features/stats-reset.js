@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL3N0YXRzLXJlc2V0JywgZnVuY3Rpb24gKCkgewoKYXN5bmMgZnVuY3Rpb24gc3RhdHNSZXNldCgpe2lmKCFjb25maXJtKCfYqti12YHZkdixINin2YTYstmK2KfYsdin2Kog2YjYudiv2K8g2KfZhNij2KzZh9iy2Kkg2YjYudiv2K8g2KfZhNi32YTYqNin2Kog2YjYp9mE2KrZgtmK2YrZhdin2KrYnyDYp9mE2LfZhNio2KfYqiDZhtmB2LPZh9inINmF2LQg2YfYqtiq2YXYs9itLicpKXJldHVybjtjb25zdCByPWF3YWl0IGFwaVBvc3Qoe2FjdGlvbjonc3RhdHNyZXNldCcsdG9rZW46dG9rKCl9KTtpZihyJiZyLm9rKXN0YXRzTG9hZCgpO2Vsc2UgYWxlcnQoJ9mF2KfYqti12YHZkdix2KrYtNiMINis2LHZkdioINiq2KfZhtmKJyl9CnJldHVybiBbc3RhdHNSZXNldF07Cn0pOwo=
+RoseApp.module('admin/stats-reset', function () {
+
+async function statsReset(){if(!confirm('تصفّر الزيارات وعدد الأجهزة وعدد الطلبات والتقييمات؟ الطلبات نفسها مش هتتمسح.'))return;const r=await apiPost({action:'statsreset',token:tok()});if(r&&r.ok)statsLoad();else alert('ماتصفّرتش، جرّب تاني')}
+return [statsReset];
+});

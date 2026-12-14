@@ -1,1 +1,16 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvZmJrLXNlbmQnLCBmdW5jdGlvbiAoKSB7Cgphc3luYyBmdW5jdGlvbiBmYmtTZW5kKGJ0bil7dmFyIG09JCgnZmJrX21zZycpLHQ9JCgnZmJrX3QnKTtpZighdHx8IW0pcmV0dXJuO3ZhciB2PVN0cmluZyh0LnZhbHVlfHwnJykudHJpbSgpOwogaWYoIXYpe20uc3R5bGUuY29sb3I9JyNhMDAnO20udGV4dENvbnRlbnQ9J9in2YPYqtioINit2KfYrNipINin2YTYo9mI2YQuJztyZXR1cm59CiBpZih2Lmxlbmd0aD4xMDAwKXY9di5zbGljZSgwLDEwMDApOwogdmFyIHBoPScnLG5tPScnO3RyeXtwaD1TdHJpbmcoTFMuZ2V0KCdzd2VldHNfcGgnKXx8JycpfWNhdGNoKGUpe30KIHRyeXt2YXIgYT1KU09OLnBhcnNlKExTLmdldCgnc3dlZXRzX2FjYycpfHwne30nKTtubT1TdHJpbmcoYS5ufHwnJyl9Y2F0Y2goZSl7fQogaWYoIW5tKXt0cnl7bm09U3RyaW5nKExTLmdldCgnc3dlZXRzX25tJyl8fCcnKX1jYXRjaChlKXt9fQogYnRuLmRpc2FibGVkPXRydWU7bS5zdHlsZS5jb2xvcj0nJzttLnRleHRDb250ZW50PSfYqNmK2KjYudiqLi4uJzsKIHZhciByPW51bGw7dHJ5e3I9YXdhaXQgYXBpUG9zdCh7YWN0aW9uOidmYmFkZCcsdHh0OnYsbjpubSxwaDpwaH0pfWNhdGNoKGUpe30KIGJ0bi5kaXNhYmxlZD1mYWxzZTsKIGlmKHImJnIub2spe3QudmFsdWU9Jyc7bS5zdHlsZS5jb2xvcj0nIzE0NDUxZic7bS50ZXh0Q29udGVudD0n2KrZhSDYp9mE2KXYsdiz2KfZhNiMINi02YPYsdin2Ysg2YTZgyd9CiBlbHNlIGlmKHImJnIuZXJyb3I9PT0nd2FpdCcpe20uc3R5bGUuY29sb3I9JyNhMDAnO20udGV4dENvbnRlbnQ9J9in2LPYqtmG2Ykg2LTZiNmK2Kkg2YjYrNix2ZHYqCDYqtin2YbZii4nfQogZWxzZXttLnN0eWxlLmNvbG9yPScjYTAwJzttLnRleHRDb250ZW50PSfZhdin2KfYqtio2LnYqti02Iwg2KzYsdmR2Kgg2KrYp9mG2YouJ319CnJldHVybiBbZmJrU2VuZF07Cn0pOwo=
+RoseApp.module('shop/fbk-send', function () {
+
+async function fbkSend(btn){var m=$('fbk_msg'),t=$('fbk_t');if(!t||!m)return;var v=String(t.value||'').trim();
+ if(!v){m.style.color='#a00';m.textContent='اكتب حاجة الأول.';return}
+ if(v.length>1000)v=v.slice(0,1000);
+ var ph='',nm='';try{ph=String(LS.get('sweets_ph')||'')}catch(e){}
+ try{var a=JSON.parse(LS.get('sweets_acc')||'{}');nm=String(a.n||'')}catch(e){}
+ if(!nm){try{nm=String(LS.get('sweets_nm')||'')}catch(e){}}
+ btn.disabled=true;m.style.color='';m.textContent='بيبعت...';
+ var r=null;try{r=await apiPost({action:'fbadd',txt:v,n:nm,ph:ph})}catch(e){}
+ btn.disabled=false;
+ if(r&&r.ok){t.value='';m.style.color='#14451f';m.textContent='تم الإرسال، شكراً لك'}
+ else if(r&&r.error==='wait'){m.style.color='#a00';m.textContent='استنى شوية وجرّب تاني.'}
+ else{m.style.color='#a00';m.textContent='مااتبعتش، جرّب تاني.'}}
+return [fbkSend];
+});

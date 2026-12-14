@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3Avc2hvcC1jYWxsJywgZnVuY3Rpb24gKCkgewoKZnVuY3Rpb24gc2hvcENhbGwoKXtpZighU3RyaW5nKFNIT1Aud2hhdHNhcHB8fCcnKS5yZXBsYWNlKC9cRC9nLCcnKSl7c3dUb2FzdCgn2LHZgtmFINin2YTZhdit2YQg2YXYtCDZhdiq2LPYrNmEJyk7cmV0dXJufW9wZW5VcmwoJ3RlbDorJyt3YU51bShTSE9QLndoYXRzYXBwKSl9CnJldHVybiBbc2hvcENhbGxdOwp9KTsK
+RoseApp.module('shop/shop-call', function () {
+
+function shopCall(){if(!String(SHOP.whatsapp||'').replace(/\D/g,'')){swToast('رقم المحل مش متسجل');return}openUrl('tel:+'+waNum(SHOP.whatsapp))}
+return [shopCall];
+});

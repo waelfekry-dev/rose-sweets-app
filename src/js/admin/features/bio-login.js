@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2Jpby1sb2dpbicsIGZ1bmN0aW9uICgpIHsKCmFzeW5jIGZ1bmN0aW9uIGJpb0xvZ2luKCl7aWYod2luZG93Ll9fYmwpcmV0dXJuO3dpbmRvdy5fX2JsPTE7dHJ5e2F3YWl0IGJpb0xvZ2luMCgpfWZpbmFsbHl7d2luZG93Ll9fYmw9MH19CnJldHVybiBbYmlvTG9naW5dOwp9KTsK
+RoseApp.module('admin/bio-login', function () {
+
+async function bioLogin(){if(window.__bl)return;window.__bl=1;try{await bioLogin0()}finally{window.__bl=0}}
+return [bioLogin];
+});

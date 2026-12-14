@@ -1,1 +1,12 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvbXlpbmZvLXNhdmUnLCBmdW5jdGlvbiAoKSB7Cgphc3luYyBmdW5jdGlvbiBteWluZm9TYXZlKGJ0bil7dmFyIG09JCgnbWlfbXNnJyk7dmFyIG49U3RyaW5nKCgkKCdtaV9uJyl8fHt9KS52YWx1ZXx8JycpLnRyaW0oKTt2YXIgYT1TdHJpbmcoKCQoJ21pX2EnKXx8e30pLnZhbHVlfHwnJykudHJpbSgpOwogaWYoIW4pe20uc3R5bGUuY29sb3I9JyNhMDAnO20udGV4dENvbnRlbnQ9J9in2YPYqtioINin2LPZhdmDLic7cmV0dXJufQogdmFyIHBoPScnO3RyeXtwaD1TdHJpbmcoTFMuZ2V0KCdzd2VldHNfcGgnKXx8JycpfWNhdGNoKGUpe30KIGJ0bi5kaXNhYmxlZD10cnVlO20uc3R5bGUuY29sb3I9Jyc7bS50ZXh0Q29udGVudD0n2KjZitit2YHYuC4uLic7CiB2YXIgcj1udWxsO3RyeXtyPWF3YWl0IGFwaVBvc3Qoe2FjdGlvbjonY3VzdHByb2YnLHBoOnBoLG5hbWU6bixhZGRyOmF9KX1jYXRjaChlKXt9CiBidG4uZGlzYWJsZWQ9ZmFsc2U7CiBpZihyJiZyLm9rKXt0cnl7TFMuc2V0KCdzd2VldHNfbm0nLG4pfWNhdGNoKGUpe307bS5zdHlsZS5jb2xvcj0nIzE0NDUxZic7bS50ZXh0Q29udGVudD0n2KfYqtit2YHYuNiqINio2YrYp9mG2KfYqtmDLid9CiBlbHNle20uc3R5bGUuY29sb3I9JyNhMDAnO20udGV4dENvbnRlbnQ9KHImJnIuZXJyb3I9PT0nbmYnKT8n2KfZhNix2YLZhSDYr9mHINmF2LQg2YXYs9is2YQg2LnZhtiv2YbYpy4nOifZhdin2KfYqtit2YHYuNiq2LTYjCDYrNix2ZHYqCDYqtin2YbZii4nfX0KcmV0dXJuIFtteWluZm9TYXZlXTsKfSk7Cg==
+RoseApp.module('shop/myinfo-save', function () {
+
+async function myinfoSave(btn){var m=$('mi_msg');var n=String(($('mi_n')||{}).value||'').trim();var a=String(($('mi_a')||{}).value||'').trim();
+ if(!n){m.style.color='#a00';m.textContent='اكتب اسمك.';return}
+ var ph='';try{ph=String(LS.get('sweets_ph')||'')}catch(e){}
+ btn.disabled=true;m.style.color='';m.textContent='بيحفظ...';
+ var r=null;try{r=await apiPost({action:'custprof',ph:ph,name:n,addr:a})}catch(e){}
+ btn.disabled=false;
+ if(r&&r.ok){try{LS.set('sweets_nm',n)}catch(e){};m.style.color='#14451f';m.textContent='اتحفظت بياناتك.'}
+ else{m.style.color='#a00';m.textContent=(r&&r.error==='nf')?'الرقم ده مش مسجل عندنا.':'مااتحفظتش، جرّب تاني.'}}
+return [myinfoSave];
+});

@@ -1,1 +1,7 @@
-aW1wb3J0IHsgdGVzdCB9IGZyb20gJ25vZGU6dGVzdCc7CmltcG9ydCB7IGNoZWNrTW9kdWxlIH0gZnJvbSAnLi4vLi4vaGVscGVycy9tb2R1bGVzLm1qcyc7Cgp0ZXN0KCdtb2R1bGUgYWRtaW4vdW5hdi1zYXZlIGlzIHNlbGYtY29udGFpbmVkJywgKCkgPT4gewogIGNvbnN0IHsgZnVuY3Rpb25zIH0gPSBjaGVja01vZHVsZSgnc3JjL2pzL2FkbWluL2ZlYXR1cmVzL3VuYXYtc2F2ZS5qcycsICdhZG1pbi91bmF2LXNhdmUnKTsKICBpZiAoIWZ1bmN0aW9ucy5sZW5ndGgpIHRocm93IG5ldyBFcnJvcignbW9kdWxlIHJlZ2lzdGVycyBubyBmdW5jdGlvbicpOwp9KTsK
+import { test } from 'node:test';
+import { checkModule } from '../../helpers/modules.mjs';
+
+test('module admin/unav-save is self-contained', () => {
+  const { functions } = checkModule('src/js/admin/features/unav-save.js', 'admin/unav-save');
+  if (!functions.length) throw new Error('module registers no function');
+});

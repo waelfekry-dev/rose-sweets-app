@@ -1,1 +1,13 @@
-LyoqCiAqIEFjdGlvbiBgb3JkZXJmZWVgLgogKiBSb3V0ZXI6IHNyYy9zZXJ2ZXIvNzUtYXBpLXBvc3QuanMgKGRpc3BhdGNoIHRhYmxlKS4KICovCmZ1bmN0aW9uIGFjdF9vcmRlcmZlZShiLCBzYywgaW5mbykgewp2YXIgZmlkID0gU3RyaW5nKGIuaWQgfHwgJycpLCBmdiA9IChiLmZlZSA9PT0gdW5kZWZpbmVkIHx8IGIuZmVlID09PSBudWxsIHx8IGIuZmVlID09PSAnJykgPyBudWxsIDogTnVtYmVyKGIuZmVlKSwgZmYgPSBmYWxzZTsKICAgICAgaWYgKGZ2ICE9PSBudWxsICYmICghaXNGaW5pdGUoZnYpIHx8IGZ2IDwgMCB8fCBmdiA+IDEwMDApKSByZXR1cm4ganNvbl8oe29rOiBmYWxzZSwgZXJyb3I6ICdmZWUnfSk7CiAgICAgIHZhciBmbyA9IHN3ZWVwRG9uZV8oKTsKICAgICAgZm8uZm9yRWFjaChmdW5jdGlvbiAoeCkgeyBpZiAoeC5pZCAhPT0gZmlkKSByZXR1cm47IGZmID0gdHJ1ZTsgaWYgKGZ2ID09PSBudWxsKSBkZWxldGUgeC5mZWU7IGVsc2UgeC5mZWUgPSBNYXRoLnJvdW5kKGZ2ICogMTAwKSAvIDEwMDsgfSk7CiAgICAgIGlmICghZmYpIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ21pc3NpbmcnfSk7CiAgICAgIHdyaXRlT3JkZXJzXyhmbyk7CiAgICAgIHJldHVybiBqc29uXyh7b2s6IHRydWV9KTsKfQo=
+/**
+ * Action `orderfee`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_orderfee(b, sc, info) {
+var fid = String(b.id || ''), fv = (b.fee === undefined || b.fee === null || b.fee === '') ? null : Number(b.fee), ff = false;
+      if (fv !== null && (!isFinite(fv) || fv < 0 || fv > 1000)) return json_({ok: false, error: 'fee'});
+      var fo = sweepDone_();
+      fo.forEach(function (x) { if (x.id !== fid) return; ff = true; if (fv === null) delete x.fee; else x.fee = Math.round(fv * 100) / 100; });
+      if (!ff) return json_({ok: false, error: 'missing'});
+      writeOrders_(fo);
+      return json_({ok: true});
+}

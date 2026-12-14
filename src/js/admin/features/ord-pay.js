@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL29yZC1wYXknLCBmdW5jdGlvbiAoKSB7Cgphc3luYyBmdW5jdGlvbiBvcmRQYXkoaWQsc3QsYW10KXtjb25zdCBiPXthY3Rpb246J29yZGVycGF5Jyx0b2tlbjp0b2soKSxpZCxzdH07aWYoc3Q9PT0ncGFydCcpYi5hbXQ9YW10O2NvbnN0IHI9YXdhaXQgYXBpUG9zdChiKTtpZihyJiZyLmVycm9yPT09J2F1dGgnKXskKCdvcmRtc2cnKS50ZXh0Q29udGVudD0n2KfZhtiq2YfYqiDYtdmE2KfYrdmK2Kkg2KfZhNiv2K7ZiNmELiDYp9i22LrYtyDCq9ix2KzZiNi5wrsg2YjYp9iv2K7ZhCDYp9mE2KXYr9in2LHYqSDYqtin2YbZii4nO3JldHVybn1pZihyJiZyLm9rKW9yZE9wZW4oKTtlbHNlICQoJ29yZG1zZycpLnRleHRDb250ZW50PXImJnIuZXJyb3I9PT0nbWlzc2luZyc/J9in2YTYt9mE2Kgg2K/ZhyDYp9iq2YXYs9itJzon2K3Zgdi4INin2YTYr9mB2Lkg2YXYp9mB2LTZhNi0J30KcmV0dXJuIFtvcmRQYXldOwp9KTsK
+RoseApp.module('admin/ord-pay', function () {
+
+async function ordPay(id,st,amt){const b={action:'orderpay',token:tok(),id,st};if(st==='part')b.amt=amt;const r=await apiPost(b);if(r&&r.error==='auth'){$('ordmsg').textContent='انتهت صلاحية الدخول. اضغط «رجوع» وادخل الإدارة تاني.';return}if(r&&r.ok)ordOpen();else $('ordmsg').textContent=r&&r.error==='missing'?'الطلب ده اتمسح':'حفظ الدفع مافشلش'}
+return [ordPay];
+});

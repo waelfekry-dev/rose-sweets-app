@@ -1,1 +1,7 @@
-aW1wb3J0IHsgdGVzdCB9IGZyb20gJ25vZGU6dGVzdCc7CmltcG9ydCB7IGNoZWNrTW9kdWxlIH0gZnJvbSAnLi4vLi4vaGVscGVycy9tb2R1bGVzLm1qcyc7Cgp0ZXN0KCdtb2R1bGUgc2hvcC9zdy10b2FzdCBpcyBzZWxmLWNvbnRhaW5lZCcsICgpID0+IHsKICBjb25zdCB7IGZ1bmN0aW9ucyB9ID0gY2hlY2tNb2R1bGUoJ3NyYy9qcy9zaG9wL2ZlYXR1cmVzL3N3LXRvYXN0LmpzJywgJ3Nob3Avc3ctdG9hc3QnKTsKICBpZiAoIWZ1bmN0aW9ucy5sZW5ndGgpIHRocm93IG5ldyBFcnJvcignbW9kdWxlIHJlZ2lzdGVycyBubyBmdW5jdGlvbicpOwp9KTsK
+import { test } from 'node:test';
+import { checkModule } from '../../helpers/modules.mjs';
+
+test('module shop/sw-toast is self-contained', () => {
+  const { functions } = checkModule('src/js/shop/features/sw-toast.js', 'shop/sw-toast');
+  if (!functions.length) throw new Error('module registers no function');
+});

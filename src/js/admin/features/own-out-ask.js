@@ -1,1 +1,7 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL293bi1vdXQtYXNrJywgZnVuY3Rpb24gKCkgewoKYXN5bmMgZnVuY3Rpb24gb3duT3V0KCl7aWYoc3RvaygpKXt0cnl7YXdhaXQgYXBpUG9zdCh7YWN0aW9uOidsb2dvdXQnLHRva2VuOnN0b2soKX0pfWNhdGNoKGUpe31MUy5kZWwoJ3N3ZWV0c19zdG9rJyl9CmlmKFNIT1AuYXBpVXJsJiZ0b2soKSlhd2FpdCBhcGlQb3N0KHthY3Rpb246J2xvZ291dCcsdG9rZW46dG9rKCl9KTtUT0tNPW51bGw7TFMuZGVsKCdzd2VldHNfdG9rJyk7YXdhaXQgYmlvQ2FsbCgnYmlvT2ZmJyk7dHJ5e2F3YWl0IGJpb0NhbGwoJ3B1c2hPZmYnKX1jYXRjaChlKXt9b3duZXJQaW49bnVsbDtMUy5kZWwoJ3N3ZWV0c19wc3QnKTtwYWdlKCdwaW4nKX0KZnVuY3Rpb24gb3duT3V0QXNrKGIpe2NvbnN0IG49RGF0ZS5ub3coKTtpZihuLW91dEFzazw2MDAwKXtvdXRBc2s9MDtyZXR1cm4gb3duT3V0KCl9b3V0QXNrPW47Yi50ZXh0Q29udGVudD0n2KfYtti62Lcg2KrYp9mG2Yog2YTZhNiq2KPZg9mK2K86INiv2Ycg2YfZitmI2YLZgSDYp9mE2KrZhtio2YrZh9in2Kog2LnZhNmJINin2YTZhdmI2KjYp9mK2YQg2K/Zhyc7c2V0VGltZW91dCgoKT0+e2lmKG91dEFzayYmYiliLnRleHRDb250ZW50PSfYqtiz2KzZitmEINiu2LHZiNisINmD2KfZhdmEICjYqNmK2YjZgtmBINin2YTYqtmG2KjZitmH2KfYqiknfSw2MDAwKX0KcmV0dXJuIFtvd25PdXQsIG93bk91dEFza107Cn0pOwo=
+RoseApp.module('admin/own-out-ask', function () {
+
+async function ownOut(){if(stok()){try{await apiPost({action:'logout',token:stok()})}catch(e){}LS.del('sweets_stok')}
+if(SHOP.apiUrl&&tok())await apiPost({action:'logout',token:tok()});TOKM=null;LS.del('sweets_tok');await bioCall('bioOff');try{await bioCall('pushOff')}catch(e){}ownerPin=null;LS.del('sweets_pst');page('pin')}
+function ownOutAsk(b){const n=Date.now();if(n-outAsk<6000){outAsk=0;return ownOut()}outAsk=n;b.textContent='اضغط تاني للتأكيد: ده هيوقف التنبيهات على الموبايل ده';setTimeout(()=>{if(outAsk&&b)b.textContent='تسجيل خروج كامل (بيوقف التنبيهات)'},6000)}
+return [ownOut, ownOutAsk];
+});

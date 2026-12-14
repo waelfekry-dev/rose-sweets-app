@@ -1,1 +1,16 @@
-LyoqCiAqIEFjdGlvbiBgY3VzdHByb2ZgLgogKiBSb3V0ZXI6IHNyYy9zZXJ2ZXIvNzUtYXBpLXBvc3QuanMgKGRpc3BhdGNoIHRhYmxlKS4KICovCmZ1bmN0aW9uIGFjdF9jdXN0cHJvZihiLCBzYywgaW5mbykgewp2YXIgcHBoID0gbm9ybVBob25lXyhiLnBoKSB8fCAnJzsKICAgICAgaWYgKCFwcGgpIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ3Bob25lJ30pOwogICAgICB2YXIgdXMzID0gY3VzdHNfKCksIHUzID0gY3VzdEJ5Xyh1czMsICdpZCcsIHBwaCk7CiAgICAgIGlmICghdTMpIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ25mJ30pOwogICAgICB2YXIgbm0zID0gU3RyaW5nKGIubmFtZSA9PSBudWxsID8gJycgOiBiLm5hbWUpLnRyaW0oKS5zbGljZSgwLCA2MCk7CiAgICAgIHZhciBhZDMgPSBTdHJpbmcoYi5hZGRyID09IG51bGwgPyAnJyA6IGIuYWRkcikudHJpbSgpLnNsaWNlKDAsIDIwMCk7CiAgICAgIGlmIChubTMpIHUzLm5hbWUgPSBubTM7CiAgICAgIHUzLmFkZHIgPSBhZDM7CiAgICAgIHNhdmVDdXN0c18odXMzKTsKICAgICAgcmV0dXJuIGpzb25fKHtvazogdHJ1ZSwgbmFtZTogU3RyaW5nKHUzLm5hbWUgfHwgJycpLCBhZGRyOiBTdHJpbmcodTMuYWRkciB8fCAnJyl9KTsKfQo=
+/**
+ * Action `custprof`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_custprof(b, sc, info) {
+var pph = normPhone_(b.ph) || '';
+      if (!pph) return json_({ok: false, error: 'phone'});
+      var us3 = custs_(), u3 = custBy_(us3, 'id', pph);
+      if (!u3) return json_({ok: false, error: 'nf'});
+      var nm3 = String(b.name == null ? '' : b.name).trim().slice(0, 60);
+      var ad3 = String(b.addr == null ? '' : b.addr).trim().slice(0, 200);
+      if (nm3) u3.name = nm3;
+      u3.addr = ad3;
+      saveCusts_(us3);
+      return json_({ok: true, name: String(u3.name || ''), addr: String(u3.addr || '')});
+}

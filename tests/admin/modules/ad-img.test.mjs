@@ -1,1 +1,7 @@
-aW1wb3J0IHsgdGVzdCB9IGZyb20gJ25vZGU6dGVzdCc7CmltcG9ydCB7IGNoZWNrTW9kdWxlIH0gZnJvbSAnLi4vLi4vaGVscGVycy9tb2R1bGVzLm1qcyc7Cgp0ZXN0KCdtb2R1bGUgYWRtaW4vYWQtaW1nIGlzIHNlbGYtY29udGFpbmVkJywgKCkgPT4gewogIGNvbnN0IHsgZnVuY3Rpb25zIH0gPSBjaGVja01vZHVsZSgnc3JjL2pzL2FkbWluL2ZlYXR1cmVzL2FkLWltZy5qcycsICdhZG1pbi9hZC1pbWcnKTsKICBpZiAoIWZ1bmN0aW9ucy5sZW5ndGgpIHRocm93IG5ldyBFcnJvcignbW9kdWxlIHJlZ2lzdGVycyBubyBmdW5jdGlvbicpOwp9KTsK
+import { test } from 'node:test';
+import { checkModule } from '../../helpers/modules.mjs';
+
+test('module admin/ad-img is self-contained', () => {
+  const { functions } = checkModule('src/js/admin/features/ad-img.js', 'admin/ad-img');
+  if (!functions.length) throw new Error('module registers no function');
+});

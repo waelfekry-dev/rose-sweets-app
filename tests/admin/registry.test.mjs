@@ -1,1 +1,46 @@
-aW1wb3J0IHsgdGVzdCB9IGZyb20gJ25vZGU6dGVzdCc7CmltcG9ydCBhc3NlcnQgZnJvbSAnbm9kZTphc3NlcnQvc3RyaWN0JzsKaW1wb3J0IGZzIGZyb20gJ25vZGU6ZnMnOwppbXBvcnQgeyBsb2FkUGFnZU1vZHVsZXMsIG1hcmt1cEhhbmRsZXJzLCBkZWZpbmVkRnVuY3Rpb25zLCBOT1RfQUNUSU9OUyB9IGZyb20gJy4uL2hlbHBlcnMvbW9kdWxlcy5tanMnOwoKY29uc3QgcGFnZSA9ICdhZG1pbic7CmNvbnN0IHsgYXBwLCBmaWxlcyB9ID0gbG9hZFBhZ2VNb2R1bGVzKHBhZ2UpOwoKdGVzdCgnZXZlcnkgbW9kdWxlIGxvYWRzIGFuZCByZWdpc3RlcnMgaXRzIGFjdGlvbnMnLCAoKSA9PiB7CiAgY29uc3QgZmVhdHVyZXMgPSBmaWxlcy5maWx0ZXIoZiA9PiBmLnN0YXJ0c1dpdGgoJ2ZlYXR1cmVzLycpKTsKICBhc3NlcnQuZXF1YWwoT2JqZWN0LmtleXMoYXBwLm1vZHVsZXMpLmxlbmd0aCwgZmVhdHVyZXMubGVuZ3RoICsgMSwgJ29uZSBtb2R1bGUgcGVyIGZlYXR1cmUgZmlsZSBwbHVzIHNoYXJlZCcpOwogIGZvciAoY29uc3QgW2lkLCBmbnNdIG9mIE9iamVjdC5lbnRyaWVzKGFwcC5tb2R1bGVzKSkgewogICAgYXNzZXJ0Lm9rKGZucy5sZW5ndGggPiAwLCBgJHtpZH0gcmVnaXN0ZXJzIG5vdGhpbmdgKTsKICAgIGZvciAoY29uc3QgZm4gb2YgZm5zKSBhc3NlcnQuZXF1YWwodHlwZW9mIGFwcC5hY3Rpb25zW2ZuXSwgJ2Z1bmN0aW9uJywgYCR7aWR9OiAke2ZufSBpcyBub3QgY2FsbGFibGVgKTsKICB9Cn0pOwoKdGVzdCgnbm8gYWN0aW9uIGlzIHJlZ2lzdGVyZWQgYnkgdHdvIG1vZHVsZXMnLCAoKSA9PiB7CiAgY29uc3Qgc2VlbiA9IG5ldyBNYXAoKTsKICBmb3IgKGNvbnN0IFtpZCwgZm5zXSBvZiBPYmplY3QuZW50cmllcyhhcHAubW9kdWxlcykpIHsKICAgIGZvciAoY29uc3QgZm4gb2YgZm5zKSB7CiAgICAgIGFzc2VydC5vayghc2Vlbi5oYXMoZm4pLCBgJHtmbn0gaXMgcmVnaXN0ZXJlZCBieSBib3RoICR7c2Vlbi5nZXQoZm4pfSBhbmQgJHtpZH1gKTsKICAgICAgc2Vlbi5zZXQoZm4sIGlkKTsKICAgIH0KICB9Cn0pOwoKdGVzdCgnZXZlcnkgYnV0dG9uIGluIHRoZSBtYXJrdXAgaGFzIGNvZGUgYmVoaW5kIGl0JywgKCkgPT4gewogIGNvbnN0IGhhbmRsZXJzID0gWy4uLm1hcmt1cEhhbmRsZXJzKHBhZ2UpXS5maWx0ZXIoaCA9PiAhTk9UX0FDVElPTlMuaGFzKGgpKTsKICBhc3NlcnQub2soaGFuZGxlcnMubGVuZ3RoID4gMjAsICdtYXJrdXAgaGFuZGxlcnMgd2VyZSBmb3VuZCcpOwogIGNvbnN0IGRlZmluZWQgPSBkZWZpbmVkRnVuY3Rpb25zKHBhZ2UpOwogIGNvbnN0IG1pc3NpbmcgPSBoYW5kbGVycy5maWx0ZXIoaCA9PiAhYXBwLmFjdGlvbnNbaF0gJiYgIWRlZmluZWQuaGFzKGgpKS5zb3J0KCk7CiAgYXNzZXJ0LmRlZXBFcXVhbChtaXNzaW5nLCBbXSwgJ2J1dHRvbnMgd2lyZWQgdG8gbm90aGluZycpOwp9KTsKCnRlc3QoJ25vIGhhbmRsZXIgaXMgZGVmaW5lZCB0d2ljZSBvbiB0aGUgcGFnZScsICgpID0+IHsKICBjb25zdCBjb3VudHMgPSBuZXcgTWFwKCk7CiAgZm9yIChjb25zdCBmbnMgb2YgT2JqZWN0LnZhbHVlcyhhcHAubW9kdWxlcykpIGZvciAoY29uc3QgZm4gb2YgZm5zKSBjb3VudHMuc2V0KGZuLCAoY291bnRzLmdldChmbikgfHwgMCkgKyAxKTsKICBjb25zdCBkdXAgPSBbLi4uY291bnRzXS5maWx0ZXIoKFssIG5dKSA9PiBuID4gMSkubWFwKChbbl0pID0+IG4pOwogIGFzc2VydC5kZWVwRXF1YWwoZHVwLCBbXSwgJ2R1cGxpY2F0ZWQgaGFuZGxlcnMnKTsKfSk7Cgp0ZXN0KCd0aGUgcGFnZSBtYXJrdXAgbG9hZHMgdGhlIHNjcmlwdCBidW5kbGUgZXhhY3RseSBvbmNlJywgKCkgPT4gewogIGNvbnN0IGh0bWwgPSBmcy5yZWFkRmlsZVN5bmMobmV3IFVSTCgnLi4vLi4vc3JjL2h0bWwvYWRtaW4uaHRtbCcsIGltcG9ydC5tZXRhLnVybCksICd1dGY4Jyk7CiAgYXNzZXJ0LmVxdWFsKChodG1sLm1hdGNoKC88IS0tSlMtLT4vZykgfHwgW10pLmxlbmd0aCwgMSk7Cn0pOwo=
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import { loadPageModules, markupHandlers, definedFunctions, NOT_ACTIONS } from '../helpers/modules.mjs';
+
+const page = 'admin';
+const { app, files } = loadPageModules(page);
+
+test('every module loads and registers its actions', () => {
+  const features = files.filter(f => f.startsWith('features/'));
+  assert.equal(Object.keys(app.modules).length, features.length + 1, 'one module per feature file plus shared');
+  for (const [id, fns] of Object.entries(app.modules)) {
+    assert.ok(fns.length > 0, `${id} registers nothing`);
+    for (const fn of fns) assert.equal(typeof app.actions[fn], 'function', `${id}: ${fn} is not callable`);
+  }
+});
+
+test('no action is registered by two modules', () => {
+  const seen = new Map();
+  for (const [id, fns] of Object.entries(app.modules)) {
+    for (const fn of fns) {
+      assert.ok(!seen.has(fn), `${fn} is registered by both ${seen.get(fn)} and ${id}`);
+      seen.set(fn, id);
+    }
+  }
+});
+
+test('every button in the markup has code behind it', () => {
+  const handlers = [...markupHandlers(page)].filter(h => !NOT_ACTIONS.has(h));
+  assert.ok(handlers.length > 20, 'markup handlers were found');
+  const defined = definedFunctions(page);
+  const missing = handlers.filter(h => !app.actions[h] && !defined.has(h)).sort();
+  assert.deepEqual(missing, [], 'buttons wired to nothing');
+});
+
+test('no handler is defined twice on the page', () => {
+  const counts = new Map();
+  for (const fns of Object.values(app.modules)) for (const fn of fns) counts.set(fn, (counts.get(fn) || 0) + 1);
+  const dup = [...counts].filter(([, n]) => n > 1).map(([n]) => n);
+  assert.deepEqual(dup, [], 'duplicated handlers');
+});
+
+test('the page markup loads the script bundle exactly once', () => {
+  const html = fs.readFileSync(new URL('../../src/html/admin.html', import.meta.url), 'utf8');
+  assert.equal((html.match(/<!--JS-->/g) || []).length, 1);
+});

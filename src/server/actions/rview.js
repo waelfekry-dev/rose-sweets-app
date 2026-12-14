@@ -1,1 +1,7 @@
-LyoqCiAqIEFjdGlvbiBgcnZpZXdgLgogKiBSb3V0ZXI6IHNyYy9zZXJ2ZXIvNzUtYXBpLXBvc3QuanMgKGRpc3BhdGNoIHRhYmxlKS4KICovCmZ1bmN0aW9uIGFjdF9ydmlldyhiLCBzYywgaW5mbykgewpyZXR1cm4ganNvbl8ocnZpZXdfKCkpOwp9Cg==
+/**
+ * Action `rview`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_rview(b, sc, info) {
+return json_(rview_());
+}

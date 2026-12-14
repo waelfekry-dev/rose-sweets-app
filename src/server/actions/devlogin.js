@@ -1,1 +1,20 @@
-LyoqCiAqIEFjdGlvbiBgZGV2bG9naW5gLgogKiBSb3V0ZXI6IHNyYy9zZXJ2ZXIvNzUtYXBpLXBvc3QuanMgKGRpc3BhdGNoIHRhYmxlKS4KICovCmZ1bmN0aW9uIGFjdF9kZXZsb2dpbihiLCBzYywgaW5mbykgewp2YXIgZHAxID0gZ2V0SnNvbl8oJ0RFVlBXJywgbnVsbCksIHB3MSA9IFN0cmluZyhiLnBhc3MgfHwgJycpOwogICAgICBpZiAoIWRwMSB8fCAhZHAxLmgpIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ25vbmUnfSk7CiAgICAgIGlmIChkcDEubG9jayAmJiBkcDEubG9jayA+IG5vd18oKSkgcmV0dXJuIGpzb25fKHtvazogZmFsc2UsIGVycm9yOiAnZHB3J30pOwogICAgICBpZiAoIXB3MSB8fCBwdzEubGVuZ3RoID4gNjQgfHwgaGFzaF8oU3RyaW5nKGRwMS5zKSArICc6JyArIHB3MSkgIT09IGRwMS5oKSB7CiAgICAgICAgdmFyIG4xID0gKE51bWJlcihkcDEubikgfHwgMCkgKyAxOwogICAgICAgIGRwMS5uID0gbjE7CiAgICAgICAgaWYgKG4xID49IDUpIHsgZHAxLmxvY2sgPSBub3dfKCkgKyAzMDAwMDA7IGRwMS5uID0gMDsgfQogICAgICAgIHNldEpzb25fKCdERVZQVycsIGRwMSk7CiAgICAgICAgcmV0dXJuIGpzb25fKHtvazogZmFsc2UsIGVycm9yOiAnZHB3J30pOwogICAgICB9CiAgICAgIGRwMS5uID0gMDsgZHAxLmxvY2sgPSAwOwogICAgICBzZXRKc29uXygnREVWUFcnLCBkcDEpOwogICAgICB2YXIgdGsxID0gaXNzdWVUb2tlbl8oJycpOyB0azEuZHQgPSBkdE5ld18oKTsKICAgICAgcmV0dXJuIGpzb25fKHRrMSk7Cn0K
+/**
+ * Action `devlogin`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_devlogin(b, sc, info) {
+var dp1 = getJson_('DEVPW', null), pw1 = String(b.pass || '');
+      if (!dp1 || !dp1.h) return json_({ok: false, error: 'none'});
+      if (dp1.lock && dp1.lock > now_()) return json_({ok: false, error: 'dpw'});
+      if (!pw1 || pw1.length > 64 || hash_(String(dp1.s) + ':' + pw1) !== dp1.h) {
+        var n1 = (Number(dp1.n) || 0) + 1;
+        dp1.n = n1;
+        if (n1 >= 5) { dp1.lock = now_() + 300000; dp1.n = 0; }
+        setJson_('DEVPW', dp1);
+        return json_({ok: false, error: 'dpw'});
+      }
+      dp1.n = 0; dp1.lock = 0;
+      setJson_('DEVPW', dp1);
+      var tk1 = issueToken_(''); tk1.dt = dtNew_();
+      return json_(tk1);
+}

@@ -1,1 +1,7 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvYXZhLXBpY2snLCBmdW5jdGlvbiAoKSB7CgpmdW5jdGlvbiBhdmFQaWNrKCl7dmFyIGk9JCgnYXZhX2YnKTtpZighaSl7aT1kb2N1bWVudC5jcmVhdGVFbGVtZW50KCdpbnB1dCcpO2kudHlwZT0nZmlsZSc7aS5hY2NlcHQ9J2ltYWdlLyonO2kuaWQ9J2F2YV9mJztpLnN0eWxlLmRpc3BsYXk9J25vbmUnO2RvY3VtZW50LmJvZHkuYXBwZW5kQ2hpbGQoaSk7CiBpLm9uY2hhbmdlPWZ1bmN0aW9uKCl7dmFyIGY9aS5maWxlcyYmaS5maWxlc1swXTtpZighZilyZXR1cm47YXZhU2F2ZShmKX19CiB0cnl7aS52YWx1ZT0nJ31jYXRjaChlKXt9O2kuY2xpY2soKX0KcmV0dXJuIFthdmFQaWNrXTsKfSk7Cg==
+RoseApp.module('shop/ava-pick', function () {
+
+function avaPick(){var i=$('ava_f');if(!i){i=document.createElement('input');i.type='file';i.accept='image/*';i.id='ava_f';i.style.display='none';document.body.appendChild(i);
+ i.onchange=function(){var f=i.files&&i.files[0];if(!f)return;avaSave(f)}}
+ try{i.value=''}catch(e){};i.click()}
+return [avaPick];
+});

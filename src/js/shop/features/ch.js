@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvY2gnLCBmdW5jdGlvbiAoKSB7CgpmdW5jdGlvbiBjaChpZCxkKXtxW2lkXT1NYXRoLm1pbihTSE9QLm1heFF0eSxNYXRoLm1heCgwLE1hdGgucm91bmQoKChxW2lkXXx8MCkrZCkqMikvMikpO2lmKCFxW2lkXSlkZWxldGUgcVtpZF07bGlzdCgpO3JlbmRlckNhdExpc3QoKTtpZihpbkNhcnQpc2hvdyh0cnVlKTt1cGQoKX0KcmV0dXJuIFtjaF07Cn0pOwo=
+RoseApp.module('shop/ch', function () {
+
+function ch(id,d){q[id]=Math.min(SHOP.maxQty,Math.max(0,Math.round(((q[id]||0)+d)*2)/2));if(!q[id])delete q[id];list();renderCatList();if(inCart)show(true);upd()}
+return [ch];
+});

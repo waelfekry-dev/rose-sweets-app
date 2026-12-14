@@ -1,1 +1,12 @@
-LyoqCiAqIEFjdGlvbiBgZHJhZnRzYXZlYC4KICogUm91dGVyOiBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzIChkaXNwYXRjaCB0YWJsZSkuCiAqLwpmdW5jdGlvbiBhY3RfZHJhZnRzYXZlKGIsIHNjLCBpbmZvKSB7CnZhciBkcSA9IG5vcm1DYXRfKGIuaXRlbXMpOwogICAgICBpZiAoZHEuZXJyb3IpIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogZHEuZXJyb3J9KTsKICAgICAgdmFyIGRvdXQgPSB7aXRlbXM6IGRxLml0ZW1zfTsKICAgICAgaWYgKEpTT04uc3RyaW5naWZ5KGRvdXQpLmxlbmd0aCA+IE1BWF9DQVRBTE9HKSByZXR1cm4ganNvbl8oe29rOiBmYWxzZSwgZXJyb3I6ICdjYXRhbG9nIHRvbyBiaWcnfSk7CiAgICAgIHdyaXRlRHJhZnRfKGRvdXQpOwogICAgICByZXR1cm4ganNvbl8oe29rOiB0cnVlLCBkcmFmdDogdHJ1ZSwgdjogc2l0ZVZlcl8oKSwgbjogZHEuaXRlbXMubGVuZ3RofSk7Cn0K
+/**
+ * Action `draftsave`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_draftsave(b, sc, info) {
+var dq = normCat_(b.items);
+      if (dq.error) return json_({ok: false, error: dq.error});
+      var dout = {items: dq.items};
+      if (JSON.stringify(dout).length > MAX_CATALOG) return json_({ok: false, error: 'catalog too big'});
+      writeDraft_(dout);
+      return json_({ok: true, draft: true, v: siteVer_(), n: dq.items.length});
+}

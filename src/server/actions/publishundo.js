@@ -1,1 +1,11 @@
-LyoqCiAqIEFjdGlvbiBgcHVibGlzaHVuZG9gLgogKiBSb3V0ZXI6IHNyYy9zZXJ2ZXIvNzUtYXBpLXBvc3QuanMgKGRpc3BhdGNoIHRhYmxlKS4KICovCmZ1bmN0aW9uIGFjdF9wdWJsaXNodW5kbyhiLCBzYywgaW5mbykgewp2YXIgcHZwID0gZ2V0QmlnXyhDQVRfUF8pOwogICAgICBpZiAoIXB2cCkgcmV0dXJuIGpzb25fKHtvazogZmFsc2UsIGVycm9yOiAnbm9wcmV2J30pOwogICAgICB3cml0ZUNhdGFsb2dfKEpTT04ucGFyc2UocHZwKSk7CiAgICAgIHZhciBudnUgPSBzaXRlVmVyXygpICsgMTsgcHJvcHNfKCkuc2V0UHJvcGVydHkoVkVSX0tFWV8sIFN0cmluZyhudnUpKTsKICAgICAgcmV0dXJuIGpzb25fKHtvazogdHJ1ZSwgdjogbnZ1fSk7Cn0K
+/**
+ * Action `publishundo`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_publishundo(b, sc, info) {
+var pvp = getBig_(CAT_P_);
+      if (!pvp) return json_({ok: false, error: 'noprev'});
+      writeCatalog_(JSON.parse(pvp));
+      var nvu = siteVer_() + 1; props_().setProperty(VER_KEY_, String(nvu));
+      return json_({ok: true, v: nvu});
+}

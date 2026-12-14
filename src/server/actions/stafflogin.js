@@ -1,1 +1,7 @@
-LyoqCiAqIEFjdGlvbiBgc3RhZmZsb2dpbmAuCiAqIFJvdXRlcjogc3JjL3NlcnZlci83NS1hcGktcG9zdC5qcyAoZGlzcGF0Y2ggdGFibGUpLgogKi8KZnVuY3Rpb24gYWN0X3N0YWZmbG9naW4oYiwgc2MsIGluZm8pIHsKcmV0dXJuIGpzb25fKHBhc3N3b3JkTG9naW5fKGIsICdQV1MnLCAnTEdTJywgJ28nKSk7Cn0K
+/**
+ * Action `stafflogin`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_stafflogin(b, sc, info) {
+return json_(passwordLogin_(b, 'PWS', 'LGS', 'o'));
+}

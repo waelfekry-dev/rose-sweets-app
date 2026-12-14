@@ -1,1 +1,40 @@
-LyoqCiAqIFB1YmxpYyBHRVQgZW5kcG9pbnQuCiAqIEdlbmVyYXRlZCBmcm9tIHRoZSBzaW5nbGUtZmlsZSBBcHBzIFNjcmlwdCBzb3VyY2U7IGVhY2ggZmlsZSBpcyBhIHNsaWNlIG9mIHRoZSBzYW1lIHByb2plY3QuCiAqLwoKZnVuY3Rpb24gZG9HZXQoZSkgewogIHRyeSB7IGlmIChlICYmIGUucGFyYW1ldGVyICYmIGUucGFyYW1ldGVyLnB2KSB7IHZhciBfX3QwID0gU3RyaW5nKHByb3BzXygpLmdldFByb3BlcnR5KFBWX1RPS18pIHx8ICcnKTsgX19QVl9PS18gPSAhIV9fdDAgJiYgU3RyaW5nKGUucGFyYW1ldGVyLnB2KSA9PT0gX190MDsgfSB9IGNhdGNoICh4MCkge30KICB0cnkgewogICAgaWYgKGUgJiYgZS5wYXJhbWV0ZXIgJiYgZS5wYXJhbWV0ZXIuYWN0aW9uID09PSAnYmtzdGF0JykgewogICAgICB2YXIgbzkgPSB7IG9rOiB0cnVlIH07CiAgICAgIHRyeSB7CiAgICAgICAgdmFyIHA5ID0gcHJvcHNfKCk7CiAgICAgICAgbzkuZGF5ID0gYmtEYXlfKCk7CiAgICAgICAgbzkubGFzdERheSA9IHA5LmdldFByb3BlcnR5KEJLX0xBU1RfKSB8fCAnJzsKICAgICAgICBvOS50b2RheSA9IG85Lmxhc3REYXkgPT09IG85LmRheTsKICAgICAgICB2YXIgZmlkOSA9IHA5LmdldFByb3BlcnR5KCdCS19MQVNUX0lEJyk7CiAgICAgICAgaWYgKGZpZDkpIHsgdmFyIGY5ID0gRHJpdmUuRmlsZXMuZ2V0KGZpZDksIHsgZmllbGRzOiAnaWQsbmFtZSxzaXplLGNyZWF0ZWRUaW1lJyB9KTsgbzkuZmlsZSA9IHsgbmFtZTogZjkubmFtZSwgc2l6ZTogTnVtYmVyKGY5LnNpemUgfHwgMCksIGF0OiBTdHJpbmcoZjkuY3JlYXRlZFRpbWUgfHwgJycpIH07IH0KICAgICAgICB2YXIgZXI5ID0gcDkuZ2V0UHJvcGVydHkoQktfRVJSXykgfHwgJ1tdJzsgdHJ5IHsgbzkuZXJycyA9IChKU09OLnBhcnNlKGVyOSkgfHwgW10pLmxlbmd0aDsgfSBjYXRjaCAoZTkpIHsgbzkuZXJycyA9IC0xOyB9CiAgICAgICAgbzkuZm9sZGVyID0gISFwOS5nZXRQcm9wZXJ0eSgnQktfRk9MREVSX0lEJyk7IG85LmVyckxhc3QgPSAoZnVuY3Rpb24oKXsgdHJ5IHsgdmFyIGEgPSBKU09OLnBhcnNlKHA5LmdldFByb3BlcnR5KCdCS19FUlJMT0cnKSB8fCAnW10nKTsgcmV0dXJuIGEubGVuZ3RoID8gYVthLmxlbmd0aC0xXSA6IG51bGw7IH0gY2F0Y2ggKGUpIHsgcmV0dXJuIG51bGw7IH0gfSkoKTsKICAgICAgfSBjYXRjaCAoeDkpIHsgbzkuZXJyID0gU3RyaW5nKHg5KTsgfQogICAgICByZXR1cm4ganNvbl8obzkpOwogICAgfQogIH0gY2F0Y2ggKHg3KSB7fQogIGJrTWF5YmVfKCk7CiAgdHJ5IHsgaWYgKGUgJiYgZS5wYXJhbWV0ZXIgJiYgZS5wYXJhbWV0ZXIuZ28pIHsgX19HT18gPSBTdHJpbmcoZS5wYXJhbWV0ZXIuZ28pLnJlcGxhY2UoL1teQS1aYS16MC05Xy1dL2csICcnKTsgfSB9IGNhdGNoICh4KSB7fQogIGlmIChlICYmIGUucGFyYW1ldGVyICYmIGUucGFyYW1ldGVyLmNiICYmIGUucGFyYW1ldGVyLnEpIHsKICAgIHZhciBjYl8gPSBTdHJpbmcoZS5wYXJhbWV0ZXIuY2IpLnJlcGxhY2UoL1teQS1aYS16MC05Xy5dL2csICcnKTsKICAgIHZhciBib2R5XyA9IG51bGw7CiAgICB0cnkgeyBib2R5XyA9IEpTT04ucGFyc2UoZS5wYXJhbWV0ZXIucSk7IH0gY2F0Y2ggKHgpIHsgYm9keV8gPSBudWxsOyB9CiAgICB2YXIgb3V0XyA9IGJvZHlfID8gZHJ2QXBpKGJvZHlfKSA6IGRvR2V0KHtwYXJhbWV0ZXI6IHt9fSkuZ2V0Q29udGVudCgpOwogICAgcmV0dXJuIENvbnRlbnRTZXJ2aWNlLmNyZWF0ZVRleHRPdXRwdXQoY2JfICsgJygnICsgb3V0XyArICcpJykuc2V0TWltZVR5cGUoQ29udGVudFNlcnZpY2UuTWltZVR5cGUuSkFWQVNDUklQVCk7CiAgfQogIGlmIChlICYmIGUucGFyYW1ldGVyICYmIChlLnBhcmFtZXRlci5wYWdlID09PSAnc2hvcHNyYycgfHwgZS5wYXJhbWV0ZXIucGFnZSA9PT0gJ2FkbWluc3JjJykpIHJldHVybiBDb250ZW50U2VydmljZS5jcmVhdGVUZXh0T3V0cHV0KHBhZ2VTcmNfKGUucGFyYW1ldGVyLnBhZ2UgPT09ICdhZG1pbnNyYycgPyAnYWRtaW4nIDogJ3Nob3AnKSkuc2V0TWltZVR5cGUoQ29udGVudFNlcnZpY2UuTWltZVR5cGUuVEVYVCk7IC8vIHY1NDogcmF3IHBhZ2Ugc291cmNlIGZvciB0aGUgbGVnYWN5IGxpbmsgcHJveHkKICBpZiAoZSAmJiBlLnBhcmFtZXRlciAmJiBlLnBhcmFtZXRlci5wYWdlID09PSAnZHJpdmVyJykgcmV0dXJuIEh0bWxTZXJ2aWNlLmNyZWF0ZUh0bWxPdXRwdXRGcm9tRmlsZSgnZHJpdmVyJykuc2V0VGl0bGUoJ1Jvc2UgRGVsaXZlcnknKS5hZGRNZXRhVGFnKCd2aWV3cG9ydCcsICd3aWR0aD1kZXZpY2Utd2lkdGgsIGluaXRpYWwtc2NhbGU9MScpOwogIHRyeSB7IGVuc3VyZUJhY2t1cF8oKTsgfSBjYXRjaCAoZTMpIHt9CiAgaWYgKGUgJiYgZS5wYXJhbWV0ZXIgJiYgKGUucGFyYW1ldGVyLnBhZ2UgPT09ICdhZG1pbicgfHwgZS5wYXJhbWV0ZXIucGFnZSA9PT0gJ3Nob3AnKSkgcmV0dXJuIHBhZ2VPdXRfKGUucGFyYW1ldGVyLnBhZ2UsIGUucGFyYW1ldGVyLmZyb20pOyAvLyB2MTU6IGJyb3dzZXIgY29waWVzIG9mIHRoZSBzaG9wIGFuZCBhZG1pbiBwYWdlcwogIHZhciBzID0gX19QVl9PS18gPyBkcmFmdE9yTGl2ZV8oKSA6IHJlYWRDYXRhbG9nXygpOwogIHRyeSB7IHZhciBqID0gSlNPTi5wYXJzZShzKTsgdmFyIGFtID0gYXBwTWV0YV8oKTsgaWYgKGFtKSBqLmFwcCA9IGFtOyBqLnYgPSBzaXRlVmVyXygpOyBqLmRydiA9IERSVl9CVUlMRF87IGouc3QgPSBEUlZfU1RBVElDXzsgdmFyIHB5ID0gcGF5SW5mb18oKTsgaWYgKHB5KSBqLnBheSA9IHB5OyB2YXIgc2kgPSBzaG9wSW5mb18oKTsgaWYgKHNpKSBqLnNob3AgPSBzaTsgdmFyIGFuID0gYW5uR2V0XygpOyBpZiAoYW4pIGouYW5uID0gYW47IGouc29jaWFsID0gc29jaWFsTGlzdF8oKTsgdmFyIG9mbCA9IG9mZmVyc0xpdmVfKCk7IGlmIChvZmwubGVuZ3RoKSBqLm9mZmVycyA9IG9mbDsgdmFyIGF1ZDAgPSBnZXRKc29uXygnQVVEJywge30pOyBpZiAoYXVkMCAmJiBhdWQwLmZpZCkgai5hdWQgPSB7djogYXVkMC52LCBtOiBhdWQwLm19OyB2YXIgbHljID0gbG95Q2ZnXygpOyBpZiAobHljLm9uICYmIGx5Yy5yeCAmJiBseWMucnkpIGoubG95ID0ge3BwbzogbHljLnBwbywgcng6IGx5Yy5yeCwgcnk6IGx5Yy5yeX07IGouc2V0dXAgPSAhIWdldEpzb25fKCdTSE9QU0VUVVAnLCBudWxsKTsgcyA9IEpTT04uc3RyaW5naWZ5KGopOyB9IGNhdGNoICh4KSB7fQogIHJldHVybiBDb250ZW50U2VydmljZS5jcmVhdGVUZXh0T3V0cHV0KHMpLnNldE1pbWVUeXBlKENvbnRlbnRTZXJ2aWNlLk1pbWVUeXBlLkpTT04pOwp9Cg==
+/**
+ * Public GET endpoint.
+ * Generated from the single-file Apps Script source; each file is a slice of the same project.
+ */
+
+function doGet(e) {
+  try { if (e && e.parameter && e.parameter.pv) { var __t0 = String(props_().getProperty(PV_TOK_) || ''); __PV_OK_ = !!__t0 && String(e.parameter.pv) === __t0; } } catch (x0) {}
+  try {
+    if (e && e.parameter && e.parameter.action === 'bkstat') {
+      var o9 = { ok: true };
+      try {
+        var p9 = props_();
+        o9.day = bkDay_();
+        o9.lastDay = p9.getProperty(BK_LAST_) || '';
+        o9.today = o9.lastDay === o9.day;
+        var fid9 = p9.getProperty('BK_LAST_ID');
+        if (fid9) { var f9 = Drive.Files.get(fid9, { fields: 'id,name,size,createdTime' }); o9.file = { name: f9.name, size: Number(f9.size || 0), at: String(f9.createdTime || '') }; }
+        var er9 = p9.getProperty(BK_ERR_) || '[]'; try { o9.errs = (JSON.parse(er9) || []).length; } catch (e9) { o9.errs = -1; }
+        o9.folder = !!p9.getProperty('BK_FOLDER_ID'); o9.errLast = (function(){ try { var a = JSON.parse(p9.getProperty('BK_ERRLOG') || '[]'); return a.length ? a[a.length-1] : null; } catch (e) { return null; } })();
+      } catch (x9) { o9.err = String(x9); }
+      return json_(o9);
+    }
+  } catch (x7) {}
+  bkMaybe_();
+  try { if (e && e.parameter && e.parameter.go) { __GO_ = String(e.parameter.go).replace(/[^A-Za-z0-9_-]/g, ''); } } catch (x) {}
+  if (e && e.parameter && e.parameter.cb && e.parameter.q) {
+    var cb_ = String(e.parameter.cb).replace(/[^A-Za-z0-9_.]/g, '');
+    var body_ = null;
+    try { body_ = JSON.parse(e.parameter.q); } catch (x) { body_ = null; }
+    var out_ = body_ ? drvApi(body_) : doGet({parameter: {}}).getContent();
+    return ContentService.createTextOutput(cb_ + '(' + out_ + ')').setMimeType(ContentService.MimeType.JAVASCRIPT);
+  }
+  if (e && e.parameter && (e.parameter.page === 'shopsrc' || e.parameter.page === 'adminsrc')) return ContentService.createTextOutput(pageSrc_(e.parameter.page === 'adminsrc' ? 'admin' : 'shop')).setMimeType(ContentService.MimeType.TEXT); // v54: raw page source for the legacy link proxy
+  if (e && e.parameter && e.parameter.page === 'driver') return HtmlService.createHtmlOutputFromFile('driver').setTitle('Rose Delivery').addMetaTag('viewport', 'width=device-width, initial-scale=1');
+  try { ensureBackup_(); } catch (e3) {}
+  if (e && e.parameter && (e.parameter.page === 'admin' || e.parameter.page === 'shop')) return pageOut_(e.parameter.page, e.parameter.from); // v15: browser copies of the shop and admin pages
+  var s = __PV_OK_ ? draftOrLive_() : readCatalog_();
+  try { var j = JSON.parse(s); var am = appMeta_(); if (am) j.app = am; j.v = siteVer_(); j.drv = DRV_BUILD_; j.st = DRV_STATIC_; var py = payInfo_(); if (py) j.pay = py; var si = shopInfo_(); if (si) j.shop = si; var an = annGet_(); if (an) j.ann = an; j.social = socialList_(); var ofl = offersLive_(); if (ofl.length) j.offers = ofl; var aud0 = getJson_('AUD', {}); if (aud0 && aud0.fid) j.aud = {v: aud0.v, m: aud0.m}; var lyc = loyCfg_(); if (lyc.on && lyc.rx && lyc.ry) j.loy = {ppo: lyc.ppo, rx: lyc.rx, ry: lyc.ry}; j.setup = !!getJson_('SHOPSETUP', null); s = JSON.stringify(j); } catch (x) {}
+  return ContentService.createTextOutput(s).setMimeType(ContentService.MimeType.JSON);
+}

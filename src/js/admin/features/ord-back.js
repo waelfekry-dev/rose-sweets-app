@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL29yZC1iYWNrJywgZnVuY3Rpb24gKCkgewoKZnVuY3Rpb24gb3JkQmFjaygpe3BhZ2UodG9rKCk/J293bic6J2hvbWUnKX0KcmV0dXJuIFtvcmRCYWNrXTsKfSk7Cg==
+RoseApp.module('admin/ord-back', function () {
+
+function ordBack(){page(tok()?'own':'home')}
+return [ordBack];
+});

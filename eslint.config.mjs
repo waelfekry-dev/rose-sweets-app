@@ -1,1 +1,49 @@
-aW1wb3J0IGdsb2JhbHMgZnJvbSAnZ2xvYmFscyc7Cgpjb25zdCBnYXMgPSB7CiAgUHJvcGVydGllc1NlcnZpY2U6ICdyZWFkb25seScsIENvbnRlbnRTZXJ2aWNlOiAncmVhZG9ubHknLCBEcml2ZTogJ3JlYWRvbmx5JywgRHJpdmVBcHA6ICdyZWFkb25seScsCiAgVXRpbGl0aWVzOiAncmVhZG9ubHknLCBDYWNoZVNlcnZpY2U6ICdyZWFkb25seScsIExvY2tTZXJ2aWNlOiAncmVhZG9ubHknLCBVcmxGZXRjaEFwcDogJ3JlYWRvbmx5JywKICBNYWlsQXBwOiAncmVhZG9ubHknLCBHbWFpbEFwcDogJ3JlYWRvbmx5JywgU2NyaXB0QXBwOiAncmVhZG9ubHknLCBTZXNzaW9uOiAncmVhZG9ubHknLCBMb2dnZXI6ICdyZWFkb25seScsCiAgSHRtbFNlcnZpY2U6ICdyZWFkb25seScsIFNwcmVhZHNoZWV0QXBwOiAncmVhZG9ubHknLCBjb25zb2xlOiAncmVhZG9ubHknLAp9OwoKLy8gc3JjL2pzIGFuZCBzcmMvc2VydmVyIGFyZSBzbGljZXMgb2Ygb25lIGZsYXQgQXBwcyBTY3JpcHQgLyBicm93c2VyIHNjb3BlLCBzbyBhCi8vIHBlci1maWxlIG5vLXVuZGVmIGNoZWNrIHdvdWxkIHJlcG9ydCBldmVyeSBjcm9zcy1tb2R1bGUgY2FsbC4gVGhlIHJlYWwgcHJvZ3JhbSBpcwovLyBjaGVja2VkIGluc3RlYWQ6IHRoZSBidWlsZCBtdXN0IHBhcnNlLCBhbmQgdGhlIHRlc3Qgc3VpdGUgbG9hZHMgdGhlIGJ1aWx0IGJ1bmRsZS4KY29uc3QgY29yZSA9IHsKICAnbm8tdW5kZWYnOiAnb2ZmJywKICAnbm8tZHVwZS1hcmdzJzogJ2Vycm9yJywKICAnbm8tZHVwZS1rZXlzJzogJ2Vycm9yJywKICAnbm8tZnVuYy1hc3NpZ24nOiAnZXJyb3InLAogICduby1vYmotY2FsbHMnOiAnZXJyb3InLAogICduby11bnNhZmUtbmVnYXRpb24nOiAnZXJyb3InLAogICd2YWxpZC10eXBlb2YnOiAnZXJyb3InLAogICduby11bmV4cGVjdGVkLW11bHRpbGluZSc6ICdlcnJvcicsCiAgJ25vLWFzeW5jLXByb21pc2UtZXhlY3V0b3InOiAnZXJyb3InLAogICduby11bnNhZmUtb3B0aW9uYWwtY2hhaW5pbmcnOiAnZXJyb3InLAp9OwoKZXhwb3J0IGRlZmF1bHQgWwogIHsgaWdub3JlczogWydkaXN0LyoqJywgJ25vZGVfbW9kdWxlcy8qKiddIH0sCiAgewogICAgZmlsZXM6IFsnc3JjL2pzLyoqLyouanMnXSwKICAgIGxhbmd1YWdlT3B0aW9uczogeyBlY21hVmVyc2lvbjogMjAyMiwgc291cmNlVHlwZTogJ3NjcmlwdCcsIGdsb2JhbHM6IHsgLi4uZ2xvYmFscy5icm93c2VyIH0gfSwKICAgIHJ1bGVzOiBjb3JlLAogIH0sCiAgewogICAgZmlsZXM6IFsnc3JjL3NlcnZlci8qKi8qLmpzJ10sCiAgICBsYW5ndWFnZU9wdGlvbnM6IHsgZWNtYVZlcnNpb246IDIwMjIsIHNvdXJjZVR5cGU6ICdzY3JpcHQnLCBnbG9iYWxzOiB7IC4uLmdhcyB9IH0sCiAgICBydWxlczogY29yZSwKICB9LAogIHsKICAgIC8vIFRoZSBzdGF0ZSBmaWxlIGlzIGdlbmVyYXRlZCB2ZXJiYXRpbSBmcm9tIHRoZSBzaW5nbGUtZmlsZSBBcHBzIFNjcmlwdCBzb3VyY2U7IGl0cyBsYWJlbAogICAgLy8gbWFwcyBjYXJyeSBhIGNvdXBsZSBvZiBkdXBsaWNhdGUga2V5cyBmcm9tIHRoZSBvcmlnaW5hbCBmaWxlLiBOb3RoaW5nIG5ldyBnb2VzIGluIGhlcmUuCiAgICBmaWxlczogWydzcmMvanMvKi85MC1zdGF0ZS5qcyddLAogICAgcnVsZXM6IHsgJ25vLWR1cGUta2V5cyc6ICdvZmYnLCAnbm8tdW5leHBlY3RlZC1tdWx0aWxpbmUnOiAnb2ZmJyB9LAogIH0sCiAgewogICAgZmlsZXM6IFsndGVzdHMvKiovKi5tanMnLCAnc2NyaXB0cy8qKi8qLm1qcycsICdidWlsZC5tanMnXSwKICAgIGxhbmd1YWdlT3B0aW9uczogeyBlY21hVmVyc2lvbjogMjAyMiwgc291cmNlVHlwZTogJ21vZHVsZScsIGdsb2JhbHM6IHsgLi4uZ2xvYmFscy5ub2RlIH0gfSwKICAgIHJ1bGVzOiBjb3JlLAogIH0sCl07Cg==
+import globals from 'globals';
+
+const gas = {
+  PropertiesService: 'readonly', ContentService: 'readonly', Drive: 'readonly', DriveApp: 'readonly',
+  Utilities: 'readonly', CacheService: 'readonly', LockService: 'readonly', UrlFetchApp: 'readonly',
+  MailApp: 'readonly', GmailApp: 'readonly', ScriptApp: 'readonly', Session: 'readonly', Logger: 'readonly',
+  HtmlService: 'readonly', SpreadsheetApp: 'readonly', console: 'readonly',
+};
+
+// src/js and src/server are slices of one flat Apps Script / browser scope, so a
+// per-file no-undef check would report every cross-module call. The real program is
+// checked instead: the build must parse, and the test suite loads the built bundle.
+const core = {
+  'no-undef': 'off',
+  'no-dupe-args': 'error',
+  'no-dupe-keys': 'error',
+  'no-func-assign': 'error',
+  'no-obj-calls': 'error',
+  'no-unsafe-negation': 'error',
+  'valid-typeof': 'error',
+  'no-unexpected-multiline': 'error',
+  'no-async-promise-executor': 'error',
+  'no-unsafe-optional-chaining': 'error',
+};
+
+export default [
+  { ignores: ['dist/**', 'node_modules/**'] },
+  {
+    files: ['src/js/**/*.js'],
+    languageOptions: { ecmaVersion: 2022, sourceType: 'script', globals: { ...globals.browser } },
+    rules: core,
+  },
+  {
+    files: ['src/server/**/*.js'],
+    languageOptions: { ecmaVersion: 2022, sourceType: 'script', globals: { ...gas } },
+    rules: core,
+  },
+  {
+    // The state file is generated verbatim from the single-file Apps Script source; its label
+    // maps carry a couple of duplicate keys from the original file. Nothing new goes in here.
+    files: ['src/js/*/90-state.js'],
+    rules: { 'no-dupe-keys': 'off', 'no-unexpected-multiline': 'off' },
+  },
+  {
+    files: ['tests/**/*.mjs', 'scripts/**/*.mjs', 'build.mjs'],
+    languageOptions: { ecmaVersion: 2022, sourceType: 'module', globals: { ...globals.node } },
+    rules: core,
+  },
+];

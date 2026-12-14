@@ -1,1 +1,4 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvdHJrLWJhY2snLCBmdW5jdGlvbiAoKSB7CiBmdW5jdGlvbiB0cmtCYWNrKCl7dHJrTWluaVN0b3AoKTt0cnl7aWYobmF2U3RbbmF2U3QubGVuZ3RoLTFdPT09J3Ryaycpe2hpc3RvcnkuYmFjaygpO3JldHVybn19Y2F0Y2goZSl7fW5hdkhvbWUoKX0KcmV0dXJuIFt0cmtCYWNrXTsKfSk7Cg==
+RoseApp.module('shop/trk-back', function () {
+ function trkBack(){trkMiniStop();try{if(navSt[navSt.length-1]==='trk'){history.back();return}}catch(e){}navHome()}
+return [trkBack];
+});

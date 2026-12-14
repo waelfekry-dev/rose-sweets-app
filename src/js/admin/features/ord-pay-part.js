@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL29yZC1wYXktcGFydCcsIGZ1bmN0aW9uICgpIHsKCmZ1bmN0aW9uIG9yZFBheVBhcnQoaWQpe2NvbnN0IGVsPSQoJ3BhXycraWQpLHY9ZWw/TnVtYmVyKGVsLnZhbHVlKTowO2lmKCF2fHx2PD0wKXskKCdvcmRtc2cnKS50ZXh0Q29udGVudD0n2KfZg9iq2Kgg2KfZhNmF2KjZhNi6INin2YTZhdiv2YHZiNi5INin2YTYo9mI2YQnO3JldHVybn1vcmRQYXkoaWQsJ3BhcnQnLHYpfQpyZXR1cm4gW29yZFBheVBhcnRdOwp9KTsK
+RoseApp.module('admin/ord-pay-part', function () {
+
+function ordPayPart(id){const el=$('pa_'+id),v=el?Number(el.value):0;if(!v||v<=0){$('ordmsg').textContent='اكتب المبلغ المدفوع الأول';return}ordPay(id,'part',v)}
+return [ordPayPart];
+});

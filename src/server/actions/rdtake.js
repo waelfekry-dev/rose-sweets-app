@@ -1,1 +1,25 @@
-LyoqCiAqIEFjdGlvbiBgcmR0YWtlYC4KICogUm91dGVyOiBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzIChkaXNwYXRjaCB0YWJsZSkuCiAqLwpmdW5jdGlvbiBhY3RfcmR0YWtlKGIsIHNjLCBpbmZvKSB7CnZhciBraW4gPSB0b2tlbkluZm9fKGIudG9rZW4pOwogICAgICBpZiAoIWtpbiB8fCBraW4uc2NvcGUgIT09ICdjb3VyaWVyJykgcmV0dXJuIGpzb25fKHtvazogZmFsc2UsIGVycm9yOiAnbmVlZGNvZGUnfSk7CiAgICAgIHZhciBrbWUgPSBjb3VyaWVyQnlJZF8oa2luLnVpZCk7CiAgICAgIGlmICgha21lIHx8IGttZS5vbiA9PT0gZmFsc2UpIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ2F1dGgnfSk7CiAgICAgIHZhciBrbyA9IFN0cmluZyhiLmlkIHx8ICcnKTsKICAgICAgaWYgKCEvXltBLVphLXowLTlfLV17MTIsNDB9JC8udGVzdChrbykpIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ2JhZCd9KTsKICAgICAgdmFyIGtrID0gc3dlZXBEb25lXygpLCBrZiA9IG51bGw7CiAgICAgIGtrLmZvckVhY2goZnVuY3Rpb24gKHgpIHsgaWYgKHguaWQgPT09IGtvKSBrZiA9IHg7IH0pOwogICAgICBpZiAoIWtmIHx8ICFrZi5zaCkgcmV0dXJuIGpzb25fKHtvazogZmFsc2UsIGVycm9yOiAnbWlzc2luZyd9KTsKICAgICAgaWYgKHR5cGVvZiBrZi5jeCA9PT0gJ251bWJlcicgfHwga2YuZG9uZSA9PT0gdHJ1ZSkgcmV0dXJuIGpzb25fKHtvazogZmFsc2UsIGVycm9yOiAnY2xvc2VkJ30pOwogICAgICBpZiAodHlwZW9mIGtmLm91ID09PSAnbnVtYmVyJykgewogICAgICAgIGlmIChTdHJpbmcoa2YuY2lkIHx8ICcnKSA9PT0gU3RyaW5nKGtpbi51aWQpKSByZXR1cm4ganNvbl8oe29rOiB0cnVlLCBpZDoga28sIG1pbmU6IHRydWV9KTsKICAgICAgICByZXR1cm4ganNvbl8oe29rOiBmYWxzZSwgZXJyb3I6ICd0YWtlbid9KTsKICAgICAgfQogICAgICB2YXIga24gPSBub3dfKCk7CiAgICAgIGtmLm91ID0ga247IGtmLmNpZCA9IGtpbi51aWQ7IGtmLm90ID0ga247CiAgICAgIGlmICh0eXBlb2Yga2YucHIgIT09ICdudW1iZXInKSBrZi5wciA9IGtuOwogICAgICB3cml0ZU9yZGVyc18oa2spOwogICAgICByZXR1cm4ganNvbl8oe29rOiB0cnVlLCBpZDoga28sIG1pbmU6IHRydWUsIG5hbWU6IGttZS5uYW1lIHx8ICcnfSk7Cn0K
+/**
+ * Action `rdtake`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_rdtake(b, sc, info) {
+var kin = tokenInfo_(b.token);
+      if (!kin || kin.scope !== 'courier') return json_({ok: false, error: 'needcode'});
+      var kme = courierById_(kin.uid);
+      if (!kme || kme.on === false) return json_({ok: false, error: 'auth'});
+      var ko = String(b.id || '');
+      if (!/^[A-Za-z0-9_-]{12,40}$/.test(ko)) return json_({ok: false, error: 'bad'});
+      var kk = sweepDone_(), kf = null;
+      kk.forEach(function (x) { if (x.id === ko) kf = x; });
+      if (!kf || !kf.sh) return json_({ok: false, error: 'missing'});
+      if (typeof kf.cx === 'number' || kf.done === true) return json_({ok: false, error: 'closed'});
+      if (typeof kf.ou === 'number') {
+        if (String(kf.cid || '') === String(kin.uid)) return json_({ok: true, id: ko, mine: true});
+        return json_({ok: false, error: 'taken'});
+      }
+      var kn = now_();
+      kf.ou = kn; kf.cid = kin.uid; kf.ot = kn;
+      if (typeof kf.pr !== 'number') kf.pr = kn;
+      writeOrders_(kk);
+      return json_({ok: true, id: ko, mine: true, name: kme.name || ''});
+}

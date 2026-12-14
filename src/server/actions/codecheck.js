@@ -1,1 +1,11 @@
-LyoqCiAqIEFjdGlvbiBgY29kZWNoZWNrYC4KICogUm91dGVyOiBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzIChkaXNwYXRjaCB0YWJsZSkuCiAqLwpmdW5jdGlvbiBhY3RfY29kZWNoZWNrKGIsIHNjLCBpbmZvKSB7CnZhciBjYyA9IENhY2hlU2VydmljZS5nZXRTY3JpcHRDYWNoZSgpLCBjayA9IE51bWJlcihjYy5nZXQoJ0NDSycpIHx8IDApOwogICAgICBpZiAoY2sgPj0gNDApIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ2J1c3knfSk7CiAgICAgIGNjLnB1dCgnQ0NLJywgU3RyaW5nKGNrICsgMSksIDYwMCk7CiAgICAgIHZhciBjZiA9IGNvZGVGaW5kXyhiLmNvZGUpOwogICAgICByZXR1cm4ganNvbl8oY2YgPyB7b2s6IHRydWUsIHBjdDogY2YucGN0LCBjOiBjZi5jLCBleHA6IGNmLmV4cCB8fCAwLCByZXE6IGNmLnJlcSB8fCBudWxsLCB0Z3Q6IGNmLnRndCB8fCAnJ30gOiB7b2s6IGZhbHNlLCBlcnJvcjogJ2NvZGUnfSk7Cn0K
+/**
+ * Action `codecheck`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_codecheck(b, sc, info) {
+var cc = CacheService.getScriptCache(), ck = Number(cc.get('CCK') || 0);
+      if (ck >= 40) return json_({ok: false, error: 'busy'});
+      cc.put('CCK', String(ck + 1), 600);
+      var cf = codeFind_(b.code);
+      return json_(cf ? {ok: true, pct: cf.pct, c: cf.c, exp: cf.exp || 0, req: cf.req || null, tgt: cf.tgt || ''} : {ok: false, error: 'code'});
+}

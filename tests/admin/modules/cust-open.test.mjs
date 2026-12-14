@@ -1,1 +1,7 @@
-aW1wb3J0IHsgdGVzdCB9IGZyb20gJ25vZGU6dGVzdCc7CmltcG9ydCB7IGNoZWNrTW9kdWxlIH0gZnJvbSAnLi4vLi4vaGVscGVycy9tb2R1bGVzLm1qcyc7Cgp0ZXN0KCdtb2R1bGUgYWRtaW4vY3VzdC1vcGVuIGlzIHNlbGYtY29udGFpbmVkJywgKCkgPT4gewogIGNvbnN0IHsgZnVuY3Rpb25zIH0gPSBjaGVja01vZHVsZSgnc3JjL2pzL2FkbWluL2ZlYXR1cmVzL2N1c3Qtb3Blbi5qcycsICdhZG1pbi9jdXN0LW9wZW4nKTsKICBpZiAoIWZ1bmN0aW9ucy5sZW5ndGgpIHRocm93IG5ldyBFcnJvcignbW9kdWxlIHJlZ2lzdGVycyBubyBmdW5jdGlvbicpOwp9KTsK
+import { test } from 'node:test';
+import { checkModule } from '../../helpers/modules.mjs';
+
+test('module admin/cust-open is self-contained', () => {
+  const { functions } = checkModule('src/js/admin/features/cust-open.js', 'admin/cust-open');
+  if (!functions.length) throw new Error('module registers no function');
+});

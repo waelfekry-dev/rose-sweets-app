@@ -1,1 +1,4 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvcmNwdC10cmsnLCBmdW5jdGlvbiAoKSB7CmZ1bmN0aW9uIHJjcHRUcmsoKXtpZighX3JjSWQpcmV0dXJuO3ZhciBpZD1fcmNJZDtyY3B0Q2xvc2UoKTt0cmtPcGVuKGlkKX0KcmV0dXJuIFtyY3B0VHJrXTsKfSk7Cg==
+RoseApp.module('shop/rcpt-trk', function () {
+function rcptTrk(){if(!_rcId)return;var id=_rcId;rcptClose();trkOpen(id)}
+return [rcptTrk];
+});

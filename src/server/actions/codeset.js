@@ -1,1 +1,26 @@
-LyoqCiAqIEFjdGlvbiBgY29kZXNldGAuCiAqIFJvdXRlcjogc3JjL3NlcnZlci83NS1hcGktcG9zdC5qcyAoZGlzcGF0Y2ggdGFibGUpLgogKi8KZnVuY3Rpb24gYWN0X2NvZGVzZXQoYiwgc2MsIGluZm8pIHsKdmFyIGNyYXcgPSBBcnJheS5pc0FycmF5KGIuaXRlbXMpID8gYi5pdGVtcyA6IG51bGw7CiAgICAgIGlmICghY3JhdyB8fCBjcmF3Lmxlbmd0aCA+IDIwKSByZXR1cm4ganNvbl8oe29rOiBmYWxzZSwgZXJyb3I6ICdpdGVtcyd9KTsKICAgICAgdmFyIGNsID0gW10sIGNzZWVuID0ge307CiAgICAgIGZvciAodmFyIGNpID0gMDsgY2kgPCBjcmF3Lmxlbmd0aDsgY2krKykgewogICAgICAgIHZhciBjeCA9IGNyYXdbY2ldIHx8IHt9LCBjbiA9IG5vcm1Db2RlXyhjeC5jKSwgY3AgPSBNYXRoLnJvdW5kKE51bWJlcihjeC5wY3QpKTsKICAgICAgICBpZiAoIWNuIHx8IGNuLmxlbmd0aCA8IDMgfHwgY3NlZW5bY25dKSBjb250aW51ZTsKICAgICAgICBpZiAoIShjcCA+PSAxICYmIGNwIDw9IDkwKSkgcmV0dXJuIGpzb25fKHtvazogZmFsc2UsIGVycm9yOiAncGN0JywgYzogY259KTsKICAgICAgICBjc2Vlbltjbl0gPSAxOwogICAgICAgIHZhciBjZSA9IHtjOiBjbiwgcGN0OiBjcCwgZXhwOiBOdW1iZXIoY3guZXhwKSA+IDAgPyBOdW1iZXIoY3guZXhwKSA6IDB9OwogICAgICAgIHZhciBjcnEgPSBjeC5yZXEgJiYgdHlwZW9mIGN4LnJlcSA9PT0gJ29iamVjdCcgPyBjeC5yZXEgOiBudWxsOwogICAgICAgIGlmIChjcnEgJiYgU3RyaW5nKGNycS5pZCB8fCAnJykpIHsKICAgICAgICAgIGlmICghL15bXHctXXsxLDQwfSQvLnRlc3QoU3RyaW5nKGNycS5pZCkpKSByZXR1cm4ganNvbl8oe29rOiBmYWxzZSwgZXJyb3I6ICdyZXEnLCBjOiBjbn0pOwogICAgICAgICAgdmFyIGNtaW4gPSBNYXRoLnJvdW5kKE51bWJlcihjcnEubWluKSk7IGlmICghKGNtaW4gPj0gMSAmJiBjbWluIDw9IDUwKSkgY21pbiA9IDE7CiAgICAgICAgICBjZS5yZXEgPSB7aWQ6IFN0cmluZyhjcnEuaWQpLCBtaW46IGNtaW59OwogICAgICAgIH0KICAgICAgICBpZiAoU3RyaW5nKGN4LnRndCB8fCAnJykpIHsgaWYgKCEvXltcdy1dezEsNDB9JC8udGVzdChTdHJpbmcoY3gudGd0KSkpIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ3JlcScsIGM6IGNufSk7IGNlLnRndCA9IFN0cmluZyhjeC50Z3QpOyB9CiAgICAgICAgY2wucHVzaChjZSk7CiAgICAgIH0KICAgICAgc2V0SnNvbl8oJ0NPREVTJywgY2wpOwogICAgICByZXR1cm4ganNvbl8oe29rOiB0cnVlLCBsaXN0OiBjbH0pOwp9Cg==
+/**
+ * Action `codeset`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_codeset(b, sc, info) {
+var craw = Array.isArray(b.items) ? b.items : null;
+      if (!craw || craw.length > 20) return json_({ok: false, error: 'items'});
+      var cl = [], cseen = {};
+      for (var ci = 0; ci < craw.length; ci++) {
+        var cx = craw[ci] || {}, cn = normCode_(cx.c), cp = Math.round(Number(cx.pct));
+        if (!cn || cn.length < 3 || cseen[cn]) continue;
+        if (!(cp >= 1 && cp <= 90)) return json_({ok: false, error: 'pct', c: cn});
+        cseen[cn] = 1;
+        var ce = {c: cn, pct: cp, exp: Number(cx.exp) > 0 ? Number(cx.exp) : 0};
+        var crq = cx.req && typeof cx.req === 'object' ? cx.req : null;
+        if (crq && String(crq.id || '')) {
+          if (!/^[\w-]{1,40}$/.test(String(crq.id))) return json_({ok: false, error: 'req', c: cn});
+          var cmin = Math.round(Number(crq.min)); if (!(cmin >= 1 && cmin <= 50)) cmin = 1;
+          ce.req = {id: String(crq.id), min: cmin};
+        }
+        if (String(cx.tgt || '')) { if (!/^[\w-]{1,40}$/.test(String(cx.tgt))) return json_({ok: false, error: 'req', c: cn}); ce.tgt = String(cx.tgt); }
+        cl.push(ce);
+      }
+      setJson_('CODES', cl);
+      return json_({ok: true, list: cl});
+}

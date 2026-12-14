@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvcGF5LWNsb3NlJywgZnVuY3Rpb24gKCkgewoKZnVuY3Rpb24gcGF5Q2xvc2UoKXtuYXZEcm9wKCdwYXlwJyk7JCgncGF5cCcpLmNsYXNzTGlzdC5yZW1vdmUoJ3Nob3cnKX0KcmV0dXJuIFtwYXlDbG9zZV07Cn0pOwo=
+RoseApp.module('shop/pay-close', function () {
+
+function payClose(){navDrop('payp');$('payp').classList.remove('show')}
+return [payClose];
+});

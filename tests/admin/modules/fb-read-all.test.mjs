@@ -1,1 +1,7 @@
-aW1wb3J0IHsgdGVzdCB9IGZyb20gJ25vZGU6dGVzdCc7CmltcG9ydCB7IGNoZWNrTW9kdWxlIH0gZnJvbSAnLi4vLi4vaGVscGVycy9tb2R1bGVzLm1qcyc7Cgp0ZXN0KCdtb2R1bGUgYWRtaW4vZmItcmVhZC1hbGwgaXMgc2VsZi1jb250YWluZWQnLCAoKSA9PiB7CiAgY29uc3QgeyBmdW5jdGlvbnMgfSA9IGNoZWNrTW9kdWxlKCdzcmMvanMvYWRtaW4vZmVhdHVyZXMvZmItcmVhZC1hbGwuanMnLCAnYWRtaW4vZmItcmVhZC1hbGwnKTsKICBpZiAoIWZ1bmN0aW9ucy5sZW5ndGgpIHRocm93IG5ldyBFcnJvcignbW9kdWxlIHJlZ2lzdGVycyBubyBmdW5jdGlvbicpOwp9KTsK
+import { test } from 'node:test';
+import { checkModule } from '../../helpers/modules.mjs';
+
+test('module admin/fb-read-all is self-contained', () => {
+  const { functions } = checkModule('src/js/admin/features/fb-read-all.js', 'admin/fb-read-all');
+  if (!functions.length) throw new Error('module registers no function');
+});

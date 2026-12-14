@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvaGVscC1vcGVuJywgZnVuY3Rpb24gKCkgewoKZnVuY3Rpb24gaGVscE9wZW4oKXt0cnl7bmF2T3BlblBhZ2UoJ2hlbHAnKX1jYXRjaChlKXt9O3RyeXtwYWdlKCdoZWxwJyl9Y2F0Y2goZSl7fTt0cnl7bW51KGZhbHNlKX1jYXRjaChlKXt9fQpyZXR1cm4gW2hlbHBPcGVuXTsKfSk7Cg==
+RoseApp.module('shop/help-open', function () {
+
+function helpOpen(){try{navOpenPage('help')}catch(e){};try{page('help')}catch(e){};try{mnu(false)}catch(e){}}
+return [helpOpen];
+});

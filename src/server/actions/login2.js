@@ -1,1 +1,13 @@
-LyoqCiAqIEFjdGlvbiBgbG9naW4yYC4KICogUm91dGVyOiBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzIChkaXNwYXRjaCB0YWJsZSkuCiAqLwpmdW5jdGlvbiBhY3RfbG9naW4yKGIsIHNjLCBpbmZvKSB7CnZhciBscDAgPSBnZXRKc29uXygnTE9HSU5QRU5EJywgbnVsbCk7CiAgICAgIGlmICghbHAwKSByZXR1cm4ganNvbl8oe29rOiBmYWxzZSwgZXJyb3I6ICdjb2RlJ30pOwogICAgICB2YXIgZ2QwID0gY2RPa18obHAwLCAndicsIGIuY29kZSk7CiAgICAgIGlmICghZ2QwKSB7IHNldEpzb25fKCdMT0dJTlBFTkQnLCBscDApOyByZXR1cm4ganNvbl8oe29rOiBmYWxzZSwgZXJyb3I6ICdjb2RlJ30pOyB9CiAgICAgIHByb3BzXygpLmRlbGV0ZVByb3BlcnR5KCdMT0dJTlBFTkQnKTsgcHJvcHNfKCkuZGVsZXRlUHJvcGVydHkoJ0xHJyk7CiAgICAgIHZhciBsdDAgPSBpc3N1ZVRva2VuXygnJyk7IGx0MC5kdCA9IGR0TmV3XygpOwogICAgICByZXR1cm4ganNvbl8obHQwKTsKfQo=
+/**
+ * Action `login2`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_login2(b, sc, info) {
+var lp0 = getJson_('LOGINPEND', null);
+      if (!lp0) return json_({ok: false, error: 'code'});
+      var gd0 = cdOk_(lp0, 'v', b.code);
+      if (!gd0) { setJson_('LOGINPEND', lp0); return json_({ok: false, error: 'code'}); }
+      props_().deleteProperty('LOGINPEND'); props_().deleteProperty('LG');
+      var lt0 = issueToken_(''); lt0.dt = dtNew_();
+      return json_(lt0);
+}

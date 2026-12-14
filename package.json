@@ -1,1 +1,24 @@
-ewogICJuYW1lIjogInJvc2Utc3dlZXRzLWFwcCIsCiAgInZlcnNpb24iOiAiMS4wLjAiLAogICJwcml2YXRlIjogdHJ1ZSwKICAidHlwZSI6ICJtb2R1bGUiLAogICJkZXNjcmlwdGlvbiI6ICJST1NFIFNXRUVUUyBzaG9wIGFwcCAtIEdvb2dsZSBBcHBzIFNjcmlwdCBiYWNrZW5kIGFuZCB3ZWIgYXBwLCBwdWJsaWMgZGVtbyBzb3VyY2Ugd2l0aCB6ZXJvIHJlYWwgZGF0YSIsCiAgImxpY2Vuc2UiOiAiTUlUIiwKICAiZW5naW5lcyI6IHsKICAgICJub2RlIjogIj49MjAiCiAgfSwKICAic2NyaXB0cyI6IHsKICAgICJidWlsZCI6ICJub2RlIGJ1aWxkLm1qcyIsCiAgICAibGludCI6ICJlc2xpbnQgc3JjL2pzIHNyYy9zZXJ2ZXIgdGVzdHMgc2NyaXB0cyBidWlsZC5tanMiLAogICAgInRlc3QiOiAibm9kZSBidWlsZC5tanMgJiYgbm9kZSAtLXRlc3QgJ3Rlc3RzLyoqLyoudGVzdC5tanMnIiwKICAgICJ2ZXJpZnk6ZGF0YSI6ICJub2RlIHNjcmlwdHMvY2hlY2stbm8tcmVhbC1kYXRhLm1qcyIsCiAgICAidmVyaWZ5Om1vZHVsZXMiOiAibm9kZSBzY3JpcHRzL2NoZWNrLW1vZHVsZXMubWpzIiwKICAgICJjaGVjayI6ICJucG0gcnVuIGxpbnQgJiYgbnBtIHJ1biB2ZXJpZnk6ZGF0YSAmJiBucG0gcnVuIHZlcmlmeTptb2R1bGVzICYmIG5wbSB0ZXN0ICYmIG5wbSBydW4gYnVpbGQiCiAgfSwKICAiZGV2RGVwZW5kZW5jaWVzIjogewogICAgImFjb3JuIjogIl44LjE0LjAiLAogICAgImVzbGludCI6ICJeOS4xNi4wIiwKICAgICJnbG9iYWxzIjogIl4xNS4xMy4wIgogIH0KfQo=
+{
+  "name": "rose-sweets-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ROSE SWEETS shop app - Google Apps Script backend and web app, public demo source with zero real data",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "lint": "eslint src/js src/server tests scripts build.mjs",
+    "test": "node build.mjs && node --test 'tests/**/*.test.mjs'",
+    "verify:data": "node scripts/check-no-real-data.mjs",
+    "verify:modules": "node scripts/check-modules.mjs",
+    "check": "npm run lint && npm run verify:data && npm run verify:modules && npm test && npm run build"
+  },
+  "devDependencies": {
+    "acorn": "^8.14.0",
+    "eslint": "^9.16.0",
+    "globals": "^15.13.0"
+  }
+}

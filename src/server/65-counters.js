@@ -1,1 +1,195 @@
-LyoqCiAqIEFub255bW91cyB1c2FnZSBjb3VudGVycyAobm8gbmFtZXMsIG5vIHBob25lcywgaGFzaGVkIGRldmljZSBpZHMgb25seSkuCiAqLwoKZnVuY3Rpb24gY250S2V5XyhhKSB7CiAgdmFyIGsgPSBTdHJpbmcoYSB8fCAnJykudG9Mb3dlckNhc2UoKS5yZXBsYWNlKC9bXmEtejAtOV8tXS9nLCAnJyk7CiAgcmV0dXJuIGsuc2xpY2UoMCwgMTYpOwp9CgpmdW5jdGlvbiBjbnRIYXNoXyhkKSB7CiAgcmV0dXJuIGhhc2hfKCdEVicgKyBkKS5zbGljZSgwLCA4KTsKfQoKZnVuY3Rpb24gY250RGF5XygpIHsKICByZXR1cm4gTWF0aC5mbG9vcihEYXRlLm5vdygpIC8gODY0MDAwMDApOwp9CgpmdW5jdGlvbiBjbnREYXlTdHJfKGRuKSB7CiAgdHJ5IHsKICAgIHJldHVybiBVdGlsaXRpZXMuZm9ybWF0RGF0ZShuZXcgRGF0ZShkbiAqIDg2NDAwMDAwICsgNDMyMDAwMDApLCBTZXNzaW9uLmdldFNjcmlwdFRpbWVab25lKCksICd5eXl5LU1NLWRkJyk7CiAgfSBjYXRjaCAoZSkgeyByZXR1cm4gJyc7IH0KfQoKZnVuY3Rpb24gY250TXNfKGRuKSB7CiAgcmV0dXJuIGRuID8gZG4gKiA4NjQwMDAwMCA6IDA7Cn0KCmZ1bmN0aW9uIGNudElwXyh4KSB7CiAgdmFyIHMgPSBTdHJpbmcoeCB8fCAnJykudHJpbSgpLnNsaWNlKDAsIDQ1KTsKICByZXR1cm4gL15bMC05YS1mQS1GOi5dezMsNDV9JC8udGVzdChzKSA/IHMgOiAnJzsKfQoKZnVuY3Rpb24gY250UmVjXyhrKSB7CiAgdmFyIHN0ID0gZ2V0SnNvbl8oJ0NOVF8nICsgaywgbnVsbCk7CiAgaWYgKCFzdCB8fCB0eXBlb2Ygc3QgIT09ICdvYmplY3QnKSBzdCA9IHt9OwogIHN0LmRldiA9IHN0LmRldiB8fCB7fTsgc3QuZmlyc3QgPSBzdC5maXJzdCB8fCAwOyBzdC5sYXN0ID0gc3QubGFzdCB8fCAwOwogIHJldHVybiBzdDsKfQoKZnVuY3Rpb24gY250Tm9ybV8oeCkgewogIGlmICgheCB8fCB0eXBlb2YgeCAhPT0gJ29iamVjdCcgfHwgQXJyYXkuaXNBcnJheSh4KSkgewogICAgdmFyIGRheSA9IE51bWJlcih4KSB8fCAwLCBvID0ge307CiAgICBpZiAoZGF5KSBvW1N0cmluZyhkYXkpXSA9IDE7CiAgICByZXR1cm4geyBmOiBkYXksIGw6IGRheSwgdDogMCwgZjA6IDAsIGQ6IG8sIGlwOiAnJywgaXB0OiAwLCBkaWQ6ICcnIH07CiAgfQogIHguZiA9IE51bWJlcih4LmYpIHx8IDA7IHgubCA9IE51bWJlcih4LmwpIHx8IDA7IHgudCA9IE51bWJlcih4LnQpIHx8IDA7CiAgeC5mMCA9IE51bWJlcih4LmYwKSB8fCAwOwogIHguZCA9ICh4LmQgJiYgdHlwZW9mIHguZCA9PT0gJ29iamVjdCcpID8geC5kIDoge307CiAgeC5pcCA9IFN0cmluZyh4LmlwIHx8ICcnKTsgeC5pcHQgPSBOdW1iZXIoeC5pcHQpIHx8IDA7CiAgeC5kaWQgPSBTdHJpbmcoeC5kaWQgfHwgJycpLnNsaWNlKDAsIDQwKTsKICByZXR1cm4geDsKfQoKZnVuY3Rpb24gY250RXhMaXN0XyhrKSB7CiAgdmFyIGEgPSBnZXRKc29uXygnQ05UWF8nICsgaywgW10pOwogIGlmICghQXJyYXkuaXNBcnJheShhKSkgcmV0dXJuIFtdOwogIHZhciBvdXQgPSBbXTsKICBmb3IgKHZhciBpID0gMDsgaSA8IGEubGVuZ3RoOyBpKyspIG91dC5wdXNoKFN0cmluZyhhW2ldKSk7CiAgcmV0dXJuIG91dDsKfQoKZnVuY3Rpb24gY250RXhTYXZlXyhrLCBhKSB7CiAgc2V0SnNvbl8oJ0NOVFhfJyArIGssIGEuc2xpY2UoMCwgODAwKSk7Cn0KCgpmdW5jdGlvbiBjbnRQaW5nXyhiKSB7CiAgdHJ5IHsKICAgIHZhciBrID0gY250S2V5XyhiICYmIGIuYXBwKSwgZCA9IFN0cmluZygoYiAmJiBiLmQpIHx8ICcnKTsKICAgIGlmICghaykgcmV0dXJuIHsgb2s6IGZhbHNlIH07CiAgICBpZiAoQ05UX0FQUFMuaW5kZXhPZihrKSA8IDApIHJldHVybiB7IG9rOiB0cnVlLCBza2lwcGVkOiB0cnVlIH07CiAgICBpZiAoIS9eW0EtWmEtejAtOV8tXXs4LDQwfSQvLnRlc3QoZCkpIHJldHVybiB7IG9rOiBmYWxzZSB9OwogICAgdmFyIG5vdyA9IERhdGUubm93KCksIGRheSA9IGNudERheV8oKSwgaCA9IGNudEhhc2hfKGQpOwogICAgdmFyIHN0ID0gY250UmVjXyhrKSwgcmVjID0gY250Tm9ybV8oc3QuZGV2W2hdKTsKICAgIGlmICghcmVjLmYpIHJlYy5mID0gZGF5OwogICAgaWYgKCFyZWMuZjApIHJlYy5mMCA9IG5vdzsKICAgIHJlYy5sID0gZGF5OyByZWMudCA9IG5vdzsgcmVjLmRpZCA9IGQ7CiAgICByZWMuZFtTdHJpbmcoZGF5KV0gPSAoTnVtYmVyKHJlYy5kW1N0cmluZyhkYXkpXSkgfHwgMCkgKyAxOwogICAgdmFyIGlwID0gY250SXBfKGIgJiYgYi5pcCk7CiAgICBpZiAoaXApIHsgcmVjLmlwID0gaXA7IHJlYy5pcHQgPSBub3c7IH0KICAgIHZhciBjdXQgPSBkYXkgLSBDTlRfREFZUywgZGsgPSBPYmplY3Qua2V5cyhyZWMuZCk7CiAgICBmb3IgKHZhciBpID0gMDsgaSA8IGRrLmxlbmd0aDsgaSsrKSBpZiAoTnVtYmVyKGRrW2ldKSA8IGN1dCkgZGVsZXRlIHJlYy5kW2RrW2ldXTsKICAgIHN0LmRldltoXSA9IHJlYzsKICAgIHZhciBrYyA9IGRheSAtIENOVF9LRUVQREFZUywgaGsgPSBPYmplY3Qua2V5cyhzdC5kZXYpOwogICAgZm9yICh2YXIgaiA9IGhrLmxlbmd0aCAtIDE7IGogPj0gMDsgai0tKSB7CiAgICAgIHZhciByMiA9IGNudE5vcm1fKHN0LmRldltoa1tqXV0pOwogICAgICBpZiAoIXIyLmwgfHwgcjIubCA8IGtjKSBkZWxldGUgc3QuZGV2W2hrW2pdXTsKICAgIH0KICAgIGhrID0gT2JqZWN0LmtleXMoc3QuZGV2KTsKICAgIGlmIChoay5sZW5ndGggPiBDTlRfREVWQ0FQKSB7CiAgICAgIGhrLnNvcnQoZnVuY3Rpb24gKHgsIHkpIHsgcmV0dXJuIChjbnROb3JtXyhzdC5kZXZbeF0pLmwgfHwgMCkgLSAoY250Tm9ybV8oc3QuZGV2W3ldKS5sIHx8IDApOyB9KTsKICAgICAgZm9yICh2YXIgbSA9IDA7IG0gPCBoay5sZW5ndGggLSBDTlRfREVWQ0FQOyBtKyspIGRlbGV0ZSBzdC5kZXZbaGtbbV1dOwogICAgfQogICAgd2hpbGUgKE9iamVjdC5rZXlzKHN0LmRldikubGVuZ3RoID4gMjAgJiYgSlNPTi5zdHJpbmdpZnkoc3QpLmxlbmd0aCA+IDg1MDApIHsKICAgICAgdmFyIG9sZCA9IE9iamVjdC5rZXlzKHN0LmRldikuc29ydChmdW5jdGlvbiAoeCwgeSkgeyByZXR1cm4gKGNudE5vcm1fKHN0LmRldlt4XSkubCB8fCAwKSAtIChjbnROb3JtXyhzdC5kZXZbeV0pLmwgfHwgMCk7IH0pOwogICAgICBkZWxldGUgc3QuZGV2W29sZFswXV07CiAgICB9CiAgICBzdC5sYXN0ID0gbm93OwogICAgaWYgKCFzdC5maXJzdCkgc3QuZmlyc3QgPSBub3c7CiAgICBzZXRKc29uXygnQ05UXycgKyBrLCBzdCk7CiAgICByZXR1cm4geyBvazogdHJ1ZSB9OwogIH0gY2F0Y2ggKGUpIHsgcmV0dXJuIHsgb2s6IGZhbHNlLCBlcnJvcjogJ2NudCcgfTsgfQp9CgpmdW5jdGlvbiBjbnRFeF8oYikgewogIHRyeSB7CiAgICB2YXIgayA9IGNudEtleV8oYiAmJiBiLmFwcCk7CiAgICBpZiAoIWspIHJldHVybiB7IG9rOiBmYWxzZSwgZXJyb3I6ICdhcHAnIH07CiAgICB2YXIgd2FudCA9IFN0cmluZygoYiAmJiBiLmgpIHx8ICcnKTsKICAgIGlmICghd2FudCAmJiBiICYmIGIuZCkgd2FudCA9IGNudEhhc2hfKFN0cmluZyhiLmQpKTsKICAgIHdhbnQgPSB3YW50LnRvTG93ZXJDYXNlKCkuc2xpY2UoMCwgNDApOwogICAgaWYgKCF3YW50KSByZXR1cm4geyBvazogZmFsc2UsIGVycm9yOiAnZGV2JyB9OwogICAgdmFyIHN0ID0gY250UmVjXyhrKSwgaGsgPSBPYmplY3Qua2V5cyhzdC5kZXYpLCBoID0gd2FudDsKICAgIGZvciAodmFyIGkgPSAwOyBpIDwgaGsubGVuZ3RoOyBpKyspIGlmIChoa1tpXS50b0xvd2VyQ2FzZSgpID09PSB3YW50KSB7IGggPSBoa1tpXTsgYnJlYWs7IH0KICAgIHZhciBsaXN0ID0gY250RXhMaXN0XyhrKSwgb24gPSAhKGIgJiYgYi5vbiA9PT0gZmFsc2UpLCBrZWVwID0gW107CiAgICBmb3IgKHZhciBqID0gMDsgaiA8IGxpc3QubGVuZ3RoOyBqKyspIGlmIChTdHJpbmcobGlzdFtqXSkudG9Mb3dlckNhc2UoKSAhPT0gd2FudCkga2VlcC5wdXNoKFN0cmluZyhsaXN0W2pdKSk7CiAgICBpZiAob24pIGtlZXAucHVzaChoKTsKICAgIGNudEV4U2F2ZV8oaywga2VlcCk7CiAgICByZXR1cm4geyBvazogdHJ1ZSwgYXBwOiBrLCBleGNsdWRlZDoga2VlcCB9OwogIH0gY2F0Y2ggKGUpIHsgcmV0dXJuIHsgb2s6IGZhbHNlLCBlcnJvcjogJ2NudGV4JyB9OyB9Cn0KCmZ1bmN0aW9uIGNudFN0YXRzXygpIHsKICB2YXIgb3V0ID0geyBvazogdHJ1ZSwgbm93OiBEYXRlLm5vdygpLCBhcHBzOiB7fSwgZGV2aWNlczogW10sIGV4Y2x1ZGVkOiB7fSB9OwogIHZhciBub3cgPSBEYXRlLm5vdygpLCBkYXkgPSBjbnREYXlfKCk7CiAgdmFyIGtleXMgPSBwcm9wc18oKS5nZXRLZXlzKCkgfHwgW107CiAga2V5cy5mb3JFYWNoKGZ1bmN0aW9uIChrZXkpIHsKICAgIGlmIChrZXkuaW5kZXhPZignQ05UXycpICE9PSAwKSByZXR1cm47CiAgICB2YXIgayA9IGtleS5zbGljZSg0KSwgc3QgPSBjbnRSZWNfKGspLCBleCA9IGNudEV4TGlzdF8oayksIGV4U2V0ID0ge307CiAgICBmb3IgKHZhciBxID0gMDsgcSA8IGV4Lmxlbmd0aDsgcSsrKSBleFNldFtTdHJpbmcoZXhbcV0pLnRvTG93ZXJDYXNlKCldID0gMTsKICAgIHZhciBoayA9IE9iamVjdC5rZXlzKHN0LmRldiksIGxhc3REYXkgPSAnJywgbGFzdE9wZW4gPSAwOwogICAgdmFyIGFnZyA9IHsgZGV2aWNlc0FsbDogMCwgZGV2aWNlczc6IDAsIGRldmljZXMzMDogMCwgdmlzaXRzNzogMCwgdmlzaXRzMzA6IDAsIHZpc2l0c0FsbDogMCwgZGV2aWNlc1JhdzogaGsubGVuZ3RoLCBleGNsdWRlZENvdW50OiBleC5sZW5ndGgsIGxhc3RPcGVuOiAwLCBsYXN0RGF5OiAnJywgZmlyc3Q6IHN0LmZpcnN0IHx8IDAgfTsKICAgIGZvciAodmFyIGkgPSAwOyBpIDwgaGsubGVuZ3RoOyBpKyspIHsKICAgICAgdmFyIGggPSBoa1tpXSwgcmVjID0gY250Tm9ybV8oc3QuZGV2W2hdKSwgaXNFeCA9ICEhZXhTZXRbU3RyaW5nKGgpLnRvTG93ZXJDYXNlKCldOwogICAgICB2YXIgdjcgPSAwLCB2MzAgPSAwLCB2QWxsID0gMCwgZGsgPSBPYmplY3Qua2V5cyhyZWMuZCk7CiAgICAgIGZvciAodmFyIGogPSAwOyBqIDwgZGsubGVuZ3RoOyBqKyspIHsKICAgICAgICB2YXIgZG4gPSBOdW1iZXIoZGtbal0pLCBjID0gTnVtYmVyKHJlYy5kW2RrW2pdXSkgfHwgMDsKICAgICAgICB2QWxsICs9IGM7CiAgICAgICAgaWYgKGRuID49IGRheSAtIDYpIHY3ICs9IGM7CiAgICAgICAgaWYgKGRuID49IGRheSAtIDI5KSB2MzAgKz0gYzsKICAgICAgfQogICAgICBpZiAoIWlzRXgpIHsKICAgICAgICBhZ2cuZGV2aWNlc0FsbCsrOwogICAgICAgIGFnZy52aXNpdHNBbGwgKz0gdkFsbDsgYWdnLnZpc2l0czcgKz0gdjc7IGFnZy52aXNpdHMzMCArPSB2MzA7CiAgICAgICAgaWYgKHJlYy5sID49IGRheSAtIDYpIGFnZy5kZXZpY2VzNysrOwogICAgICAgIGlmIChyZWMubCA+PSBkYXkgLSAyOSkgYWdnLmRldmljZXMzMCsrOwogICAgICAgIGlmIChyZWMudCA+IGxhc3RPcGVuKSBsYXN0T3BlbiA9IHJlYy50OwogICAgICAgIHZhciBkcyA9IGNudERheVN0cl8ocmVjLmwpOwogICAgICAgIGlmIChkcyA+IGxhc3REYXkpIGxhc3REYXkgPSBkczsKICAgICAgfQogICAgICBvdXQuZGV2aWNlcy5wdXNoKHsKICAgICAgICBhcHA6IGssIGg6IGgsIGlkOiByZWMuZGlkIHx8ICcnLAogICAgICAgIGZpcnN0OiByZWMuZjAgfHwgY250TXNfKHJlYy5mKSwgbGFzdDogcmVjLnQgfHwgY250TXNfKHJlYy5sKSwKICAgICAgICBmaXJzdERheTogY250RGF5U3RyXyhyZWMuZiksIGxhc3REYXk6IGNudERheVN0cl8ocmVjLmwpLAogICAgICAgIHZpc2l0czogdkFsbCwgdmlzaXRzNzogdjcsIHZpc2l0czMwOiB2MzAsCiAgICAgICAgaXA6IHJlYy5pcCB8fCAnJywgaXBBdDogcmVjLmlwdCB8fCAwLAogICAgICAgIGV4Y2x1ZGVkOiBpc0V4LCB0ZXN0OiBpc0V4CiAgICAgIH0pOwogICAgfQogICAgYWdnLmxhc3RPcGVuID0gbGFzdE9wZW4gfHwgc3QubGFzdCB8fCAwOwogICAgYWdnLmxhc3REYXkgPSBsYXN0RGF5OwogICAgb3V0LmV4Y2x1ZGVkW2tdID0gZXg7CiAgICBvdXQuYXBwc1trXSA9IGFnZzsKICB9KTsKICBvdXQuZGV2aWNlcy5zb3J0KGZ1bmN0aW9uICh4LCB5KSB7IHJldHVybiAoeS5sYXN0IHx8IDApIC0gKHgubGFzdCB8fCAwKTsgfSk7CiAgcmV0dXJuIG91dDsKfQoKCi8qKiBNYXJrcyBldmVyeSBkZXZpY2Ugd2hvc2UgZmlyc3Qgb3BlbiBpcyBiZWZvcmUgYi50cyBhcyBleGNsdWRlZCAodGVzdCkuIE9wdGlvbmFsIGIuYXBwLCBlbHNlIHRoZSB0aHJlZSBkZXYgYXBwcy4gKi8KZnVuY3Rpb24gY250TWFya0JlZm9yZV8oYikgewogIHRyeSB7CiAgICB2YXIgdHMgPSBOdW1iZXIoYiAmJiBiLnRzKTsKICAgIGlmICghdHMgfHwgdHMgPD0gMCkgcmV0dXJuIHtvazogZmFsc2UsIGVycm9yOiAndHMnfTsKICAgIHZhciB3YW50ID0gY250S2V5XyhiICYmIGIuYXBwKSwgYXBwcyA9IHdhbnQgPyBbd2FudF0gOiBbJ2F3ZGF0aScsICd0dicsICdzbGlkZXMnXTsKICAgIHZhciBvdXQgPSB7fSwgdG90YWwgPSAwOwogICAgZm9yICh2YXIgaSA9IDA7IGkgPCBhcHBzLmxlbmd0aDsgaSsrKSB7CiAgICAgIHZhciBrID0gYXBwc1tpXTsKICAgICAgaWYgKCFwcm9wc18oKS5nZXRQcm9wZXJ0eSgnQ05UXycgKyBrKSkgeyBvdXRba10gPSAwOyBjb250aW51ZTsgfQogICAgICB2YXIgc3QgPSBjbnRSZWNfKGspLCBoayA9IE9iamVjdC5rZXlzKHN0LmRldiksIGxpc3QgPSBjbnRFeExpc3RfKGspLCBsb3cgPSB7fTsKICAgICAgZm9yICh2YXIgaiA9IDA7IGogPCBsaXN0Lmxlbmd0aDsgaisrKSBsb3dbU3RyaW5nKGxpc3Rbal0pLnRvTG93ZXJDYXNlKCldID0gMTsKICAgICAgdmFyIG4gPSAwOwogICAgICBmb3IgKHZhciBxID0gMDsgcSA8IGhrLmxlbmd0aDsgcSsrKSB7CiAgICAgICAgdmFyIHJlYyA9IGNudE5vcm1fKHN0LmRldltoa1txXV0pLCBmaXJzdCA9IE51bWJlcihyZWMuZjApIHx8IGNudE1zXyhyZWMuZik7CiAgICAgICAgaWYgKCFmaXJzdCB8fCBmaXJzdCA+PSB0cykgY29udGludWU7CiAgICAgICAgdmFyIGxrID0gaGtbcV0udG9Mb3dlckNhc2UoKTsKICAgICAgICBpZiAoIWxvd1tsa10pIHsgbGlzdC5wdXNoKGhrW3FdKTsgbG93W2xrXSA9IDE7IG4rKzsgfQogICAgICB9CiAgICAgIGNudEV4U2F2ZV8oaywgbGlzdCk7CiAgICAgIG91dFtrXSA9IG47CiAgICAgIHRvdGFsICs9IG47CiAgICB9CiAgICByZXR1cm4ge29rOiB0cnVlLCBtYXJrZWQ6IHRvdGFsLCBhcHBzOiBvdXQsIHRzOiB0c307CiAgfSBjYXRjaCAoZSkgeyByZXR1cm4ge29rOiBmYWxzZSwgZXJyb3I6ICdtYXJrJ307IH0KfQo=
+/**
+ * Anonymous usage counters (no names, no phones, hashed device ids only).
+ */
+
+function cntKey_(a) {
+  var k = String(a || '').toLowerCase().replace(/[^a-z0-9_-]/g, '');
+  return k.slice(0, 16);
+}
+
+function cntHash_(d) {
+  return hash_('DV' + d).slice(0, 8);
+}
+
+function cntDay_() {
+  return Math.floor(Date.now() / 86400000);
+}
+
+function cntDayStr_(dn) {
+  try {
+    return Utilities.formatDate(new Date(dn * 86400000 + 43200000), Session.getScriptTimeZone(), 'yyyy-MM-dd');
+  } catch (e) { return ''; }
+}
+
+function cntMs_(dn) {
+  return dn ? dn * 86400000 : 0;
+}
+
+function cntIp_(x) {
+  var s = String(x || '').trim().slice(0, 45);
+  return /^[0-9a-fA-F:.]{3,45}$/.test(s) ? s : '';
+}
+
+function cntRec_(k) {
+  var st = getJson_('CNT_' + k, null);
+  if (!st || typeof st !== 'object') st = {};
+  st.dev = st.dev || {}; st.first = st.first || 0; st.last = st.last || 0;
+  return st;
+}
+
+function cntNorm_(x) {
+  if (!x || typeof x !== 'object' || Array.isArray(x)) {
+    var day = Number(x) || 0, o = {};
+    if (day) o[String(day)] = 1;
+    return { f: day, l: day, t: 0, f0: 0, d: o, ip: '', ipt: 0, did: '' };
+  }
+  x.f = Number(x.f) || 0; x.l = Number(x.l) || 0; x.t = Number(x.t) || 0;
+  x.f0 = Number(x.f0) || 0;
+  x.d = (x.d && typeof x.d === 'object') ? x.d : {};
+  x.ip = String(x.ip || ''); x.ipt = Number(x.ipt) || 0;
+  x.did = String(x.did || '').slice(0, 40);
+  return x;
+}
+
+function cntExList_(k) {
+  var a = getJson_('CNTX_' + k, []);
+  if (!Array.isArray(a)) return [];
+  var out = [];
+  for (var i = 0; i < a.length; i++) out.push(String(a[i]));
+  return out;
+}
+
+function cntExSave_(k, a) {
+  setJson_('CNTX_' + k, a.slice(0, 800));
+}
+
+
+function cntPing_(b) {
+  try {
+    var k = cntKey_(b && b.app), d = String((b && b.d) || '');
+    if (!k) return { ok: false };
+    if (CNT_APPS.indexOf(k) < 0) return { ok: true, skipped: true };
+    if (!/^[A-Za-z0-9_-]{8,40}$/.test(d)) return { ok: false };
+    var now = Date.now(), day = cntDay_(), h = cntHash_(d);
+    var st = cntRec_(k), rec = cntNorm_(st.dev[h]);
+    if (!rec.f) rec.f = day;
+    if (!rec.f0) rec.f0 = now;
+    rec.l = day; rec.t = now; rec.did = d;
+    rec.d[String(day)] = (Number(rec.d[String(day)]) || 0) + 1;
+    var ip = cntIp_(b && b.ip);
+    if (ip) { rec.ip = ip; rec.ipt = now; }
+    var cut = day - CNT_DAYS, dk = Object.keys(rec.d);
+    for (var i = 0; i < dk.length; i++) if (Number(dk[i]) < cut) delete rec.d[dk[i]];
+    st.dev[h] = rec;
+    var kc = day - CNT_KEEPDAYS, hk = Object.keys(st.dev);
+    for (var j = hk.length - 1; j >= 0; j--) {
+      var r2 = cntNorm_(st.dev[hk[j]]);
+      if (!r2.l || r2.l < kc) delete st.dev[hk[j]];
+    }
+    hk = Object.keys(st.dev);
+    if (hk.length > CNT_DEVCAP) {
+      hk.sort(function (x, y) { return (cntNorm_(st.dev[x]).l || 0) - (cntNorm_(st.dev[y]).l || 0); });
+      for (var m = 0; m < hk.length - CNT_DEVCAP; m++) delete st.dev[hk[m]];
+    }
+    while (Object.keys(st.dev).length > 20 && JSON.stringify(st).length > 8500) {
+      var old = Object.keys(st.dev).sort(function (x, y) { return (cntNorm_(st.dev[x]).l || 0) - (cntNorm_(st.dev[y]).l || 0); });
+      delete st.dev[old[0]];
+    }
+    st.last = now;
+    if (!st.first) st.first = now;
+    setJson_('CNT_' + k, st);
+    return { ok: true };
+  } catch (e) { return { ok: false, error: 'cnt' }; }
+}
+
+function cntEx_(b) {
+  try {
+    var k = cntKey_(b && b.app);
+    if (!k) return { ok: false, error: 'app' };
+    var want = String((b && b.h) || '');
+    if (!want && b && b.d) want = cntHash_(String(b.d));
+    want = want.toLowerCase().slice(0, 40);
+    if (!want) return { ok: false, error: 'dev' };
+    var st = cntRec_(k), hk = Object.keys(st.dev), h = want;
+    for (var i = 0; i < hk.length; i++) if (hk[i].toLowerCase() === want) { h = hk[i]; break; }
+    var list = cntExList_(k), on = !(b && b.on === false), keep = [];
+    for (var j = 0; j < list.length; j++) if (String(list[j]).toLowerCase() !== want) keep.push(String(list[j]));
+    if (on) keep.push(h);
+    cntExSave_(k, keep);
+    return { ok: true, app: k, excluded: keep };
+  } catch (e) { return { ok: false, error: 'cntex' }; }
+}
+
+function cntStats_() {
+  var out = { ok: true, now: Date.now(), apps: {}, devices: [], excluded: {} };
+  var now = Date.now(), day = cntDay_();
+  var keys = props_().getKeys() || [];
+  keys.forEach(function (key) {
+    if (key.indexOf('CNT_') !== 0) return;
+    var k = key.slice(4), st = cntRec_(k), ex = cntExList_(k), exSet = {};
+    for (var q = 0; q < ex.length; q++) exSet[String(ex[q]).toLowerCase()] = 1;
+    var hk = Object.keys(st.dev), lastDay = '', lastOpen = 0;
+    var agg = { devicesAll: 0, devices7: 0, devices30: 0, visits7: 0, visits30: 0, visitsAll: 0, devicesRaw: hk.length, excludedCount: ex.length, lastOpen: 0, lastDay: '', first: st.first || 0 };
+    for (var i = 0; i < hk.length; i++) {
+      var h = hk[i], rec = cntNorm_(st.dev[h]), isEx = !!exSet[String(h).toLowerCase()];
+      var v7 = 0, v30 = 0, vAll = 0, dk = Object.keys(rec.d);
+      for (var j = 0; j < dk.length; j++) {
+        var dn = Number(dk[j]), c = Number(rec.d[dk[j]]) || 0;
+        vAll += c;
+        if (dn >= day - 6) v7 += c;
+        if (dn >= day - 29) v30 += c;
+      }
+      if (!isEx) {
+        agg.devicesAll++;
+        agg.visitsAll += vAll; agg.visits7 += v7; agg.visits30 += v30;
+        if (rec.l >= day - 6) agg.devices7++;
+        if (rec.l >= day - 29) agg.devices30++;
+        if (rec.t > lastOpen) lastOpen = rec.t;
+        var ds = cntDayStr_(rec.l);
+        if (ds > lastDay) lastDay = ds;
+      }
+      out.devices.push({
+        app: k, h: h, id: rec.did || '',
+        first: rec.f0 || cntMs_(rec.f), last: rec.t || cntMs_(rec.l),
+        firstDay: cntDayStr_(rec.f), lastDay: cntDayStr_(rec.l),
+        visits: vAll, visits7: v7, visits30: v30,
+        ip: rec.ip || '', ipAt: rec.ipt || 0,
+        excluded: isEx, test: isEx
+      });
+    }
+    agg.lastOpen = lastOpen || st.last || 0;
+    agg.lastDay = lastDay;
+    out.excluded[k] = ex;
+    out.apps[k] = agg;
+  });
+  out.devices.sort(function (x, y) { return (y.last || 0) - (x.last || 0); });
+  return out;
+}
+
+
+/** Marks every device whose first open is before b.ts as excluded (test). Optional b.app, else the three dev apps. */
+function cntMarkBefore_(b) {
+  try {
+    var ts = Number(b && b.ts);
+    if (!ts || ts <= 0) return {ok: false, error: 'ts'};
+    var want = cntKey_(b && b.app), apps = want ? [want] : ['awdati', 'tv', 'slides'];
+    var out = {}, total = 0;
+    for (var i = 0; i < apps.length; i++) {
+      var k = apps[i];
+      if (!props_().getProperty('CNT_' + k)) { out[k] = 0; continue; }
+      var st = cntRec_(k), hk = Object.keys(st.dev), list = cntExList_(k), low = {};
+      for (var j = 0; j < list.length; j++) low[String(list[j]).toLowerCase()] = 1;
+      var n = 0;
+      for (var q = 0; q < hk.length; q++) {
+        var rec = cntNorm_(st.dev[hk[q]]), first = Number(rec.f0) || cntMs_(rec.f);
+        if (!first || first >= ts) continue;
+        var lk = hk[q].toLowerCase();
+        if (!low[lk]) { list.push(hk[q]); low[lk] = 1; n++; }
+      }
+      cntExSave_(k, list);
+      out[k] = n;
+      total += n;
+    }
+    return {ok: true, marked: total, apps: out, ts: ts};
+  } catch (e) { return {ok: false, error: 'mark'}; }
+}

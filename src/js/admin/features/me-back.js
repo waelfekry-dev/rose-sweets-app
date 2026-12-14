@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL21lLWJhY2snLCBmdW5jdGlvbiAoKSB7CgpmdW5jdGlvbiBtZUJhY2soKXtwYWdlKHRvaygpPydzZXQnOidvcmQnKX0KcmV0dXJuIFttZUJhY2tdOwp9KTsK
+RoseApp.module('admin/me-back', function () {
+
+function meBack(){page(tok()?'set':'ord')}
+return [meBack];
+});

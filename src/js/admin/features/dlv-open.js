@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2Rsdi1vcGVuJywgZnVuY3Rpb24gKCkgewoKYXN5bmMgZnVuY3Rpb24gZGx2T3Blbigpe3BhZ2UoJ2Rsdm0nKTtkbHZMb2FkKCl9CnJldHVybiBbZGx2T3Blbl07Cn0pOwo=
+RoseApp.module('admin/dlv-open', function () {
+
+async function dlvOpen(){page('dlvm');dlvLoad()}
+return [dlvOpen];
+});

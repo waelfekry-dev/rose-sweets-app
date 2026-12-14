@@ -1,1 +1,20 @@
-LyoqCiAqIFBhZ2Ugc291cmNlIGhlbHBlcnMgdXNlZCBieSB0aGUgR0VUIGVuZHBvaW50LgogKi8KCmZ1bmN0aW9uIHBhZ2VTcmNfKHdoaWNoKSB7IHJldHVybiB3aGljaCA9PT0gJ2FkbWluJyA/IFBBR0VfQURNSU5fIDogUEFHRV9TSE9QXzsgfQoKCi8vID09PT09IFVzYWdlIGNvdW50ZXIgKGFkZGVkIDIwMjYtMTItMDgpOiBvbmUgc2lsZW50IHBpbmcgcGVyIGFwcCBvcGVuLCBhZ2dyZWdhdGVkIHBlciBhcHAgPT09PT0KLy8gU3RvcmFnZTogb25lIHNjcmlwdCBwcm9wZXJ0eSBwZXIgYXBwIChDTlRfPGFwcD4pLCBzbyBlYWNoIHN0YXlzIHNtYWxsIGFuZCBhIHByb2JsZW0gaW4gb25lIGFwcAovLyBjYW4gbmV2ZXIgYWZmZWN0IHRoZSBzaG9wJ3Mgb3duIGRhdGEgKGNhdGFsb2csIG9yZGVycywgdG9rZW5zIGxpdmUgdW5kZXIgdGhlaXIgb3duIGtleXMpLgp2YXIgQ05UX0RBWVMgPSAzMSwgQ05UX0RFVkNBUCA9IDQwMCwgQ05UX0tFRVBEQVlTID0gNDU7Cgp2YXIgQ05UX0FQUFMgPSBbJ2F3ZGF0aScsICd0dicsICdzbGlkZXMnLCAnc3dlZXRzJ107CgoKLy8gLS0tLS0tLS0tLSBkZXZlbG9wZXIgcGFnZTogcGVyLWFwcCBsb2dvIG92ZXJyaWRlIChpbWFnZSBvbiBEcml2ZSwgb25seSB0aGUgbGluayBpcyBzdG9yZWQpIC0tLS0tLS0tLS0KdmFyIExPR09fTUFYID0gNDAwMDAsIExPR09fTUFYX0JZVEVTID0gMzAwMDA7CgoKIiI7Cg==
+/**
+ * Page source helpers used by the GET endpoint.
+ */
+
+function pageSrc_(which) { return which === 'admin' ? PAGE_ADMIN_ : PAGE_SHOP_; }
+
+
+// ===== Usage counter (added 2026-12-08): one silent ping per app open, aggregated per app =====
+// Storage: one script property per app (CNT_<app>), so each stays small and a problem in one app
+// can never affect the shop's own data (catalog, orders, tokens live under their own keys).
+var CNT_DAYS = 31, CNT_DEVCAP = 400, CNT_KEEPDAYS = 45;
+
+var CNT_APPS = ['awdati', 'tv', 'slides', 'sweets'];
+
+
+// ---------- developer page: per-app logo override (image on Drive, only the link is stored) ----------
+var LOGO_MAX = 40000, LOGO_MAX_BYTES = 30000;
+
+
+"";

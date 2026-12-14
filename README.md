@@ -1,1 +1,74 @@
-IyBST1NFIFNXRUVUUyDigJQg2YPZiNivINiq2LfYqNmK2YIg2KfZhNmF2K3ZhCAo2YbYs9iu2Kkg2LnYp9mF2KkpCgrZg9mI2K8g2KrYt9io2YrZgiDYrdmE2YjZitin2Kog2LHZiNiyOiDYtdmB2K3YqSDYp9mE2YXYqtis2LEg2YTZhNi52YXZitmE2Iwg2YjZhNmI2K3YqSDYp9mE2KPYr9mF2YYg2YTYtdin2K3YqCDYp9mE2YXYrdmE2Iwg2LnZhNmJICoqR29vZ2xlIEFwcHMgU2NyaXB0KiogKNin2YTYs9mK2LHZgdixINi52YTZiSDYrdiz2KfYqCDYtdin2K3YqCDYp9mE2YXYrdmE2Iwg2YjYp9mE2KjZitin2YbYp9iqINmB2YogU2NyaXB0IFByb3BlcnRpZXMg2YhEcml2ZSDYqNiq2KfYudmHKS4KCtin2YTYsdmK2KjZiCDYr9mHICoq2YbYs9iu2Kkg2LnYp9mF2Kkg2YTZhNmD2YjYryDYqNizKiog4oCUINmF2YHZiti0INmB2YrZhyDYo9mKINio2YrYp9mG2KfYqiDYrdmC2YrZgtmK2Kk6INmE2Kcg2KPYsdmC2KfZhSDYqtmE2YrZgdmI2YbYp9iq2Iwg2YjZhNinINij2LPZhdin2KEg2LnZhdmE2KfYodiMINmI2YTYpyDYo9i12YbYp9mB2Iwg2YjZhNinINij2LPYudin2LHYjCDZiNmE2Kcg2YXZgdin2KrZitit2Iwg2YjZhNinINix2YjYp9io2Lcg2YXZhNmB2KfYqi4KCiMjINin2YTYqNmG2YrYqQoKYGBgCmFwcHNzY3JpcHQuanNvbiAgICAgICAgICAgINil2LnYr9in2K/Yp9iqINmF2LTYsdmI2LkgQXBwcyBTY3JpcHQKYnVpbGQubWpzICAgICAgICAgICAgICAgICAg2YrYrNmF2ZHYuSDZg9mEINit2KfYrNipINmB2YogZGlzdC9Db2RlLmdzICjZhdmE2YEg2YjYp9it2K8g2KzYp9mH2LIg2YTZhNmG2LTYsSkKc3JjLwogIHNlcnZlci8gICAgICAgICAgICAgICAgICDZg9mI2K8g2KfZhNiz2YrYsdmB2LE6INmF2YTZgdin2Kog2YXYsdmC2ZHZhdipINio2KrYsdiq2YrYqCDYp9mE2YLYsdin2KHYqQogICAgYWN0aW9ucy8gICAgICAgICAgICAgICDYo9mD2LTZhiDZiNin2K3YryDZhNmD2YQg2YXZhNmBIChvcmRlci5qcywgc2F2ZS5qcywgLi4uKSDigJQg2KfZhNix2KfZiNiq2LEg2KjZitmI2LLZkdi5INi52YTZitmH2YUKICBodG1sLyAgICAgICAgICAgICAgICAgICAg2LXZgdit2Kkg2KfZhNmF2KrYrNixINmI2LXZgdit2Kkg2KfZhNij2K/ZhdmGICsgbWFuaWZlc3Qg2KfZhNio2YTZiNmD2KfYqgogIGNzcy88cGFnZT4vICAgICAgICAgICAgICDYqNmE2YjZg9in2KogQ1NTINio2KrYsdiq2YrYqCDYp9mE2LXZgdit2KkKICBqcy88cGFnZT4vCiAgICAwMC1yZWdpc3RyeS5qcyAgICAgICAgIFJvc2VBcHA6INin2YTYqtiz2KzZitmEICsg2KfZhNmF2YPYp9mGINin2YTZiNit2YrYryDZhNmE2K3Yp9mE2Kkg2KfZhNmF2LTYqtix2YPYqQogICAgMTAtc2hhcmVkLmpzICAgICAgICAgICDYp9mE2K/ZiNin2YQg2KfZhNmF2LTYqtix2YPYqSDYqNmK2YYg2KPZg9iq2LEg2YXZhiDYstixCiAgICBmZWF0dXJlcy88YnV0dG9uPi5qcyAgINmF2YTZgSDZhNmD2YQg2LLYsS/Yr9in2YTYqdiMINio2KrYsdis2Lkg2K/ZiNin2YTZh9inINio2LMKICAgIDkwLXN0YXRlLmpzICAgICAgICAgICAg2YPZhCDYp9mE2YAgc3RhdGVtZW50cyDYp9mE2LnZhNmK2KcgKNin2YTYrdin2YTYqSkg2YHZiiDZhdmD2KfZhiDZiNin2K3Yrwp0ZXN0cy8gICAgICAgICAgICAgICAgICAgICDYp9mE2KfYrtiq2KjYp9ix2KfYqiAobm9kZTp0ZXN0KSDigJQg2YXZiNiv2YrZiNmEINmE2YPZhCDZhdmE2YEgKyDYp9iu2KrYqNin2LHYp9iqINiz2YTZiNmDINmE2YTYs9mK2LHZgdixCnNjcmlwdHMvICAgICAgICAgICAgICAgICAgINmB2K3ZiNi1OiDYtdmB2LEg2KjZitin2YbYp9iq2Iwg2YLZiNin2LnYryDYp9mE2YXZiNiv2YrZiNmE2KfYqtiMINiq2YjZhNmK2K8g2K7YsdmK2LfYqSDYp9mE2KPYstix2KfYsQpkb2NzL01PRFVMRVMubWQgICAgICAgICAgICDYrNiv2YjZhDog2YPZhCDYstixIOKGkCDYp9mE2YXZhNmBIOKGkCDYp9mE2K/Yp9mE2KkKYGBgCgojIyDYp9mE2KrYtNi62YrZhAoKYGBgYmFzaApucG0gaW5zdGFsbApucG0gcnVuIGJ1aWxkICAgICAgIyDZiti32YTYuSBkaXN0L0NvZGUuZ3MKbnBtIHJ1biBjaGVjayAgICAgICMgbGludCArINmB2K3YtSDYp9mE2KjZitin2YbYp9iqICsg2YLZiNin2LnYryDYp9mE2YXZiNiv2YrZiNmE2KfYqiArINin2YTYp9iu2KrYqNin2LHYp9iqICsg2KfZhNio2YbYp9ihCmBgYAoK2KfZhNmG2LTYsSDYudmE2YkgQXBwcyBTY3JpcHQ6CgoxLiBgbnBtIHJ1biBidWlsZGAg2YjYp9mB2KrYrSBgZGlzdC9Db2RlLmdzYC4KMi4g2KfZhNi12YLZhyDZgdmKINmF2LTYsdmI2LkgQXBwcyBTY3JpcHQg2KzYr9mK2K8g2LnZhNmJINit2LPYp9ioINi12KfYrdioINin2YTZhdit2YTYjCDZiNi02LrZkdmEIGBzZXR1cCgpYCDZhdix2Kkg2YjYp9it2K/YqS4KMy4gRGVwbG95IOKGkCBOZXcgZGVwbG95bWVudCDihpAgV2ViIGFwcCDihpAgRXhlY3V0ZSBhczogTWXYjCBXaG8gaGFzIGFjY2VzczogQW55b25lLgo0LiDYrdi3INix2KfYqNi3IGAvZXhlY2Ag2YHZiiBgc3JjL2pzL2FkbWluL2ZlYXR1cmVzL+KApmAgKGBTSE9QLmFwaVVybGApINmI2KPYudivINin2YTYqNmG2KfYoS4KCtij2Ygg2KjZgCBjbGFzcDog2KfZhtiz2K4gYC5jbGFzcC5qc29uLmV4YW1wbGVgINil2YTZiSBgLmNsYXNwLmpzb25gINmI2K3YtyDYp9mE2YAgc2NyaXB0SWTYjCDZiNio2LnYr9mK2YYgYGNsYXNwIHB1c2hgLgoKIyMg2YLZiNin2LnYryDYp9mE2KrZhti42YrZhSAo2YXYqti32KjZgtipINmI2YXZgdit2YjYtdipINii2YTZitmL2KcpCgotICoq2YPZhCDYstixL9iv2KfZhNipINmE2YfYpyDZhdmE2YEg2YTZiNit2K/Zh9inLioqINin2YTYqti52K/ZitmEINmB2Yog2YXZhNmBINmF2KfZitmE2YXYs9i0INmF2YTZgSDYqtin2YbZii4KLSAqKtmF2YHZiti0INmF2KrYutmK2LHYp9iqINi52KfZhdipINio2YrZhiDYp9mE2KPYstix2KfYsS4qKiDYp9mE2K3Yp9mE2Kkg2KfZhNmF2LTYqtix2YPYqSDZg9mE2YfYpyDZgdmKIGA5MC1zdGF0ZS5qc2DYjCDZiNin2YTYqtiz2KzZitmEINmB2YogYDAwLXJlZ2lzdHJ5LmpzYC4KLSAqKtmF2YHZiti0INiq2YPYsdin2LEuKiogYG5wbSBydW4gdmVyaWZ5Om1vZHVsZXNgINio2YrZgdi02YQg2YTZiCDYr9in2YTYqSDZhdiz2KzZhNipINmF2LHYqtmK2YbYjCDYo9mIINmB2Yog2YXZhNmBINmF2LQg2YXYqtmI2LXZhCDYqNin2YTYsdin2YjYqtixLgotICoq2YXZgdmK2LQg2LLYsSDYtNmD2YTZhyDYstixINmI2YXYtCDYqNmK2LnZhdmEINit2KfYrNipLioqINin2K7Yqtio2KfYsSBgcmVnaXN0cnlgINio2YrYqtij2YPYryDYpdmGINmD2YQgYG9uY2xpY2tgINmB2Yog2KfZhNi12YHYrdipINmE2YrZhyDYr9in2YTYqSDZhdmI2KzZiNiv2KkuCi0gKirYp9mE2LPZitix2YHYsToqKiDYo9mD2LTZhiDZiNin2K3YryDZhNmD2YQg2YXZhNmBINmB2YogYHNyYy9zZXJ2ZXIvYWN0aW9ucy9g2Iwg2YjYp9mE2LHYp9mI2KrYsSDZgdmKIGBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzYCDYs9i32LEg2YTZg9mEINij2YPYtNmGLgoKIyMg2KfZhNmB2K3ZiNi1INin2YTZhNmKINio2KrYtNiq2LrZhCDYudmE2Ykg2YPZhCBwdXNoIChHaXRIdWIgQWN0aW9ucykKCnwg2KfZhNiu2LfZiNipIHwg2KjYqti52YXZhCDYpdmK2YcgfAp8IC0tLSB8IC0tLSB8CnwgYG5wbSBydW4gbGludGAgfCBFU0xpbnQgfAp8IGBucG0gcnVuIHZlcmlmeTpkYXRhYCB8INio2YrZgdi02YQg2YTZiCDYuNmH2LEg2LHZgtmFINmF2YjYqNin2YrZhCDYo9mIINil2YrZhdmK2YQg2KPZiCBEcml2ZSBpZCDYo9mIINmF2YHYqtin2K0g2KPZiCDYsdin2KjYtyDYrtin2LUgfAp8IGBucG0gcnVuIHZlcmlmeTptb2R1bGVzYCB8INmC2YjYp9i52K8g2KfZhNmF2YjYr9mK2YjZhNin2KogKyDYp9mE2LHYp9mI2KrYsSB8CnwgYG5wbSB0ZXN0YCB8INmi2afZpyDYp9iu2KrYqNin2LE6INiq2K3ZgtmCINin2YTYrdmC2YjZhNiMINit2LPYp9ioINin2YTYpdis2YXYp9mE2Yog2YjYp9mE2K7YtdmF2Iwg2K3Yp9mE2KfYqiDYp9mE2LfZhNio2Iwg2LXZhNin2K3Zitin2Kog2KfZhNij2K/ZhdmG2Iwg2KfZhNix2KfZiNiq2LHYjCDZiNmD2YQg2YXZiNiv2YrZiNmEIHwKfCBgbnBtIHJ1biBidWlsZGAgKyBgbm9kZSAtLWNoZWNrYCB8INin2YTYqNmG2KfYoSDZiNin2YTYqtit2YLZgiDYpdmGINin2YTZhdmE2YEg2KfZhNmG2KfYqtisINiz2YTZitmFIHwKCiMjINi12YHYsSDYqNmK2KfZhtin2KoKCtin2YTZhNmKINin2KrYtNin2YQg2YXZhiDYp9mE2YbYs9iu2Kkg2KfZhNij2LXZhNmK2Kk6INij2LHZgtin2YUg2KfZhNiq2YTZitmB2YjZhtin2KrYjCDZhdi52LHZkdmB2KfYqiDZhdmE2YHYp9iqIERyaXZlICjYp9mE2LXZiNixINmI2KfZhNi02LnYp9ixINmI2KfZhNmAQVBLKdiMINmF2LnYsdmR2YEg2KfZhNmAZGVwbG95bWVudNiMINix2YjYp9io2LcgYGlzLmdkYNiMINit2LPYp9io2KfYqiDYp9mE2LPZiNi02YrYp9mE2Iwg2YjYrtix2YrYt9iq2YrZhiDYqNmK2KfZhtin2Kog2YXYpNmC2KrZitmGINmD2KfZhtmI2Kcg2YHZiiDZg9mI2K8g2KrZhti42YrZgSDZhNmF2LHYqSDZiNin2K3Yr9ipLiDYp9mE2LXZiNixINio2YLYqiDYtdmI2LHYqSDYqtis2LHZitio2YrYqSDZiNin2LbYrdip2Iwg2YjYp9mE2KPYsdmC2KfZhSBgMDEwMDAwMDAwMDBg2Iwg2YjYsdin2KjYtyDYp9mE2YBBUEkgYFJFUExBQ0VfV0lUSF9ERVBMT1lNRU5UX0lEYC4KCti52LTYp9mGINiq2KrYo9mD2K86IGBucG0gcnVuIHZlcmlmeTpkYXRhYC4KCiMjINiu2LHZiti32Kkg2KfZhNij2LLYsdin2LEKCtmD2YQg2LLYsSDZiNmD2YQg2KPZg9i02YYg4oaQINmF2YTZgdmHINmI2K/Yp9mE2KrZhzogW2Bkb2NzL01PRFVMRVMubWRgXShkb2NzL01PRFVMRVMubWQpICjZitiq2YjZhNmR2K8g2KjZgGBub2RlIHNjcmlwdHMvZ2VuLW1vZHVsZXMtZG9jLm1qc2ApLgoKIyMg2KfZhNiq2LHYrtmK2LUKCk1JVCDigJQg2LHYp9is2LkgYE5PVElDRWAg2YTYqtix2K7Ziti1IGBAbm9ibGUvaGFzaGVzYCDYp9mE2YXYs9iq2K7Yr9mFINmB2Yog2KrYrtiy2YrZhiDZg9mE2YXYqSDYs9ixINin2YTZhdiv2YrYsS4K
+# ROSE SWEETS — كود تطبيق المحل (نسخة عامة)
+
+كود تطبيق حلويات روز: صفحة المتجر للعميل، ولوحة الأدمن لصاحب المحل، على **Google Apps Script** (السيرفر على حساب صاحب المحل، والبيانات في Script Properties وDrive بتاعه).
+
+الريبو ده **نسخة عامة للكود بس** — مفيش فيه أي بيانات حقيقية: لا أرقام تليفونات، ولا أسماء عملاء، ولا أصناف، ولا أسعار، ولا مفاتيح، ولا روابط ملفات.
+
+## البنية
+
+```
+appsscript.json            إعدادات مشروع Apps Script
+build.mjs                  يجمّع كل حاجة في dist/Code.gs (ملف واحد جاهز للنشر)
+src/
+  server/                  كود السيرفر: ملفات مرقّمة بترتيب القراءة
+    actions/               أكشن واحد لكل ملف (order.js, save.js, ...) — الراوتر بيوزّع عليهم
+  html/                    صفحة المتجر وصفحة الأدمن + manifest البلوكات
+  css/<page>/              بلوكات CSS بترتيب الصفحة
+  js/<page>/
+    00-registry.js         RoseApp: التسجيل + المكان الوحيد للحالة المشتركة
+    10-shared.js           الدوال المشتركة بين أكتر من زر
+    features/<button>.js   ملف لكل زر/دالة، بترجع دوالها بس
+    90-state.js            كل الـ statements العليا (الحالة) في مكان واحد
+tests/                     الاختبارات (node:test) — موديول لكل ملف + اختبارات سلوك للسيرفر
+scripts/                   فحوص: صفر بيانات، قواعد الموديولات، توليد خريطة الأزرار
+docs/MODULES.md            جدول: كل زر ← الملف ← الدالة
+```
+
+## التشغيل
+
+```bash
+npm install
+npm run build      # يطلع dist/Code.gs
+npm run check      # lint + فحص البيانات + قواعد الموديولات + الاختبارات + البناء
+```
+
+النشر على Apps Script:
+
+1. `npm run build` وافتح `dist/Code.gs`.
+2. الصقه في مشروع Apps Script جديد على حساب صاحب المحل، وشغّل `setup()` مرة واحدة.
+3. Deploy ← New deployment ← Web app ← Execute as: Me، Who has access: Anyone.
+4. حط رابط `/exec` في `src/js/admin/features/…` (`SHOP.apiUrl`) وأعد البناء.
+
+أو بـ clasp: انسخ `.clasp.json.example` إلى `.clasp.json` وحط الـ scriptId، وبعدين `clasp push`.
+
+## قواعد التنظيم (متطبقة ومفحوصة آليًا)
+
+- **كل زر/دالة لها ملف لوحدها.** التعديل في ملف مايلمسش ملف تاني.
+- **مفيش متغيرات عامة بين الأزرار.** الحالة المشتركة كلها في `90-state.js`، والتسجيل في `00-registry.js`.
+- **مفيش تكرار.** `npm run verify:modules` بيفشل لو دالة مسجلة مرتين، أو في ملف مش متوصل بالراوتر.
+- **مفيش زر شكله زر ومش بيعمل حاجة.** اختبار `registry` بيتأكد إن كل `onclick` في الصفحة ليه دالة موجودة.
+- **السيرفر:** أكشن واحد لكل ملف في `src/server/actions/`، والراوتر في `src/server/75-api-post.js` سطر لكل أكشن.
+
+## الفحوص اللي بتشتغل على كل push (GitHub Actions)
+
+| الخطوة | بتعمل إيه |
+| --- | --- |
+| `npm run lint` | ESLint |
+| `npm run verify:data` | بيفشل لو ظهر رقم موبايل أو إيميل أو Drive id أو مفتاح أو رابط خاص |
+| `npm run verify:modules` | قواعد الموديولات + الراوتر |
+| `npm test` | ٢٧٧ اختبار: تحقق الحقول، حساب الإجمالي والخصم، حالات الطلب، صلاحيات الأدمن، الراوتر، وكل موديول |
+| `npm run build` + `node --check` | البناء والتحقق إن الملف الناتج سليم |
+
+## صفر بيانات
+
+اللي اتشال من النسخة الأصلية: أرقام التليفونات، معرّفات ملفات Drive (الصور والشعار والـAPK)، معرّف الـdeployment، روابط `is.gd`، حسابات السوشيال، وخريطتين بيانات مؤقتين كانوا في كود تنظيف لمرة واحدة. الصور بقت صورة تجريبية واضحة، والأرقام `01000000000`، ورابط الـAPI `REPLACE_WITH_DEPLOYMENT_ID`.
+
+عشان تتأكد: `npm run verify:data`.
+
+## خريطة الأزرار
+
+كل زر وكل أكشن ← ملفه ودالته: [`docs/MODULES.md`](docs/MODULES.md) (يتولّد بـ`node scripts/gen-modules-doc.mjs`).
+
+## الترخيص
+
+MIT — راجع `NOTICE` لترخيص `@noble/hashes` المستخدم في تخزين كلمة سر المدير.

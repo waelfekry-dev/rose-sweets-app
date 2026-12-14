@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2N4LXJlc2V0JywgZnVuY3Rpb24gKCkgewoKYXN5bmMgZnVuY3Rpb24gY3hSZXNldCgpe2lmKCFjb25maXJtKCfZgdmDINix2KjYtyDYrNmH2KfYsiDYp9mE2LnZhdmK2YQg2K/ZhyDYqNin2YTZhtmC2KfYt9ifINmH2YrYsdio2Lcg2KzZh9in2LLZhyDYp9mE2KzYr9mK2K8g2YXYuSDYo9mI2YQg2LfZhNioINmK2KrYs9mE2ZHZhSDZhNmK2YcuJykpcmV0dXJuO2NvbnN0IG09JCgnY3hfZm0nKTtjb25zdCByPWF3YWl0IGFwaVBvc3Qoe2FjdGlvbjonbG95cmVzZXQnLHRva2VuOnRvaygpLHBob25lOiQoJ2N4X2ZwJykudmFsdWV9KTttLnRleHRDb250ZW50PXImJnIub2s/J9in2KrZgdmDINin2YTYsdio2Lcg4pyFJzon2YXYp9it2LXZhNi0ICjYsdin2KzYuSDYp9mE2LHZgtmFKSd9CnJldHVybiBbY3hSZXNldF07Cn0pOwo=
+RoseApp.module('admin/cx-reset', function () {
+
+async function cxReset(){if(!confirm('فك ربط جهاز العميل ده بالنقاط؟ هيربط جهازه الجديد مع أول طلب يتسلّم ليه.'))return;const m=$('cx_fm');const r=await apiPost({action:'loyreset',token:tok(),phone:$('cx_fp').value});m.textContent=r&&r.ok?'اتفك الربط ✅':'ماحصلش (راجع الرقم)'}
+return [cxReset];
+});

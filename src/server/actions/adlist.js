@@ -1,1 +1,7 @@
-LyoqCiAqIEFjdGlvbiBgYWRsaXN0YC4KICogUm91dGVyOiBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzIChkaXNwYXRjaCB0YWJsZSkuCiAqLwpmdW5jdGlvbiBhY3RfYWRsaXN0KGIsIHNjLCBpbmZvKSB7CnJldHVybiBqc29uXyh7b2s6IHRydWUsIGxpc3Q6IGFkc0FsbF8oKX0pOwp9Cg==
+/**
+ * Action `adlist`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_adlist(b, sc, info) {
+return json_({ok: true, list: adsAll_()});
+}

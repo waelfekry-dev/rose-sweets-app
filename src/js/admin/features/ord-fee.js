@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL29yZC1mZWUnLCBmdW5jdGlvbiAoKSB7Cgphc3luYyBmdW5jdGlvbiBvcmRGZWUoaWQpe2NvbnN0IGVsPSQoJ2ZlXycraWQpLHY9ZWw/ZWwudmFsdWUudHJpbSgpOicnO2NvbnN0IGI9e2FjdGlvbjonb3JkZXJmZWUnLHRva2VuOnRvaygpLGlkfTtpZih2IT09JycpYi5mZWU9TnVtYmVyKHYpO2lmKHYhPT0nJyYmIShiLmZlZT49MCYmYi5mZWU8PTEwMDApKXskKCdvcmRtc2cnKS50ZXh0Q29udGVudD0n2KfZg9iq2Kgg2LHYs9mI2YUg2YXZhiAwINmE2YAgMTAwMCc7cmV0dXJufWNvbnN0IHI9YXdhaXQgYXBpUG9zdChiKTtpZihyJiZyLm9rKXskKCdvcmRtc2cnKS50ZXh0Q29udGVudD0n2KfYqtit2YHYuNiqINix2LPZiNmFINin2YTYqtmI2LXZitmELic7b3JkT3BlbigpfWVsc2UgJCgnb3JkbXNnJykudGV4dENvbnRlbnQ9KHImJnIuZXJyb3I9PT0nYXV0aCcpPyfYp9mG2KrZh9iqINi12YTYp9it2YrYqSDYp9mE2K/YrtmI2YQnOifZhdin2KrYrdmB2LjYqti02Iwg2KzYsdmR2Kgg2KrYp9mG2YonfQpyZXR1cm4gW29yZEZlZV07Cn0pOwo=
+RoseApp.module('admin/ord-fee', function () {
+
+async function ordFee(id){const el=$('fe_'+id),v=el?el.value.trim():'';const b={action:'orderfee',token:tok(),id};if(v!=='')b.fee=Number(v);if(v!==''&&!(b.fee>=0&&b.fee<=1000)){$('ordmsg').textContent='اكتب رسوم من 0 لـ 1000';return}const r=await apiPost(b);if(r&&r.ok){$('ordmsg').textContent='اتحفظت رسوم التوصيل.';ordOpen()}else $('ordmsg').textContent=(r&&r.error==='auth')?'انتهت صلاحية الدخول':'ماتحفظتش، جرّب تاني'}
+return [ordFee];
+});

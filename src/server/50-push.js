@@ -1,1 +1,74 @@
-LyoqCiAqIFB1c2ggbm90aWZpY2F0aW9ucy4KICogR2VuZXJhdGVkIGZyb20gdGhlIHNpbmdsZS1maWxlIEFwcHMgU2NyaXB0IHNvdXJjZTsgZWFjaCBmaWxlIGlzIGEgc2xpY2Ugb2YgdGhlIHNhbWUgcHJvamVjdC4KICovCgoKLy8gLS0tLS0tLS0tLSBwdXNoIGFsZXJ0cyAoZ2VuZXJpYyB0ZXh0IG9ubHksIG5ldmVyIGN1c3RvbWVyIGRhdGEpLiBDcmVkZW50aWFsIGxpdmVzIG9ubHkgaW4gU2NyaXB0IFByb3BlcnRpZXMgLS0tLS0tLS0tLQp2YXIgUFVTSF9NQVggPSAyMDsKCmZ1bmN0aW9uIGI2NHVfKHgpIHsgcmV0dXJuIFV0aWxpdGllcy5iYXNlNjRFbmNvZGVXZWJTYWZlKHgpLnJlcGxhY2UoLz0rJC8sICcnKTsgfQoKZnVuY3Rpb24gZmNtQWNjZXNzXygpIHsKICB2YXIgcCA9IHByb3BzXygpLCBlbSA9IHAuZ2V0UHJvcGVydHkoJ0ZDTV9FTUFJTCcpLCBrYiA9IHAuZ2V0UHJvcGVydHkoJ0ZDTV9LRVknKTsKICBpZiAoIWVtIHx8ICFrYikgcmV0dXJuIG51bGw7CiAgdmFyIGNhY2hlID0gQ2FjaGVTZXJ2aWNlLmdldFNjcmlwdENhY2hlKCksIGMgPSBjYWNoZS5nZXQoJ0ZDTUFUJyk7CiAgaWYgKGMpIHJldHVybiBjOwogIHZhciB0ID0gTWF0aC5mbG9vcihub3dfKCkgLyAxMDAwKTsKICB2YXIgaW5wID0gYjY0dV8oSlNPTi5zdHJpbmdpZnkoe2FsZzogJ1JTMjU2JywgdHlwOiAnSldUJ30pKSArICcuJyArIGI2NHVfKEpTT04uc3RyaW5naWZ5KHtpc3M6IGVtLCBzY29wZTogJ2h0dHBzOi8vd3d3Lmdvb2dsZWFwaXMuY29tL2F1dGgvZmlyZWJhc2UubWVzc2FnaW5nJywgYXVkOiAnaHR0cHM6Ly9vYXV0aDIuZ29vZ2xlYXBpcy5jb20vdG9rZW4nLCBpYXQ6IHQsIGV4cDogdCArIDMwMDB9KSk7CiAgdmFyIHBlbSA9ICctLS0tLUJFR0lOIFBSSVZBVEUgS0VZLS0tLS1cbicgKyBrYi5yZXBsYWNlKC9ccysvZywgJycpLnJlcGxhY2UoLyguezY0fSkvZywgJyQxXG4nKSArICdcbi0tLS0tRU5EIFBSSVZBVEUgS0VZLS0tLS1cbic7CiAgdmFyIHNpZyA9IFV0aWxpdGllcy5jb21wdXRlUnNhU2hhMjU2U2lnbmF0dXJlKGlucCwgcGVtKTsKICB2YXIgciA9IFVybEZldGNoQXBwLmZldGNoKCdodHRwczovL29hdXRoMi5nb29nbGVhcGlzLmNvbS90b2tlbicsIHttZXRob2Q6ICdwb3N0JywgbXV0ZUh0dHBFeGNlcHRpb25zOiB0cnVlLCBwYXlsb2FkOiB7Z3JhbnRfdHlwZTogJ3VybjppZXRmOnBhcmFtczpvYXV0aDpncmFudC10eXBlOmp3dC1iZWFyZXInLCBhc3NlcnRpb246IGlucCArICcuJyArIGI2NHVfKHNpZyl9fSk7CiAgaWYgKHIuZ2V0UmVzcG9uc2VDb2RlKCkgIT09IDIwMCkgcmV0dXJuIG51bGw7CiAgdmFyIGF0ID0gSlNPTi5wYXJzZShyLmdldENvbnRlbnRUZXh0KCkpLmFjY2Vzc190b2tlbjsKICBpZiAoYXQpIGNhY2hlLnB1dCgnRkNNQVQnLCBhdCwgMzAwMCk7CiAgcmV0dXJuIGF0IHx8IG51bGw7Cn0KCmZ1bmN0aW9uIHB1c2hMaXN0XygpIHsgcmV0dXJuIGdldEpzb25fKCdQVVNIJywgW10pOyB9CgovKioga2VlcCBvbmx5IGRldmljZXMgd2hvc2Ugb3duZXIvc3RhZmYgbG9naW4gaXMgc3RpbGwgdmFsaWQgKi8KZnVuY3Rpb24gcHVzaExpdmVfKCkgewogIHZhciBsaXZlID0ge30sIG4gPSBub3dfKCk7CiAgZ2V0SnNvbl8oJ1RPS0VOUycsIFtdKS5mb3JFYWNoKGZ1bmN0aW9uICh4KSB7IGlmICh4LmV4cCA+IG4pIGxpdmVbeC5oXSA9IDE7IH0pOwogIHZhciBhbGwgPSBwdXNoTGlzdF8oKSwga2VlcCA9IGFsbC5maWx0ZXIoZnVuY3Rpb24gKGQpIHsgcmV0dXJuIGxpdmVbZC5oXTsgfSk7CiAgaWYgKGtlZXAubGVuZ3RoICE9PSBhbGwubGVuZ3RoKSBzZXRKc29uXygnUFVTSCcsIGtlZXApOwogIHJldHVybiBrZWVwOwp9CgpmdW5jdGlvbiBwdXNoTm90aWZ5Xyh0ZXN0TW9kZSwgbXNnKSB7CiAgdmFyIG91dCA9IHtzZW50OiAwLCBmYWlsOiAwLCBjcmVkOiBmYWxzZX07CiAgdHJ5IHsKICAgIHZhciBkZXZzID0gcHVzaExpdmVfKCk7CiAgICBpZiAoIWRldnMubGVuZ3RoKSByZXR1cm4gb3V0OwogICAgdmFyIHBpZCA9IHByb3BzXygpLmdldFByb3BlcnR5KCdGQ01fUFJPSkVDVCcpLCBhdCA9IGZjbUFjY2Vzc18oKTsKICAgIGlmICghcGlkIHx8ICFhdCkgcmV0dXJuIG91dDsKICAgIG91dC5jcmVkID0gdHJ1ZTsKICAgIHZhciBkZWFkID0ge307CiAgICBkZXZzLmZvckVhY2goZnVuY3Rpb24gKGQpIHsKICAgICAgdHJ5IHsKICAgICAgICB2YXIgciA9IFVybEZldGNoQXBwLmZldGNoKCdodHRwczovL2ZjbS5nb29nbGVhcGlzLmNvbS92MS9wcm9qZWN0cy8nICsgcGlkICsgJy9tZXNzYWdlczpzZW5kJywge21ldGhvZDogJ3Bvc3QnLCBjb250ZW50VHlwZTogJ2FwcGxpY2F0aW9uL2pzb24nLCBtdXRlSHR0cEV4Y2VwdGlvbnM6IHRydWUsIGhlYWRlcnM6IHtBdXRob3JpemF0aW9uOiAnQmVhcmVyICcgKyBhdH0sCiAgICAgICAgICBwYXlsb2FkOiBKU09OLnN0cmluZ2lmeSh7bWVzc2FnZToge3Rva2VuOiBkLmYsIGRhdGE6IHt0aXRsZTogJ1Jvc2UgU3dlZXRzJywgYm9keTogU3RyaW5nKHRlc3RNb2RlID8gJ9iq2KzYsdio2Kkg2KfZhNiq2YbYqNmK2YcnIDogKG1zZyB8fCAn2LfZhNioINis2K/ZitivJykpfSwgYW5kcm9pZDoge3ByaW9yaXR5OiAnSElHSCd9fX0pfSk7CiAgICAgICAgdmFyIGNkID0gci5nZXRSZXNwb25zZUNvZGUoKTsKICAgICAgICBpZiAoY2QgPT09IDIwMCkgb3V0LnNlbnQrKzsgZWxzZSB7IG91dC5mYWlsKys7IGlmIChjZCA9PT0gNDA0IHx8IGNkID09PSA0MDApIGRlYWRbZC5mXSA9IDE7IH0KICAgICAgfSBjYXRjaCAoZTIpIHsgb3V0LmZhaWwrKzsgfQogICAgfSk7CiAgICBpZiAoT2JqZWN0LmtleXMoZGVhZCkubGVuZ3RoKSBzZXRKc29uXygnUFVTSCcsIHB1c2hMaXN0XygpLmZpbHRlcihmdW5jdGlvbiAoZCkgeyByZXR1cm4gIWRlYWRbZC5mXTsgfSkpOwogIH0gY2F0Y2ggKGUpIHsgb3V0LmZhaWwrKzsgfQogIHJldHVybiBvdXQ7Cn0KCmZ1bmN0aW9uIGZjbVNlbmRfKG1zZykgewogIHZhciBwaWQgPSBwcm9wc18oKS5nZXRQcm9wZXJ0eSgnRkNNX1BST0pFQ1QnKSwgYXQgPSBmY21BY2Nlc3NfKCk7CiAgaWYgKCFwaWQgfHwgIWF0KSByZXR1cm4ge29rOiBmYWxzZSwgY3JlZDogZmFsc2V9OwogIHZhciByID0gVXJsRmV0Y2hBcHAuZmV0Y2goJ2h0dHBzOi8vZmNtLmdvb2dsZWFwaXMuY29tL3YxL3Byb2plY3RzLycgKyBwaWQgKyAnL21lc3NhZ2VzOnNlbmQnLCB7bWV0aG9kOiAncG9zdCcsIGNvbnRlbnRUeXBlOiAnYXBwbGljYXRpb24vanNvbicsIG11dGVIdHRwRXhjZXB0aW9uczogdHJ1ZSwgaGVhZGVyczoge0F1dGhvcml6YXRpb246ICdCZWFyZXIgJyArIGF0fSwgcGF5bG9hZDogSlNPTi5zdHJpbmdpZnkoe21lc3NhZ2U6IG1zZ30pfSk7CiAgcmV0dXJuIHtvazogci5nZXRSZXNwb25zZUNvZGUoKSA9PT0gMjAwLCBjb2RlOiByLmdldFJlc3BvbnNlQ29kZSgpLCBjcmVkOiB0cnVlfTsKfQoKZnVuY3Rpb24gY3VzdFB1c2hfKHRva2VuLCBib2R5KSB7CiAgcmV0dXJuIGZjbVNlbmRfKHt0b2tlbjogdG9rZW4sIG5vdGlmaWNhdGlvbjoge3RpdGxlOiAnUm9zZSBTd2VldHMnLCBib2R5OiBib2R5fSwgZGF0YToge2s6ICdjJ30sIGFuZHJvaWQ6IHtwcmlvcml0eTogJ0hJR0gnLCBub3RpZmljYXRpb246IHtjaGFubmVsX2lkOiAnY3VzdCd9fX0pOwp9CgpmdW5jdGlvbiB0b3BpY1B1c2hfKHRvcGljLCB0aXRsZSwgYm9keSkgewogIHJldHVybiBmY21TZW5kXyh7dG9waWM6IHRvcGljLCBub3RpZmljYXRpb246IHt0aXRsZTogU3RyaW5nKHRpdGxlIHx8ICdSb3NlIFN3ZWV0cycpLnNsaWNlKDAsIDYwKSwgYm9keTogU3RyaW5nKGJvZHkgfHwgJycpLnNsaWNlKDAsIDIwMCkgfHwgJ9i52LHYtiDYrNiv2YrYryd9LCBkYXRhOiB7azogJ2MnfSwgYW5kcm9pZDoge3ByaW9yaXR5OiAnSElHSCcsIG5vdGlmaWNhdGlvbjoge2NoYW5uZWxfaWQ6ICdjdXN0J319fSk7Cn0K
+/**
+ * Push notifications.
+ * Generated from the single-file Apps Script source; each file is a slice of the same project.
+ */
+
+
+// ---------- push alerts (generic text only, never customer data). Credential lives only in Script Properties ----------
+var PUSH_MAX = 20;
+
+function b64u_(x) { return Utilities.base64EncodeWebSafe(x).replace(/=+$/, ''); }
+
+function fcmAccess_() {
+  var p = props_(), em = p.getProperty('FCM_EMAIL'), kb = p.getProperty('FCM_KEY');
+  if (!em || !kb) return null;
+  var cache = CacheService.getScriptCache(), c = cache.get('FCMAT');
+  if (c) return c;
+  var t = Math.floor(now_() / 1000);
+  var inp = b64u_(JSON.stringify({alg: 'RS256', typ: 'JWT'})) + '.' + b64u_(JSON.stringify({iss: em, scope: 'https://www.googleapis.com/auth/firebase.messaging', aud: 'https://oauth2.googleapis.com/token', iat: t, exp: t + 3000}));
+  var pem = '-----BEGIN PRIVATE KEY-----\n' + kb.replace(/\s+/g, '').replace(/(.{64})/g, '$1\n') + '\n-----END PRIVATE KEY-----\n';
+  var sig = Utilities.computeRsaSha256Signature(inp, pem);
+  var r = UrlFetchApp.fetch('https://oauth2.googleapis.com/token', {method: 'post', muteHttpExceptions: true, payload: {grant_type: 'urn:ietf:params:oauth:grant-type:jwt-bearer', assertion: inp + '.' + b64u_(sig)}});
+  if (r.getResponseCode() !== 200) return null;
+  var at = JSON.parse(r.getContentText()).access_token;
+  if (at) cache.put('FCMAT', at, 3000);
+  return at || null;
+}
+
+function pushList_() { return getJson_('PUSH', []); }
+
+/** keep only devices whose owner/staff login is still valid */
+function pushLive_() {
+  var live = {}, n = now_();
+  getJson_('TOKENS', []).forEach(function (x) { if (x.exp > n) live[x.h] = 1; });
+  var all = pushList_(), keep = all.filter(function (d) { return live[d.h]; });
+  if (keep.length !== all.length) setJson_('PUSH', keep);
+  return keep;
+}
+
+function pushNotify_(testMode, msg) {
+  var out = {sent: 0, fail: 0, cred: false};
+  try {
+    var devs = pushLive_();
+    if (!devs.length) return out;
+    var pid = props_().getProperty('FCM_PROJECT'), at = fcmAccess_();
+    if (!pid || !at) return out;
+    out.cred = true;
+    var dead = {};
+    devs.forEach(function (d) {
+      try {
+        var r = UrlFetchApp.fetch('https://fcm.googleapis.com/v1/projects/' + pid + '/messages:send', {method: 'post', contentType: 'application/json', muteHttpExceptions: true, headers: {Authorization: 'Bearer ' + at},
+          payload: JSON.stringify({message: {token: d.f, data: {title: 'Rose Sweets', body: String(testMode ? 'تجربة التنبيه' : (msg || 'طلب جديد'))}, android: {priority: 'HIGH'}}})});
+        var cd = r.getResponseCode();
+        if (cd === 200) out.sent++; else { out.fail++; if (cd === 404 || cd === 400) dead[d.f] = 1; }
+      } catch (e2) { out.fail++; }
+    });
+    if (Object.keys(dead).length) setJson_('PUSH', pushList_().filter(function (d) { return !dead[d.f]; }));
+  } catch (e) { out.fail++; }
+  return out;
+}
+
+function fcmSend_(msg) {
+  var pid = props_().getProperty('FCM_PROJECT'), at = fcmAccess_();
+  if (!pid || !at) return {ok: false, cred: false};
+  var r = UrlFetchApp.fetch('https://fcm.googleapis.com/v1/projects/' + pid + '/messages:send', {method: 'post', contentType: 'application/json', muteHttpExceptions: true, headers: {Authorization: 'Bearer ' + at}, payload: JSON.stringify({message: msg})});
+  return {ok: r.getResponseCode() === 200, code: r.getResponseCode(), cred: true};
+}
+
+function custPush_(token, body) {
+  return fcmSend_({token: token, notification: {title: 'Rose Sweets', body: body}, data: {k: 'c'}, android: {priority: 'HIGH', notification: {channel_id: 'cust'}}});
+}
+
+function topicPush_(topic, title, body) {
+  return fcmSend_({topic: topic, notification: {title: String(title || 'Rose Sweets').slice(0, 60), body: String(body || '').slice(0, 200) || 'عرض جديد'}, data: {k: 'c'}, android: {priority: 'HIGH', notification: {channel_id: 'cust'}}});
+}

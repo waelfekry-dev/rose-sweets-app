@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvYWMtc2F2ZScsIGZ1bmN0aW9uICgpIHsKCmZ1bmN0aW9uIGFjU2F2ZSgpe3ZhciBtPSQoJ2FjbScpLG49JCgnYWNfbicpLnZhbHVlLnRyaW0oKS5zbGljZSgwLDYwKSxwcj0kKCdhY19wJykudmFsdWUudHJpbSgpLHA9Jyc7bS5zdHlsZS5jb2xvcj0nJztpZihwcil7cD1waE5vcm0ocHIpO2lmKCFwKXttLnN0eWxlLmNvbG9yPScjYTAwJzttLnRleHRDb250ZW50PSfYsdmC2YUg2KfZhNmF2YjYqNin2YrZhCDZhdi0INi12K3ZititICgxMSDYsdmC2YUg2KjZitio2K/YoyDYqNmAIDAxMCDYo9mIIDAxMSDYo9mIIDAxMiDYo9mIIDAxNSkuJztyZXR1cm59fXZhciBnPWFjY0dldCgpO2cubj1uO2cucD1wO2FjY1B1dChnKTskKCdhY19wJykudmFsdWU9cDttLnRleHRDb250ZW50PSfYp9iq2K3Zgdi42Kog2KjZitin2YbYp9iq2YMg2LnZhNmJINin2YTZhdmI2KjYp9mK2YQg2K/Zhy4nfQpyZXR1cm4gW2FjU2F2ZV07Cn0pOwo=
+RoseApp.module('shop/ac-save', function () {
+
+function acSave(){var m=$('acm'),n=$('ac_n').value.trim().slice(0,60),pr=$('ac_p').value.trim(),p='';m.style.color='';if(pr){p=phNorm(pr);if(!p){m.style.color='#a00';m.textContent='رقم الموبايل مش صحيح (11 رقم بيبدأ بـ 010 أو 011 أو 012 أو 015).';return}}var g=accGet();g.n=n;g.p=p;accPut(g);$('ac_p').value=p;m.textContent='اتحفظت بياناتك على الموبايل ده.'}
+return [acSave];
+});

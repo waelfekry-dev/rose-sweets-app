@@ -1,1 +1,11 @@
-LyoqCiAqIEFjdGlvbiBgaW1nYjY0YC4KICogUm91dGVyOiBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzIChkaXNwYXRjaCB0YWJsZSkuCiAqLwpmdW5jdGlvbiBhY3RfaW1nYjY0KGIsIHNjLCBpbmZvKSB7CnZhciBpZmlkID0gU3RyaW5nKGIuaWQgfHwgJycpLnJlcGxhY2UoL1teQS1aYS16MC05Xy1dL2csICcnKS5zbGljZSgwLCA2MCk7CiAgICAgIGlmICghaWZpZCkgcmV0dXJuIGpzb25fKHtvazogZmFsc2UsIGVycm9yOiAnaWQnfSk7CiAgICAgIHRyeSB7IHZhciBpZmIgPSBEcml2ZUFwcC5nZXRGaWxlQnlJZChpZmlkKS5nZXRCbG9iKCk7IHJldHVybiBqc29uXyh7b2s6IHRydWUsIGI2NDogVXRpbGl0aWVzLmJhc2U2NEVuY29kZShpZmIuZ2V0Qnl0ZXMoKSl9KTsgfSBjYXRjaCAoZTEpIHt9CiAgICAgIHRyeSB7IHZhciBpciA9IFVybEZldGNoQXBwLmZldGNoKCdodHRwczovL2xoMy5nb29nbGV1c2VyY29udGVudC5jb20vZC8nICsgaWZpZCArICc9dzkwMCcsIHttdXRlSHR0cEV4Y2VwdGlvbnM6IHRydWUsIGZvbGxvd1JlZGlyZWN0czogdHJ1ZX0pOyBpZiAoaXIuZ2V0UmVzcG9uc2VDb2RlKCkgPT09IDIwMCkgeyB2YXIgaWJsID0gaXIuZ2V0QmxvYigpOyBpZiAoU3RyaW5nKGlibC5nZXRDb250ZW50VHlwZSgpKS5pbmRleE9mKCdpbWFnZS8nKSA9PT0gMCAmJiBpYmwuZ2V0Qnl0ZXMoKS5sZW5ndGggPiAxMDAwKSByZXR1cm4ganNvbl8oe29rOiB0cnVlLCBiNjQ6IFV0aWxpdGllcy5iYXNlNjRFbmNvZGUoaWJsLmdldEJ5dGVzKCkpfSk7IH0gfSBjYXRjaCAoZTIpIHt9CiAgICAgIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ2ltZyd9KTsKfQo=
+/**
+ * Action `imgb64`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_imgb64(b, sc, info) {
+var ifid = String(b.id || '').replace(/[^A-Za-z0-9_-]/g, '').slice(0, 60);
+      if (!ifid) return json_({ok: false, error: 'id'});
+      try { var ifb = DriveApp.getFileById(ifid).getBlob(); return json_({ok: true, b64: Utilities.base64Encode(ifb.getBytes())}); } catch (e1) {}
+      try { var ir = UrlFetchApp.fetch('https://lh3.googleusercontent.com/d/' + ifid + '=w900', {muteHttpExceptions: true, followRedirects: true}); if (ir.getResponseCode() === 200) { var ibl = ir.getBlob(); if (String(ibl.getContentType()).indexOf('image/') === 0 && ibl.getBytes().length > 1000) return json_({ok: true, b64: Utilities.base64Encode(ibl.getBytes())}); } } catch (e2) {}
+      return json_({ok: false, error: 'img'});
+}

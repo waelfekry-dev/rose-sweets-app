@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL3JjcHQtY2xvc2UnLCBmdW5jdGlvbiAoKSB7CgpmdW5jdGlvbiByY3B0Q2xvc2UoKXtuYXZEcm9wKCdyY3B0Jyk7JCgncmNwdCcpLmNsYXNzTGlzdC5yZW1vdmUoJ3Nob3cnKX0KcmV0dXJuIFtyY3B0Q2xvc2VdOwp9KTsK
+RoseApp.module('admin/rcpt-close', function () {
+
+function rcptClose(){navDrop('rcpt');$('rcpt').classList.remove('show')}
+return [rcptClose];
+});

@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL29yZC1yZWonLCBmdW5jdGlvbiAoKSB7CgpmdW5jdGlvbiBvcmRSZWooaWQpe2lmKCFjb25maXJtKCfYsdmB2LYg2KfZhNiq2K3ZiNmK2YTYnyDYp9mE2LfZhNioINmH2YrZgdi22YQg2KjYr9mI2YYg2K/Zgdi5INmI2KfZhNi52YXZitmEINmH2YrYtNmI2YEgwqvYp9mE2KrYrdmI2YrZhCDZhdinINin2KrYo9mD2K/YtMK7LicpKXJldHVybjtvcmRQYXkoaWQsJ3JlaicpfQpyZXR1cm4gW29yZFJlal07Cn0pOwo=
+RoseApp.module('admin/ord-rej', function () {
+
+function ordRej(id){if(!confirm('رفض التحويل؟ الطلب هيفضل بدون دفع والعميل هيشوف «التحويل ما اتأكدش».'))return;ordPay(id,'rej')}
+return [ordRej];
+});

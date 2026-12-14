@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2F1ZC1yc3QnLCBmdW5jdGlvbiAoKSB7Cgphc3luYyBmdW5jdGlvbiBhdWRSc3QoKXtjb25zdCBtPSQoJ2F1ZG0nKTttLnRleHRDb250ZW50PSfYrNin2LHZiiDYp9mE2LHYrNmI2Lkg2YTZhNi12YjYqiDYp9mE2KPYtdmE2YouLi4nO2NvbnN0IHI9YXdhaXQgYXBpUG9zdCh7YWN0aW9uOidhdWRjbGVhcicsdG9rZW46dG9rKCl9KTttLnRleHRDb250ZW50PXImJnIub2s/J9ix2KzYuSDYp9mE2LXZiNiqINin2YTYo9i12YTZiiDinIUnOihyJiZyLmVycm9yPT09J2F1dGgnPyfYp9mG2KrZh9iqINi12YTYp9it2YrYqSDYp9mE2K/YrtmI2YQuINin2LHYrNi5INmI2KfYr9iu2YQg2KrYp9mG2YonOifZhdin2K3YtdmE2LQuINis2LHZkdioINiq2KfZhtmKJyl9CnJldHVybiBbYXVkUnN0XTsKfSk7Cg==
+RoseApp.module('admin/aud-rst', function () {
+
+async function audRst(){const m=$('audm');m.textContent='جاري الرجوع للصوت الأصلي...';const r=await apiPost({action:'audclear',token:tok()});m.textContent=r&&r.ok?'رجع الصوت الأصلي ✅':(r&&r.error==='auth'?'انتهت صلاحية الدخول. ارجع وادخل تاني':'ماحصلش. جرّب تاني')}
+return [audRst];
+});

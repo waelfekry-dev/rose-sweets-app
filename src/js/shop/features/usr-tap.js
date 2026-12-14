@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvdXNyLXRhcCcsIGZ1bmN0aW9uICgpIHsKCmZ1bmN0aW9uIHVzclRhcCgpe3ZhciBuPURhdGUubm93KCk7X3V0LnB1c2gobik7X3V0PV91dC5maWx0ZXIoZnVuY3Rpb24oeCl7cmV0dXJuIG4teDw0MDAwfSk7aWYoX3V0Lmxlbmd0aD49NSl7X3V0PVtdO3N3R29BZG1pbignYWNsPTEnKTtyZXR1cm59aWYoX3V0Lmxlbmd0aD49Mylzd1RvYXN0KCfZg9mF2ZHZhDogJytfdXQubGVuZ3RoKycg2YXZhiA1Jyl9CnJldHVybiBbdXNyVGFwXTsKfSk7Cg==
+RoseApp.module('shop/usr-tap', function () {
+
+function usrTap(){var n=Date.now();_ut.push(n);_ut=_ut.filter(function(x){return n-x<4000});if(_ut.length>=5){_ut=[];swGoAdmin('acl=1');return}if(_ut.length>=3)swToast('كمّل: '+_ut.length+' من 5')}
+return [usrTap];
+});

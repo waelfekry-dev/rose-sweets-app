@@ -1,1 +1,6 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvZ2FsJywgZnVuY3Rpb24gKCkgewoKZnVuY3Rpb24gZ2FsKG9uLGlkKXtpZighb24pe25hdkRyb3AoJ292Jyk7JCgnb3YnKS5jbGFzc05hbWU9J292JztyZXR1cm59dHJ5eyQoJ292Jykuc3R5bGUuekluZGV4PSc5MCd9Y2F0Y2goZSl7fWNvbnN0IGk9YnlJZFtpZF07aWYoIWl8fCFpLnBob3Rvcy5sZW5ndGgpeyQoJ292JykuY2xhc3NOYW1lPSdvdic7cmV0dXJufWlmKG5hdlN0W25hdlN0Lmxlbmd0aC0xXSE9PSdvdicpbmF2UHVzaCgnb3YnKTskKCdvdicpLmNsYXNzTmFtZT0nb3Ygc2hvdyc7CiQoJ2dhbCcpLmlubmVySFRNTD1pLnBob3Rvcy5tYXAoKHAsayk9PmA8aW1nIHNyYz0iJHtlc2MocCl9IiBhbHQ9IiR7ZXNjKGkubmFtZSl9ICR7aysxfSI+YCkuam9pbignJyk7JCgnZ2FsJykuZGF0YXNldC5pZD1pLmlkOyQoJ2dhbCcpLnNjcm9sbExlZnQ9MDtnYWxUKGksMCl9CnJldHVybiBbZ2FsXTsKfSk7Cg==
+RoseApp.module('shop/gal', function () {
+
+function gal(on,id){if(!on){navDrop('ov');$('ov').className='ov';return}try{$('ov').style.zIndex='90'}catch(e){}const i=byId[id];if(!i||!i.photos.length){$('ov').className='ov';return}if(navSt[navSt.length-1]!=='ov')navPush('ov');$('ov').className='ov show';
+$('gal').innerHTML=i.photos.map((p,k)=>`<img src="${esc(p)}" alt="${esc(i.name)} ${k+1}">`).join('');$('gal').dataset.id=i.id;$('gal').scrollLeft=0;galT(i,0)}
+return [gal];
+});

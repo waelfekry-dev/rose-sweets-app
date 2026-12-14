@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2FkLWRlbCcsIGZ1bmN0aW9uICgpIHsKCmFzeW5jIGZ1bmN0aW9uIGFkRGVsKGkpe2lmKCFjb25maXJtKCfYqtmF2LPYrSDYp9mE2KXYudmE2KfZhiDYr9mH2J8nKSlyZXR1cm47dmFyIGxpc3Q9QURTLnNsaWNlKCk7bGlzdC5zcGxpY2UoaSwxKTt2YXIgcj1hd2FpdCBhcGlQb3N0KHthY3Rpb246J2Fkc2V0Jyx0b2tlbjp0b2soKSxpdGVtczpsaXN0fSk7dmFyIG09JCgnYWRfbXNnJyk7aWYociYmci5vayl7QURTPUFycmF5LmlzQXJyYXkoci5saXN0KT9yLmxpc3Q6bGlzdDthZExpc3QoKTttLnN0eWxlLmNvbG9yPScjMGE3JzttLnRleHRDb250ZW50PSfYp9mE2KXYudmE2KfZhiDYp9iq2YXYs9itLid9ZWxzZXttLnN0eWxlLmNvbG9yPScjYTAwJzttLnRleHRDb250ZW50PSfZhdin2YLYr9ix2YbYp9i0INmG2YXYs9itLiDYrNix2ZHYqCDYqtin2YbZiid9fQpyZXR1cm4gW2FkRGVsXTsKfSk7Cg==
+RoseApp.module('admin/ad-del', function () {
+
+async function adDel(i){if(!confirm('تمسح الإعلان ده؟'))return;var list=ADS.slice();list.splice(i,1);var r=await apiPost({action:'adset',token:tok(),items:list});var m=$('ad_msg');if(r&&r.ok){ADS=Array.isArray(r.list)?r.list:list;adList();m.style.color='#0a7';m.textContent='الإعلان اتمسح.'}else{m.style.color='#a00';m.textContent='ماقدرناش نمسح. جرّب تاني'}}
+return [adDel];
+});

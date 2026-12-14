@@ -1,1 +1,9 @@
-LyoqCiAqIEFjdGlvbiBgc3RhdHNyZXNldGAuCiAqIFJvdXRlcjogc3JjL3NlcnZlci83NS1hcGktcG9zdC5qcyAoZGlzcGF0Y2ggdGFibGUpLgogKi8KZnVuY3Rpb24gYWN0X3N0YXRzcmVzZXQoYiwgc2MsIGluZm8pIHsKaWYgKHNjICE9PSAnZnVsbCcpIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ3Njb3BlJ30pOwogICAgICBzZXRKc29uXygnVlNUJywge2RheXM6IHt9LCBkZXY6IFtdLCBjdXN0OiBbXSwgb3JkOiAwLCBzaW5jZTogRGF0ZS5ub3coKX0pOyBzZXRKc29uXygnUkFURVMnLCBbXSk7CiAgICAgIHJldHVybiBqc29uXyh7b2s6IHRydWV9KTsKfQo=
+/**
+ * Action `statsreset`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_statsreset(b, sc, info) {
+if (sc !== 'full') return json_({ok: false, error: 'scope'});
+      setJson_('VST', {days: {}, dev: [], cust: [], ord: 0, since: Date.now()}); setJson_('RATES', []);
+      return json_({ok: true});
+}

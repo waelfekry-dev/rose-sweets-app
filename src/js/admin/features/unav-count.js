@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL3VuYXYtY291bnQnLCBmdW5jdGlvbiAoKSB7CgpmdW5jdGlvbiB1bmF2Q291bnQoKXt2YXIgbj11bmF2VGlja2VkKCkubGVuZ3RoLGI9JCgndW5hdnNhdmUnKTtpZihiKWIudGV4dENvbnRlbnQ9bj8oJ9ix2KzZkdi5ICcrbisnINi12YbZgSDZhdiq2KfYrSDZhNmE2LfZhNioJyk6J9ix2KzZkdi5INin2YTZhdi52YTZkdmFINmF2KrYp9itINmE2YTYt9mE2KgnfQpyZXR1cm4gW3VuYXZDb3VudF07Cn0pOwo=
+RoseApp.module('admin/unav-count', function () {
+
+function unavCount(){var n=unavTicked().length,b=$('unavsave');if(b)b.textContent=n?('رجّع '+n+' صنف متاح للطلب'):'رجّع المعلّم متاح للطلب'}
+return [unavCount];
+});

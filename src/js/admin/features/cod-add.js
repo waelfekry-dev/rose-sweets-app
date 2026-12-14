@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2NvZC1hZGQnLCBmdW5jdGlvbiAoKSB7CgpmdW5jdGlvbiBjb2RBZGQoKXtpZihDT0RMLmxlbmd0aD49MjApeyQoJ2NvZG1zZycpLnRleHRDb250ZW50PSfYp9mE2K3YryDYp9mE2KPZgti12YkgMjAg2YPZiNivLic7cmV0dXJufUNPREwucHVzaCh7YzonJyxwY3Q6MTAsZXhwOjB9KTtjb2REcmF3KCl9CnJldHVybiBbY29kQWRkXTsKfSk7Cg==
+RoseApp.module('admin/cod-add', function () {
+
+function codAdd(){if(CODL.length>=20){$('codmsg').textContent='الحد الأقصى 20 كود.';return}CODL.push({c:'',pct:10,exp:0});codDraw()}
+return [codAdd];
+});

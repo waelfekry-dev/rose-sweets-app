@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2N1c3Qtb3BlbicsIGZ1bmN0aW9uICgpIHsKCmZ1bmN0aW9uIGN1c3RPcGVuKCl7Y3VzdE1vZGUoJ2xvZ2luJyl9CnJldHVybiBbY3VzdE9wZW5dOwp9KTsK
+RoseApp.module('admin/cust-open', function () {
+
+function custOpen(){custMode('login')}
+return [custOpen];
+});

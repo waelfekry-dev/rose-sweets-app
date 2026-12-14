@@ -1,1 +1,24 @@
-LyoqCiAqIEFjdGlvbiBgYWRzZXRgLgogKiBSb3V0ZXI6IHNyYy9zZXJ2ZXIvNzUtYXBpLXBvc3QuanMgKGRpc3BhdGNoIHRhYmxlKS4KICovCmZ1bmN0aW9uIGFjdF9hZHNldChiLCBzYywgaW5mbykgewp2YXIgYXJhdyA9IEFycmF5LmlzQXJyYXkoYi5pdGVtcykgPyBiLml0ZW1zIDogbnVsbDsKICAgICAgaWYgKCFhcmF3IHx8IGFyYXcubGVuZ3RoID4gMjApIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ2l0ZW1zJ30pOwogICAgICB2YXIgYWwgPSBbXSwgYXNlZW4gPSB7fTsKICAgICAgZm9yICh2YXIgYWkgPSAwOyBhaSA8IGFyYXcubGVuZ3RoOyBhaSsrKSB7CiAgICAgICAgdmFyIGF4ID0gYXJhd1thaV0gfHwge307CiAgICAgICAgdmFyIGFpZCA9IFN0cmluZyhheC5pdGVtSWQgfHwgJycpLnJlcGxhY2UoL1teQS1aYS16MC05Xy1dL2csICcnKS5zbGljZSgwLCA0MCk7CiAgICAgICAgdmFyIGF0bCA9IFN0cmluZyhheC50IHx8ICcnKS5yZXBsYWNlKC9ccysvZywgJyAnKS50cmltKCkuc2xpY2UoMCwgNjApOwogICAgICAgIGlmICghYWlkIHx8ICFhdGwpIGNvbnRpbnVlOwogICAgICAgIHZhciBhaWQyID0gU3RyaW5nKGF4LmlkIHx8ICcnKS5yZXBsYWNlKC9bXkEtWmEtejAtOV8tXS9nLCAnJykuc2xpY2UoMCwgMjApOwogICAgICAgIGlmICghYWlkMiB8fCBhc2VlblthaWQyXSkgYWlkMiA9ICdhZCcgKyBub3dfKCkudG9TdHJpbmcoMzYpICsgYWk7CiAgICAgICAgYXNlZW5bYWlkMl0gPSAxOwogICAgICAgIHZhciBhc3ViID0gU3RyaW5nKGF4LnN1YiB8fCAnJykucmVwbGFjZSgvXHMrL2csICcgJykudHJpbSgpLnNsaWNlKDAsIDQwKTsKICAgICAgICB2YXIgYWltZyA9IFN0cmluZyhheC5pbWcgfHwgJycpLnRyaW0oKS5zbGljZSgwLCAzMDApOwogICAgICAgIGlmIChhaW1nICYmICEvXmh0dHBzOlwvXC9bYS16MC05Li1dKmdvb2dsZVwuY29tXC8vLnRlc3QoYWltZykpIGFpbWcgPSAnJzsKICAgICAgICBhbC5wdXNoKHtpZDogYWlkMiwgaXRlbUlkOiBhaWQsIHQ6IGF0bCwgc3ViOiBhc3ViLCBpbWc6IGFpbWcsIHB1YjogYXgucHViID09PSB0cnVlLCBleHA6IDAsIGs6IChheC5rID09PSAnYScgPyAnYScgOiAnbycpLCBwMTogKE51bWJlcihheC5wMSkgPiAwID8gTnVtYmVyKGF4LnAxKSA6IDApLCBwMjogKE51bWJlcihheC5wMikgPiAwID8gTnVtYmVyKGF4LnAyKSA6IDApfSk7CiAgICAgIH0KICAgICAgc2V0SnNvbl8oJ0FEUycsIGFsKTsKICAgICAgcmV0dXJuIGpzb25fKHtvazogdHJ1ZSwgbGlzdDogYWx9KTsKfQo=
+/**
+ * Action `adset`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_adset(b, sc, info) {
+var araw = Array.isArray(b.items) ? b.items : null;
+      if (!araw || araw.length > 20) return json_({ok: false, error: 'items'});
+      var al = [], aseen = {};
+      for (var ai = 0; ai < araw.length; ai++) {
+        var ax = araw[ai] || {};
+        var aid = String(ax.itemId || '').replace(/[^A-Za-z0-9_-]/g, '').slice(0, 40);
+        var atl = String(ax.t || '').replace(/\s+/g, ' ').trim().slice(0, 60);
+        if (!aid || !atl) continue;
+        var aid2 = String(ax.id || '').replace(/[^A-Za-z0-9_-]/g, '').slice(0, 20);
+        if (!aid2 || aseen[aid2]) aid2 = 'ad' + now_().toString(36) + ai;
+        aseen[aid2] = 1;
+        var asub = String(ax.sub || '').replace(/\s+/g, ' ').trim().slice(0, 40);
+        var aimg = String(ax.img || '').trim().slice(0, 300);
+        if (aimg && !/^https:\/\/[a-z0-9.-]*google\.com\//.test(aimg)) aimg = '';
+        al.push({id: aid2, itemId: aid, t: atl, sub: asub, img: aimg, pub: ax.pub === true, exp: 0, k: (ax.k === 'a' ? 'a' : 'o'), p1: (Number(ax.p1) > 0 ? Number(ax.p1) : 0), p2: (Number(ax.p2) > 0 ? Number(ax.p2) : 0)});
+      }
+      setJson_('ADS', al);
+      return json_({ok: true, list: al});
+}

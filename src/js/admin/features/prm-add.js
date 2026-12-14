@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL3BybS1hZGQnLCBmdW5jdGlvbiAoKSB7CgpmdW5jdGlvbiBwcm1BZGQoKXtpZihQUkwubGVuZ3RoPj0xMCl7cHJtTXNnKCfYp9mE2K3YryDYp9mE2KPZgti12YkgMTAg2KXYudmE2KfZhtin2KouJyxmYWxzZSk7cmV0dXJufXBybU1zZygnJyk7UFJFPXtpZHg6LTEsaXRlbXM6W10sY29kZTonJyxtOicnfTtwcm1EcmF3KCl9CnJldHVybiBbcHJtQWRkXTsKfSk7Cg==
+RoseApp.module('admin/prm-add', function () {
+
+function prmAdd(){if(PRL.length>=10){prmMsg('الحد الأقصى 10 إعلانات.',false);return}prmMsg('');PRE={idx:-1,items:[],code:'',m:''};prmDraw()}
+return [prmAdd];
+});

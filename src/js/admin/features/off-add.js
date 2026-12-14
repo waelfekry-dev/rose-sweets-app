@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL29mZi1hZGQnLCBmdW5jdGlvbiAoKSB7CgpmdW5jdGlvbiBvZmZBZGQoKXtpZihPRkZMLmxlbmd0aD49MTApeyQoJ29mZm1zZycpLnRleHRDb250ZW50PSfYp9mE2K3YryDYp9mE2KPZgti12YkgMTAg2LnYsdmI2LYuJztyZXR1cm59T0ZGTC5wdXNoKHtpZDonJyx0OicnLHg6JycsZXhwOjB9KTtvZmZEcmF3KCl9CnJldHVybiBbb2ZmQWRkXTsKfSk7Cg==
+RoseApp.module('admin/off-add', function () {
+
+function offAdd(){if(OFFL.length>=10){$('offmsg').textContent='الحد الأقصى 10 عروض.';return}OFFL.push({id:'',t:'',x:'',exp:0});offDraw()}
+return [offAdd];
+});

@@ -1,1 +1,6 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2EtdmVyaWZ5JywgZnVuY3Rpb24gKCkgewoKYXN5bmMgZnVuY3Rpb24gYVZlcmlmeSgpe2NvbnN0IHI9YXdhaXQgYXBpUG9zdCh7YWN0aW9uOidhY2N0dmVyaWZ5JyxlbWFpbDokKCdyX2VtJykudmFsdWUudHJpbSgpLGNvZGU6JCgncl92YycpLnZhbHVlLnRyaW0oKX0pOwppZihyJiZyLm9rKXskKCdhX2VtJykudmFsdWU9JCgncl9lbScpLnZhbHVlLnRyaW0oKTtwYWdlKCdhY2wnKTskKCdhX2VycicpLnN0eWxlLmNvbG9yPScjMDcwJzskKCdhX2VycicpLnRleHRDb250ZW50PSfYp9iq2YHYudmR2YQg2K3Ys9in2KjZgy4g2KfYr9iu2YQg2KjYp9mE2KXZitmF2YrZhCDZiNmD2YTZhdipINin2YTYs9ixLic7c2V0VGltZW91dCgoKT0+eyQoJ2FfZXJyJykuc3R5bGUuY29sb3I9JyNhMDAnfSw0MDAwKX1lbHNlICQoJ3JfZXJyJykudGV4dENvbnRlbnQ9YWVycihyKX0KcmV0dXJuIFthVmVyaWZ5XTsKfSk7Cg==
+RoseApp.module('admin/a-verify', function () {
+
+async function aVerify(){const r=await apiPost({action:'acctverify',email:$('r_em').value.trim(),code:$('r_vc').value.trim()});
+if(r&&r.ok){$('a_em').value=$('r_em').value.trim();page('acl');$('a_err').style.color='#070';$('a_err').textContent='اتفعّل حسابك. ادخل بالإيميل وكلمة السر.';setTimeout(()=>{$('a_err').style.color='#a00'},4000)}else $('r_err').textContent=aerr(r)}
+return [aVerify];
+});

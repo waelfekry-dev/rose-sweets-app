@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvcG0tdG9nJywgZnVuY3Rpb24gKCkgewoKZnVuY3Rpb24gcG1Ub2coayl7dmFyIGlkcz1bJ3ZmJywnbGsnXSxpLGIsbyxjLHc7Zm9yKGk9MDtpPGlkcy5sZW5ndGg7aSsrKXtiPSQoJ3BtYl8nK2lkc1tpXSk7bz0kKCdwbWhfJytpZHNbaV0pO3c9JCgncG13XycraWRzW2ldKTtpZighYnx8IW8pY29udGludWU7Yz1vLnF1ZXJ5U2VsZWN0b3IoJy5wbWMnKTt2YXIgb3Blbj0oaWRzW2ldPT09aykmJmIuc3R5bGUuZGlzcGxheT09PSdub25lJztiLnN0eWxlLmRpc3BsYXk9b3Blbj8nYmxvY2snOidub25lJztvLnNldEF0dHJpYnV0ZSgnYXJpYS1leHBhbmRlZCcsb3Blbj8ndHJ1ZSc6J2ZhbHNlJyk7aWYoYyljLnRleHRDb250ZW50PW9wZW4/J1x1MjMwNCc6JyYjODI1MDsnO2lmKHcpdy5jbGFzc0xpc3QudG9nZ2xlKCdvbicsb3Blbil9fQpyZXR1cm4gW3BtVG9nXTsKfSk7Cg==
+RoseApp.module('shop/pm-tog', function () {
+
+function pmTog(k){var ids=['vf','lk'],i,b,o,c,w;for(i=0;i<ids.length;i++){b=$('pmb_'+ids[i]);o=$('pmh_'+ids[i]);w=$('pmw_'+ids[i]);if(!b||!o)continue;c=o.querySelector('.pmc');var open=(ids[i]===k)&&b.style.display==='none';b.style.display=open?'block':'none';o.setAttribute('aria-expanded',open?'true':'false');if(c)c.textContent=open?'\u2304':'&#8250;';if(w)w.classList.toggle('on',open)}}
+return [pmTog];
+});

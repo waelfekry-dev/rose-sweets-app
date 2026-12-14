@@ -1,1 +1,6 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2EtcmVjb3ZlcicsIGZ1bmN0aW9uICgpIHsKCmFzeW5jIGZ1bmN0aW9uIGFSZWNvdmVyKCl7Y29uc3Qgcj1hd2FpdCBhcGlQb3N0KHthY3Rpb246J3JlY292ZXJkb25lJyxlbWFpbDokKCdmX2VtJykudmFsdWUudHJpbSgpLGNvZGU6JCgnZl9jb2RlJykudmFsdWUudHJpbSgpLHBhc3N3b3JkOiQoJ2ZfcHcnKS52YWx1ZX0pOwppZihyJiZyLm9rKXtwYWdlKCdhY2wnKTskKCdhX2VtJykudmFsdWU9JCgnZl9lbScpLnZhbHVlLnRyaW0oKTskKCdhX2VycicpLnN0eWxlLmNvbG9yPScjMDcwJzskKCdhX2VycicpLnRleHRDb250ZW50PSfZg9mE2YXYqSDYp9mE2LPYsSDYp9iq2LrZitix2KouINin2K/YrtmEINio2YrZh9inICjZhNin2YTZhdiv2YrYsTog2YXZhiDYr9iu2YjZhCDYp9mE2YXYr9mK2LEpLic7c2V0VGltZW91dCgoKT0+eyQoJ2FfZXJyJykuc3R5bGUuY29sb3I9JyNhMDAnfSw1MDAwKX1lbHNleyQoJ2ZfZXJyJykuc3R5bGUuY29sb3I9JyNhMDAnOyQoJ2ZfZXJyJykudGV4dENvbnRlbnQ9YWVycihyKX19CnJldHVybiBbYVJlY292ZXJdOwp9KTsK
+RoseApp.module('admin/a-recover', function () {
+
+async function aRecover(){const r=await apiPost({action:'recoverdone',email:$('f_em').value.trim(),code:$('f_code').value.trim(),password:$('f_pw').value});
+if(r&&r.ok){page('acl');$('a_em').value=$('f_em').value.trim();$('a_err').style.color='#070';$('a_err').textContent='كلمة السر اتغيرت. ادخل بيها (لالمدير: من دخول المدير).';setTimeout(()=>{$('a_err').style.color='#a00'},5000)}else{$('f_err').style.color='#a00';$('f_err').textContent=aerr(r)}}
+return [aRecover];
+});

@@ -1,1 +1,14 @@
-LyoqCiAqIEFjdGlvbiBgc3ViYWRkYC4KICogUm91dGVyOiBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzIChkaXNwYXRjaCB0YWJsZSkuCiAqLwpmdW5jdGlvbiBhY3Rfc3ViYWRkKGIsIHNjLCBpbmZvKSB7CnZhciBzcGggPSBub3JtUGhvbmVfKGIucGhvbmUpLCBzbSA9IE1hdGguZmxvb3IoTnVtYmVyKGIubW9udGhzKSk7IGlmICghc3BoKSByZXR1cm4ganNvbl8oe29rOiBmYWxzZSwgZXJyb3I6ICdwaG9uZSd9KTsKICAgICAgaWYgKCEoc20gPj0gMSAmJiBzbSA8PSAxMikpIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ21vbnRocyd9KTsKICAgICAgdmFyIHNsID0gZ2V0SnNvbl8oJ1NVQlMnLCBbXSkuZmlsdGVyKGZ1bmN0aW9uICh4KSB7IHJldHVybiB4LmV4cCA+IG5vd18oKSAtIDMwICogODY0MDAwMDA7IH0pLCBzeCA9IG51bGw7CiAgICAgIHNsLmZvckVhY2goZnVuY3Rpb24gKHgpIHsgaWYgKHgucCA9PT0gc3BoKSBzeCA9IHg7IH0pOwogICAgICBpZiAoIXN4KSB7IGlmIChzbC5sZW5ndGggPj0gNjApIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ2Z1bGwnfSk7IHN4ID0ge3A6IHNwaCwgbjogJycsIGV4cDogMH07IHNsLnB1c2goc3gpOyB9CiAgICAgIHN4Lm4gPSBTdHJpbmcoYi5uYW1lIHx8IHN4Lm4gfHwgJycpLnJlcGxhY2UoL1xzKy9nLCAnICcpLnRyaW0oKS5zbGljZSgwLCAzMCk7CiAgICAgIHN4LmV4cCA9IE1hdGgubWF4KHN4LmV4cCwgbm93XygpKSArIHNtICogMzAgKiA4NjQwMDAwMDsKICAgICAgc2V0SnNvbl8oJ1NVQlMnLCBzbCk7IHJldHVybiBqc29uXyh7b2s6IHRydWUsIHN1YnM6IHNsfSk7Cn0K
+/**
+ * Action `subadd`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_subadd(b, sc, info) {
+var sph = normPhone_(b.phone), sm = Math.floor(Number(b.months)); if (!sph) return json_({ok: false, error: 'phone'});
+      if (!(sm >= 1 && sm <= 12)) return json_({ok: false, error: 'months'});
+      var sl = getJson_('SUBS', []).filter(function (x) { return x.exp > now_() - 30 * 86400000; }), sx = null;
+      sl.forEach(function (x) { if (x.p === sph) sx = x; });
+      if (!sx) { if (sl.length >= 60) return json_({ok: false, error: 'full'}); sx = {p: sph, n: '', exp: 0}; sl.push(sx); }
+      sx.n = String(b.name || sx.n || '').replace(/\s+/g, ' ').trim().slice(0, 30);
+      sx.exp = Math.max(sx.exp, now_()) + sm * 30 * 86400000;
+      setJson_('SUBS', sl); return json_({ok: true, subs: sl});
+}

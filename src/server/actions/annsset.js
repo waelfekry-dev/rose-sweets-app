@@ -1,1 +1,14 @@
-LyoqCiAqIEFjdGlvbiBgYW5uc3NldGAuCiAqIFJvdXRlcjogc3JjL3NlcnZlci83NS1hcGktcG9zdC5qcyAoZGlzcGF0Y2ggdGFibGUpLgogKi8KZnVuY3Rpb24gYWN0X2FubnNzZXQoYiwgc2MsIGluZm8pIHsKdmFyIGFyYXcgPSBBcnJheS5pc0FycmF5KGIuaXRlbXMpID8gYi5pdGVtcyA6IG51bGw7CiAgICAgIGlmICghYXJhdykgcmV0dXJuIGpzb25fKHtvazogZmFsc2UsIGVycm9yOiAnaXRlbXMnfSk7CiAgICAgIHZhciBhbCA9IFtdOwogICAgICBmb3IgKHZhciBhaSA9IDA7IGFpIDwgYXJhdy5sZW5ndGg7IGFpKyspIHsgdmFyIGFzID0gU3RyaW5nKGFyYXdbYWldIHx8ICcnKS50cmltKCkuc2xpY2UoMCwgMzAwKTsgaWYgKGFzKSBhbC5wdXNoKGFzKTsgfQogICAgICBpZiAoYWwubGVuZ3RoID4gMTApIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ21heCd9KTsKICAgICAgc2V0SnNvbl8oJ0FOTlMnLCBhbCk7CiAgICAgIHByb3BzXygpLmRlbGV0ZVByb3BlcnR5KCdBTk4nKTsKICAgICAgcmV0dXJuIGpzb25fKHtvazogdHJ1ZSwgbGlzdDogYWx9KTsKfQo=
+/**
+ * Action `annsset`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_annsset(b, sc, info) {
+var araw = Array.isArray(b.items) ? b.items : null;
+      if (!araw) return json_({ok: false, error: 'items'});
+      var al = [];
+      for (var ai = 0; ai < araw.length; ai++) { var as = String(araw[ai] || '').trim().slice(0, 300); if (as) al.push(as); }
+      if (al.length > 10) return json_({ok: false, error: 'max'});
+      setJson_('ANNS', al);
+      props_().deleteProperty('ANN');
+      return json_({ok: true, list: al});
+}

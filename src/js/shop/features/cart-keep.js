@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvY2FydC1rZWVwJywgZnVuY3Rpb24gKCkgewoKZnVuY3Rpb24gY2FydEtlZXAoKXt0cnl7aWYoT2JqZWN0LmtleXMocSkubGVuZ3RoKUxTLnNldCgnc3dlZXRzX2NrJyxKU09OLnN0cmluZ2lmeSh7dDpEYXRlLm5vdygpLHE6cSxub3RlOigkKCdub3RlJyl8fHt9KS52YWx1ZXx8Jyd9KSk7ZWxzZSBMUy5zZXQoJ3N3ZWV0c19jaycsJycpfWNhdGNoKGUpe319CnJldHVybiBbY2FydEtlZXBdOwp9KTsK
+RoseApp.module('shop/cart-keep', function () {
+
+function cartKeep(){try{if(Object.keys(q).length)LS.set('sweets_ck',JSON.stringify({t:Date.now(),q:q,note:($('note')||{}).value||''}));else LS.set('sweets_ck','')}catch(e){}}
+return [cartKeep];
+});

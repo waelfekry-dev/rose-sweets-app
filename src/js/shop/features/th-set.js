@@ -1,1 +1,4 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvdGgtc2V0JywgZnVuY3Rpb24gKCkgewpmdW5jdGlvbiB0aFNldChuKXtpZighVEhbbl0pbj0ncm9zZSc7dHJ5e0xTLnNldCgnc3dlZXRzX3RoJyxuKX1jYXRjaChlKXt9dHJ5e2RvY3VtZW50LmRvY3VtZW50RWxlbWVudC5zdHlsZS5zZXRQcm9wZXJ0eSgnLS1icmFuZCcsVEhbbl0pfWNhdGNoKGUpe310cnl7X190aFN3ZWVwKG4pfWNhdGNoKGUpe31bXS5zbGljZS5jYWxsKGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3JBbGwoJy50aGMnKSkuZm9yRWFjaChmdW5jdGlvbihiKXtiLmNsYXNzTGlzdC50b2dnbGUoJ29uJyxiLmdldEF0dHJpYnV0ZSgnZGF0YS10aCcpPT09bil9KTt2YXIgbT1kb2N1bWVudC5nZXRFbGVtZW50QnlJZCgndGhtJyk7aWYobSltLnRleHRDb250ZW50PSfYp9mE2YTZiNmGINmF2K3ZgdmI2Lgg2LnZhNmJINis2YfYp9iy2YMnO30KcmV0dXJuIFt0aFNldF07Cn0pOwo=
+RoseApp.module('shop/th-set', function () {
+function thSet(n){if(!TH[n])n='rose';try{LS.set('sweets_th',n)}catch(e){}try{document.documentElement.style.setProperty('--brand',TH[n])}catch(e){}try{__thSweep(n)}catch(e){}[].slice.call(document.querySelectorAll('.thc')).forEach(function(b){b.classList.toggle('on',b.getAttribute('data-th')===n)});var m=document.getElementById('thm');if(m)m.textContent='اللون محفوظ على جهازك';}
+return [thSet];
+});

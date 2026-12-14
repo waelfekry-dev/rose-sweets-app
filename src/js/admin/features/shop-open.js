@@ -1,1 +1,7 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL3Nob3Atb3BlbicsIGZ1bmN0aW9uICgpIHsKCmFzeW5jIGZ1bmN0aW9uIHNob3BPcGVuKCl7Y29uc3QgbT0kKCdzaG9wX21zZycpO2lmKG0pbS50ZXh0Q29udGVudD0nJztjb25zdCB0PVNIT1AuYXBpVXJsP2F3YWl0IGFwaUdldCgpOm51bGw7Y29uc3Qgcz10JiZzaG9wRnJvbSh0KTtpZihzKXskKCdzaG9wX25hbWUnKS52YWx1ZT1zLm5hbWV8fCcnOyQoJ3Nob3Bfd2EnKS52YWx1ZT1zLndoYXRzYXBwfHwnJ319CgpmdW5jdGlvbiBzaG9wRnJvbSh0KXt0cnl7Y29uc3Qgaj1KU09OLnBhcnNlKHQpLHM9aiYmai5zaG9wO3JldHVybihzJiZ0eXBlb2Ygcz09PSdvYmplY3QnKT9zOm51bGx9Y2F0Y2goZSl7cmV0dXJuIG51bGx9fQpyZXR1cm4gW3Nob3BPcGVuLCBzaG9wRnJvbV07Cn0pOwo=
+RoseApp.module('admin/shop-open', function () {
+
+async function shopOpen(){const m=$('shop_msg');if(m)m.textContent='';const t=SHOP.apiUrl?await apiGet():null;const s=t&&shopFrom(t);if(s){$('shop_name').value=s.name||'';$('shop_wa').value=s.whatsapp||''}}
+
+function shopFrom(t){try{const j=JSON.parse(t),s=j&&j.shop;return(s&&typeof s==='object')?s:null}catch(e){return null}}
+return [shopOpen, shopFrom];
+});

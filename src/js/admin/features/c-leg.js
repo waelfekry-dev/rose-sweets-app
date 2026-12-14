@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2MtbGVnJywgZnVuY3Rpb24gKCkgewoKYXN5bmMgZnVuY3Rpb24gY0xlZygpe2lmKCFjb25maXJtKCfYqtmC2YHZhCDYr9iu2YjZhCDYp9mE2YXZiNi42YHZitmGINio2YPZhNmF2Kkg2KfZhNiz2LEg2KfZhNmF2LTYqtix2YPYqdifINmD2YQg2KfZhNmE2Yog2K/Yp9iu2YTZitmGINio2YrZh9inINmH2YrYrtix2KzZiNinLicpKXJldHVybjtjb25zdCByPWF3YWl0IGFwaVBvc3Qoe2FjdGlvbjonbGVnYWN5b2ZmJyx0b2tlbjp0b2soKX0pO2lmKHImJnIub2spYWNtT3BlbigpO2Vsc2UgJCgnY19lcnInKS50ZXh0Q29udGVudD1hZXJyKHIpfQpyZXR1cm4gW2NMZWddOwp9KTsK
+RoseApp.module('admin/c-leg', function () {
+
+async function cLeg(){if(!confirm('تقفل دخول الموظفين بكلمة السر المشتركة؟ كل اللي داخلين بيها هيخرجوا.'))return;const r=await apiPost({action:'legacyoff',token:tok()});if(r&&r.ok)acmOpen();else $('c_err').textContent=aerr(r)}
+return [cLeg];
+});

@@ -1,1 +1,15 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvY2hwdy1zYXZlJywgZnVuY3Rpb24gKCkgewoKYXN5bmMgZnVuY3Rpb24gY2hwd1NhdmUoYnRuKXt2YXIgbT0kKCdjcHdfbXNnJyk7dmFyIG89JCgnY3B3X29sZCcpLG4xPSQoJ2Nwd19uZXcnKSxuMj0kKCdjcHdfbmV3MicpOwogaWYoIW98fCFuMXx8IW4yKXJldHVybjt2YXIgYT1TdHJpbmcoby52YWx1ZXx8JycpLGI9U3RyaW5nKG4xLnZhbHVlfHwnJyksYz1TdHJpbmcobjIudmFsdWV8fCcnKTsKIGlmKCFhfHwhYil7bS5zdHlsZS5jb2xvcj0nI2EwMCc7bS50ZXh0Q29udGVudD0n2KfZg9iq2Kgg2YPZhNmF2Kkg2KfZhNmF2LHZiNixINin2YTYrdin2YTZitipINmI2KfZhNis2K/Zitiv2KkuJztyZXR1cm59CiBpZihiIT09Yyl7bS5zdHlsZS5jb2xvcj0nI2EwMCc7bS50ZXh0Q29udGVudD0n2YPZhNmF2Kkg2KfZhNmF2LHZiNixINin2YTYrNiv2YrYr9ipINmF2LQg2YXYqti32KfYqNmC2KkuJztyZXR1cm59CiBpZihiLmxlbmd0aDw2KXttLnN0eWxlLmNvbG9yPScjYTAwJzttLnRleHRDb250ZW50PSfZg9mE2YXYqSDYp9mE2YXYsdmI2LEg2YTYp9iy2YUgNiDYrdix2YjZgSDYudmE2Ykg2KfZhNij2YLZhC4nO3JldHVybn0KIHZhciBwaD0nJzt0cnl7cGg9U3RyaW5nKExTLmdldCgnc3dlZXRzX3BoJyl8fCcnKX1jYXRjaChlKXt9CiBidG4uZGlzYWJsZWQ9dHJ1ZTttLnN0eWxlLmNvbG9yPScnO20udGV4dENvbnRlbnQ9J9io2YrYrdmB2LguLi4nOwogdmFyIHI9bnVsbDt0cnl7cj1hd2FpdCBhcGlQb3N0KHthY3Rpb246J2N1c3RjaHB3JyxwaG9uZTpwaCxvbGQ6YSxwYXNzd29yZDpifSl9Y2F0Y2goZSl7fQogYnRuLmRpc2FibGVkPWZhbHNlOwogaWYociYmci5vayl7bS5zdHlsZS5jb2xvcj0nIzE0NDUxZic7bS50ZXh0Q29udGVudD0n2KfYqti62YrZkdix2Kog2YPZhNmF2Kkg2KfZhNmF2LHZiNixLic7by52YWx1ZT0nJztuMS52YWx1ZT0nJztuMi52YWx1ZT0nJ30KIGVsc2V7bS5zdHlsZS5jb2xvcj0nI2EwMCc7bS50ZXh0Q29udGVudD0ociYmci5lcnJvcik/KCfZhdi0INin2KrYudmF2YTYqjogJytyLmVycm9yKTon2K3YtdmEINiu2LfYo9iMINis2LHZkdioINiq2KfZhtmKLid9fQpyZXR1cm4gW2NocHdTYXZlXTsKfSk7Cg==
+RoseApp.module('shop/chpw-save', function () {
+
+async function chpwSave(btn){var m=$('cpw_msg');var o=$('cpw_old'),n1=$('cpw_new'),n2=$('cpw_new2');
+ if(!o||!n1||!n2)return;var a=String(o.value||''),b=String(n1.value||''),c=String(n2.value||'');
+ if(!a||!b){m.style.color='#a00';m.textContent='اكتب كلمة المرور الحالية والجديدة.';return}
+ if(b!==c){m.style.color='#a00';m.textContent='كلمة المرور الجديدة مش متطابقة.';return}
+ if(b.length<6){m.style.color='#a00';m.textContent='كلمة المرور لازم 6 حروف على الأقل.';return}
+ var ph='';try{ph=String(LS.get('sweets_ph')||'')}catch(e){}
+ btn.disabled=true;m.style.color='';m.textContent='بيحفظ...';
+ var r=null;try{r=await apiPost({action:'custchpw',phone:ph,old:a,password:b})}catch(e){}
+ btn.disabled=false;
+ if(r&&r.ok){m.style.color='#14451f';m.textContent='اتغيّرت كلمة المرور.';o.value='';n1.value='';n2.value=''}
+ else{m.style.color='#a00';m.textContent=(r&&r.error)?('مش اتعملت: '+r.error):'حصل خطأ، جرّب تاني.'}}
+return [chpwSave];
+});

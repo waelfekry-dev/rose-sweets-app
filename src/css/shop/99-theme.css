@@ -1,1 +1,119 @@
-LyogPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CiAgIFJPU0UgdGhlbWUgbGF5ZXIg4oCUIG9uZSBmaWxlLCBsb2FkZWQgbGFzdCwgc28gaXQgb25seSByZXN0eWxlcy4KICAgUGFsZXR0ZTogbmF2eSBzdXJmYWNlLCBibHVlIHByaW1hcnksIGdyZWVuID0gZG9uZSwgYW1iZXIgPSB3YWl0aW5nLgogICBEZXB0aDogc29mdCBjYXJkIHNoYWRvd3MsIHJhaXNlZCBidXR0b25zIHRoYXQgcHJlc3MgaW4gb24gdGFwLgogICA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0gKi8KOnJvb3QgewogIC0tcm9zZS1uYXZ5OiAjMGIxYjMzOwogIC0tcm9zZS1uYXZ5LTI6ICMxNDI5NGE7CiAgLS1yb3NlLWJsdWU6ICMyZjZiZmY7CiAgLS1yb3NlLWJsdWUtMjogIzIzNTRkODsKICAtLXJvc2UtZ3JlZW46ICMxN2E2NzM7CiAgLS1yb3NlLWFtYmVyOiAjZjVhNTI0OwogIC0tcm9zZS1iZzogI2VlZjJmODsKICAtLXJvc2Utc3VyZmFjZTogI2ZmZmZmZjsKICAtLXJvc2UtdGV4dDogIzBmMWIyZDsKICAtLXJvc2UtbXV0ZWQ6ICM2NDc0OGI7CiAgLS1yb3NlLWxpbmU6ICNkYmUzZWY7CiAgLS1yb3NlLXItbGc6IDE4cHg7CiAgLS1yb3NlLXItbWQ6IDE0cHg7CiAgLS1yb3NlLXItc206IDEwcHg7CiAgLS1yb3NlLXNoLTE6IDAgMXB4IDJweCByZ2JhKDE1LCAyNywgNDUsIC4wNiksIDAgOHB4IDIwcHggcmdiYSgxNSwgMjcsIDQ1LCAuMDcpOwogIC0tcm9zZS1zaC0yOiAwIDJweCA2cHggcmdiYSgxNSwgMjcsIDQ1LCAuMTApLCAwIDE2cHggMzRweCByZ2JhKDE1LCAyNywgNDUsIC4xMCk7CiAgLS1yb3NlLXN1cmZhY2UtZ3JhZDogbGluZWFyLWdyYWRpZW50KDE4MGRlZywgI2ZmZmZmZiAwJSwgI2Y2ZjlmZSAxMDAlKTsKICAtLXJvc2UtcHJpbWFyeS1ncmFkOiBsaW5lYXItZ3JhZGllbnQoMTgwZGVnLCAjM2Y3OWZmIDAlLCAjMjM1NGQ4IDEwMCUpOwogIC0tcm9zZS1mb250OiAiQ2Fpcm8iLCAiVGFqYXdhbCIsICJTZWdvZSBVSSIsIHN5c3RlbS11aSwgVGFob21hLCBzYW5zLXNlcmlmOwp9CgpodG1sLCBib2R5IHsKICBiYWNrZ3JvdW5kOiB2YXIoLS1yb3NlLWJnKSAhaW1wb3J0YW50OwogIGNvbG9yOiB2YXIoLS1yb3NlLXRleHQpOwogIGZvbnQtZmFtaWx5OiB2YXIoLS1yb3NlLWZvbnQpOwogIC13ZWJraXQtZm9udC1zbW9vdGhpbmc6IGFudGlhbGlhc2VkOwogIGxldHRlci1zcGFjaW5nOiAwOwp9CgpoZWFkZXIgewogIGJhY2tncm91bmQ6IGxpbmVhci1ncmFkaWVudCgxODBkZWcsIHZhcigtLXJvc2UtbmF2eSkgMCUsIHZhcigtLXJvc2UtbmF2eS0yKSAxMDAlKSAhaW1wb3J0YW50OwogIGJveC1zaGFkb3c6IDAgNnB4IDE4cHggcmdiYSgxMSwgMjcsIDUxLCAuMjgpOwp9CgovKiBjYXJkcyBhbmQgcmFpc2VkIHN1cmZhY2VzICovCi5jYXJkLCAudGlsZSwgLnN1bWNhcmQsIC5zaG9wY2FyZCwgLm9mZmMsIC5ib3gsIC5zZ3IsIC5jcm93LCAuc3JvdywgLnJieCwgLnBzcSwgLnBheXNlZyB7CiAgYmFja2dyb3VuZDogdmFyKC0tcm9zZS1zdXJmYWNlLWdyYWQpICFpbXBvcnRhbnQ7CiAgYm9yZGVyOiAxcHggc29saWQgdmFyKC0tcm9zZS1saW5lKSAhaW1wb3J0YW50OwogIGJvcmRlci1yYWRpdXM6IHZhcigtLXJvc2Utci1sZykgIWltcG9ydGFudDsKICBib3gtc2hhZG93OiB2YXIoLS1yb3NlLXNoLTEpICFpbXBvcnRhbnQ7Cn0KCi8qIGJ1dHRvbnM6IHJhaXNlZCwgcHJlc3MgaW4gb24gdGFwLCBjbGVhciBkb25lIHN0YXRlICovCi5idG4sIC5zZWMsIC5oYnRuLCAubnYsIC5iYWRnZSwgLmFidG4sIC51YnRuIHsKICBmb250LWZhbWlseTogdmFyKC0tcm9zZS1mb250KSAhaW1wb3J0YW50OwogIGJvcmRlci1yYWRpdXM6IHZhcigtLXJvc2Utci1tZCkgIWltcG9ydGFudDsKICB0cmFuc2l0aW9uOiB0cmFuc2Zvcm0gLjEycyBlYXNlLCBib3gtc2hhZG93IC4xMnMgZWFzZSwgZmlsdGVyIC4xMnMgZWFzZTsKfQoKLmJ0biB7CiAgYmFja2dyb3VuZDogdmFyKC0tcm9zZS1wcmltYXJ5LWdyYWQpICFpbXBvcnRhbnQ7CiAgY29sb3I6ICNmZmYgIWltcG9ydGFudDsKICBib3JkZXI6IDFweCBzb2xpZCByZ2JhKDI1NSwgMjU1LCAyNTUsIC4xOCkgIWltcG9ydGFudDsKICBib3gtc2hhZG93OiAwIDFweCAwIHJnYmEoMjU1LCAyNTUsIDI1NSwgLjIyKSBpbnNldCwgMCA2cHggMTRweCByZ2JhKDM1LCA4NCwgMjE2LCAuMjgpICFpbXBvcnRhbnQ7CiAgZm9udC13ZWlnaHQ6IDcwMDsKfQoKLmJ0bi5zZWMsIC5zZWMgewogIGJhY2tncm91bmQ6IHZhcigtLXJvc2Utc3VyZmFjZS1ncmFkKSAhaW1wb3J0YW50OwogIGNvbG9yOiB2YXIoLS1yb3NlLXRleHQpICFpbXBvcnRhbnQ7CiAgYm9yZGVyOiAxcHggc29saWQgdmFyKC0tcm9zZS1saW5lKSAhaW1wb3J0YW50OwogIGJveC1zaGFkb3c6IDAgMXB4IDAgI2ZmZiBpbnNldCwgdmFyKC0tcm9zZS1zaC0xKSAhaW1wb3J0YW50Owp9CgouYnRuOmFjdGl2ZSwgLnNlYzphY3RpdmUsIC5oYnRuOmFjdGl2ZSwgLm52OmFjdGl2ZSwgLmFidG46YWN0aXZlLCAudWJ0bjphY3RpdmUgewogIHRyYW5zZm9ybTogdHJhbnNsYXRlWSgycHgpOwogIGJveC1zaGFkb3c6IDAgMXB4IDJweCByZ2JhKDE1LCAyNywgNDUsIC4xOCkgIWltcG9ydGFudDsKICBmaWx0ZXI6IHNhdHVyYXRlKC45Nik7Cn0KCi5idG5bZGlzYWJsZWRdLCAuYnRuLmlzLWRvbmUsIC5idG4ub2sgewogIGJhY2tncm91bmQ6IGxpbmVhci1ncmFkaWVudCgxODBkZWcsICMxZmJmODUgMCUsIHZhcigtLXJvc2UtZ3JlZW4pIDEwMCUpICFpbXBvcnRhbnQ7CiAgb3BhY2l0eTogMSAhaW1wb3J0YW50OwogIGNvbG9yOiAjZmZmICFpbXBvcnRhbnQ7Cn0KCi5idG5bZGlzYWJsZWRdOm5vdCgub2spOm5vdCguaXMtZG9uZSkgewogIGJhY2tncm91bmQ6ICNkZmU2ZjAgIWltcG9ydGFudDsKICBjb2xvcjogdmFyKC0tcm9zZS1tdXRlZCkgIWltcG9ydGFudDsKICBib3gtc2hhZG93OiBub25lICFpbXBvcnRhbnQ7Cn0KCi8qIGJvdHRvbSBuYXZpZ2F0aW9uICovCi5udiB7CiAgYm9yZGVyLXJhZGl1czogdmFyKC0tcm9zZS1yLW1kKSAhaW1wb3J0YW50OwogIGNvbG9yOiByZ2JhKDI1NSwgMjU1LCAyNTUsIC44MikgIWltcG9ydGFudDsKfQoubnYub24gewogIGJhY2tncm91bmQ6IHJnYmEoMjU1LCAyNTUsIDI1NSwgLjE0KSAhaW1wb3J0YW50OwogIGNvbG9yOiAjZmZmICFpbXBvcnRhbnQ7CiAgYm94LXNoYWRvdzogMCAxcHggMCByZ2JhKDI1NSwgMjU1LCAyNTUsIC4yNSkgaW5zZXQgIWltcG9ydGFudDsKfQoKLyogZm9ybSBmaWVsZHMgKi8KaW5wdXQsIHNlbGVjdCwgdGV4dGFyZWEgewogIGZvbnQtZmFtaWx5OiB2YXIoLS1yb3NlLWZvbnQpICFpbXBvcnRhbnQ7CiAgYm9yZGVyLXJhZGl1czogdmFyKC0tcm9zZS1yLXNtKSAhaW1wb3J0YW50OwogIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLXJvc2UtbGluZSkgIWltcG9ydGFudDsKICBiYWNrZ3JvdW5kOiAjZmZmICFpbXBvcnRhbnQ7CiAgY29sb3I6IHZhcigtLXJvc2UtdGV4dCkgIWltcG9ydGFudDsKfQppbnB1dDpmb2N1cywgc2VsZWN0OmZvY3VzLCB0ZXh0YXJlYTpmb2N1cyB7CiAgYm9yZGVyLWNvbG9yOiB2YXIoLS1yb3NlLWJsdWUpICFpbXBvcnRhbnQ7CiAgYm94LXNoYWRvdzogMCAwIDAgM3B4IHJnYmEoNDcsIDEwNywgMjU1LCAuMTYpICFpbXBvcnRhbnQ7CiAgb3V0bGluZTogbm9uZSAhaW1wb3J0YW50Owp9CgovKiBzbWFsbCBwcmludCBhbmQgc3RhdHVzIGNoaXBzICovCi5maW5lIHsgY29sb3I6IHZhcigtLXJvc2UtbXV0ZWQpICFpbXBvcnRhbnQ7IH0KLmJkZyB7IGJhY2tncm91bmQ6IHZhcigtLXJvc2UtYW1iZXIpICFpbXBvcnRhbnQ7IGNvbG9yOiAjMjMxODBhICFpbXBvcnRhbnQ7IH0KCi8qIHNlY3Rpb25zIHNwYWNpbmcgKi8KLnBhZ2UgeyBwYWRkaW5nLWJvdHRvbTogOTZweDsgfQo=
+/* ============================================================
+   ROSE theme layer — one file, loaded last, so it only restyles.
+   Palette: navy surface, blue primary, green = done, amber = waiting.
+   Depth: soft card shadows, raised buttons that press in on tap.
+   ============================================================ */
+:root {
+  --rose-navy: #0b1b33;
+  --rose-navy-2: #14294a;
+  --rose-blue: #2f6bff;
+  --rose-blue-2: #2354d8;
+  --rose-green: #17a673;
+  --rose-amber: #f5a524;
+  --rose-bg: #eef2f8;
+  --rose-surface: #ffffff;
+  --rose-text: #0f1b2d;
+  --rose-muted: #64748b;
+  --rose-line: #dbe3ef;
+  --rose-r-lg: 18px;
+  --rose-r-md: 14px;
+  --rose-r-sm: 10px;
+  --rose-sh-1: 0 1px 2px rgba(15, 27, 45, .06), 0 8px 20px rgba(15, 27, 45, .07);
+  --rose-sh-2: 0 2px 6px rgba(15, 27, 45, .10), 0 16px 34px rgba(15, 27, 45, .10);
+  --rose-surface-grad: linear-gradient(180deg, #ffffff 0%, #f6f9fe 100%);
+  --rose-primary-grad: linear-gradient(180deg, #3f79ff 0%, #2354d8 100%);
+  --rose-font: "Cairo", "Tajawal", "Segoe UI", system-ui, Tahoma, sans-serif;
+}
+
+html, body {
+  background: var(--rose-bg) !important;
+  color: var(--rose-text);
+  font-family: var(--rose-font);
+  -webkit-font-smoothing: antialiased;
+  letter-spacing: 0;
+}
+
+header {
+  background: linear-gradient(180deg, var(--rose-navy) 0%, var(--rose-navy-2) 100%) !important;
+  box-shadow: 0 6px 18px rgba(11, 27, 51, .28);
+}
+
+/* cards and raised surfaces */
+.card, .tile, .sumcard, .shopcard, .offc, .box, .sgr, .crow, .srow, .rbx, .psq, .payseg {
+  background: var(--rose-surface-grad) !important;
+  border: 1px solid var(--rose-line) !important;
+  border-radius: var(--rose-r-lg) !important;
+  box-shadow: var(--rose-sh-1) !important;
+}
+
+/* buttons: raised, press in on tap, clear done state */
+.btn, .sec, .hbtn, .nv, .badge, .abtn, .ubtn {
+  font-family: var(--rose-font) !important;
+  border-radius: var(--rose-r-md) !important;
+  transition: transform .12s ease, box-shadow .12s ease, filter .12s ease;
+}
+
+.btn {
+  background: var(--rose-primary-grad) !important;
+  color: #fff !important;
+  border: 1px solid rgba(255, 255, 255, .18) !important;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, .22) inset, 0 6px 14px rgba(35, 84, 216, .28) !important;
+  font-weight: 700;
+}
+
+.btn.sec, .sec {
+  background: var(--rose-surface-grad) !important;
+  color: var(--rose-text) !important;
+  border: 1px solid var(--rose-line) !important;
+  box-shadow: 0 1px 0 #fff inset, var(--rose-sh-1) !important;
+}
+
+.btn:active, .sec:active, .hbtn:active, .nv:active, .abtn:active, .ubtn:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 2px rgba(15, 27, 45, .18) !important;
+  filter: saturate(.96);
+}
+
+.btn[disabled], .btn.is-done, .btn.ok {
+  background: linear-gradient(180deg, #1fbf85 0%, var(--rose-green) 100%) !important;
+  opacity: 1 !important;
+  color: #fff !important;
+}
+
+.btn[disabled]:not(.ok):not(.is-done) {
+  background: #dfe6f0 !important;
+  color: var(--rose-muted) !important;
+  box-shadow: none !important;
+}
+
+/* bottom navigation */
+.nv {
+  border-radius: var(--rose-r-md) !important;
+  color: rgba(255, 255, 255, .82) !important;
+}
+.nv.on {
+  background: rgba(255, 255, 255, .14) !important;
+  color: #fff !important;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, .25) inset !important;
+}
+
+/* form fields */
+input, select, textarea {
+  font-family: var(--rose-font) !important;
+  border-radius: var(--rose-r-sm) !important;
+  border: 1px solid var(--rose-line) !important;
+  background: #fff !important;
+  color: var(--rose-text) !important;
+}
+input:focus, select:focus, textarea:focus {
+  border-color: var(--rose-blue) !important;
+  box-shadow: 0 0 0 3px rgba(47, 107, 255, .16) !important;
+  outline: none !important;
+}
+
+/* small print and status chips */
+.fine { color: var(--rose-muted) !important; }
+.bdg { background: var(--rose-amber) !important; color: #23180a !important; }
+
+/* sections spacing */
+.page { padding-bottom: 96px; }

@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvcmF0ZS1zdGFyJywgZnVuY3Rpb24gKCkgewoKZnVuY3Rpb24gcmF0ZVN0YXIoZWwsbil7dmFyIGQ9ZWwuY2xvc2VzdCgnLnJhdGU1Jyk7aWYoZC5kYXRhc2V0LmRvbmUpcmV0dXJuO2QuZGF0YXNldC5zPW47dmFyIGJ0PWQucXVlcnlTZWxlY3RvcignYnV0dG9uJyk7aWYoYnQpe2J0LmRpc2FibGVkPWZhbHNlO2J0LnN0eWxlLm9wYWNpdHk9JzEnfWQucXVlcnlTZWxlY3RvckFsbCgnLnN0YXJzIHNwYW4nKS5mb3JFYWNoKGZ1bmN0aW9uKHgpe3guc3R5bGUuY29sb3I9TnVtYmVyKHguZGF0YXNldC5uKTw9bj8nI2Y1YTQwMCc6JyNiYmInfSl9CnJldHVybiBbcmF0ZVN0YXJdOwp9KTsK
+RoseApp.module('shop/rate-star', function () {
+
+function rateStar(el,n){var d=el.closest('.rate5');if(d.dataset.done)return;d.dataset.s=n;var bt=d.querySelector('button');if(bt){bt.disabled=false;bt.style.opacity='1'}d.querySelectorAll('.stars span').forEach(function(x){x.style.color=Number(x.dataset.n)<=n?'#f5a400':'#bbb'})}
+return [rateStar];
+});

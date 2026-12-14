@@ -1,1 +1,7 @@
-LyoqCiAqIEFjdGlvbiBgZHJhZnRkcm9wYC4KICogUm91dGVyOiBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzIChkaXNwYXRjaCB0YWJsZSkuCiAqLwpmdW5jdGlvbiBhY3RfZHJhZnRkcm9wKGIsIHNjLCBpbmZvKSB7CmRyb3BEcmFmdF8oKTsgcmV0dXJuIGpzb25fKHtvazogdHJ1ZX0pOwp9Cg==
+/**
+ * Action `draftdrop`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_draftdrop(b, sc, info) {
+dropDraft_(); return json_({ok: true});
+}

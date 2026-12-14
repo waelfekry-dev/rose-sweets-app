@@ -1,1 +1,7 @@
-LyoqCiAqIEFjdGlvbiBgY250ZXhgLgogKiBSb3V0ZXI6IHNyYy9zZXJ2ZXIvNzUtYXBpLXBvc3QuanMgKGRpc3BhdGNoIHRhYmxlKS4KICovCmZ1bmN0aW9uIGFjdF9jbnRleChiLCBzYywgaW5mbykgewppZiAoc2MgIT09ICdmdWxsJykgcmV0dXJuIGpzb25fKHsgb2s6IGZhbHNlLCBlcnJvcjogJ3Njb3BlJyB9KTsgcmV0dXJuIGpzb25fKGNudEV4XyhiKSk7Cn0K
+/**
+ * Action `cntex`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_cntex(b, sc, info) {
+if (sc !== 'full') return json_({ ok: false, error: 'scope' }); return json_(cntEx_(b));
+}

@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL3Ryay1zdG9wJywgZnVuY3Rpb24gKCkgewoKYXN5bmMgZnVuY3Rpb24gdHJrU3RvcCgpe3ZhciBpZD1UUksuaWQ7dHJ5e2lmKFRSSy5waSljbGVhckludGVydmFsKFRSSy5waSk7VFJLLnBpPW51bGw7aWYoVFJLLm5hdCYmd2luZG93Lk5hdGl2ZSYmTmF0aXZlLnRya1N0b3ApTmF0aXZlLnRya1N0b3AoKTtUUksubmF0PTB9Y2F0Y2goZSl7fXRyeXtpZihUUksud2lkIT1udWxsKW5hdmlnYXRvci5nZW9sb2NhdGlvbi5jbGVhcldhdGNoKFRSSy53aWQpfWNhdGNoKGUpe310cnl7aWYoVFJLLndsKVRSSy53bC5yZWxlYXNlKCl9Y2F0Y2goZSl7fVRSSy5pZD0nJztUUksud2lkPW51bGw7VFJLLndsPW51bGw7dHJrVWkoJycpO2lmKGlkKXt0cnl7YXdhaXQgYXBpUG9zdCh7YWN0aW9uOid0cmtzdG9wJyx0b2tlbjp0b2soKXx8c3RvaygpLGlkfSl9Y2F0Y2goZSl7fX19CnJldHVybiBbdHJrU3RvcF07Cn0pOwo=
+RoseApp.module('admin/trk-stop', function () {
+
+async function trkStop(){var id=TRK.id;try{if(TRK.pi)clearInterval(TRK.pi);TRK.pi=null;if(TRK.nat&&window.Native&&Native.trkStop)Native.trkStop();TRK.nat=0}catch(e){}try{if(TRK.wid!=null)navigator.geolocation.clearWatch(TRK.wid)}catch(e){}try{if(TRK.wl)TRK.wl.release()}catch(e){}TRK.id='';TRK.wid=null;TRK.wl=null;trkUi('');if(id){try{await apiPost({action:'trkstop',token:tok()||stok(),id})}catch(e){}}}
+return [trkStop];
+});

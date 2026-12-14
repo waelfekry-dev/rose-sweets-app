@@ -1,1 +1,7 @@
-aW1wb3J0IHsgdGVzdCB9IGZyb20gJ25vZGU6dGVzdCc7CmltcG9ydCB7IGNoZWNrTW9kdWxlIH0gZnJvbSAnLi4vLi4vaGVscGVycy9tb2R1bGVzLm1qcyc7Cgp0ZXN0KCdtb2R1bGUgc2hvcC9zZW5kLWRpcmVjdCBpcyBzZWxmLWNvbnRhaW5lZCcsICgpID0+IHsKICBjb25zdCB7IGZ1bmN0aW9ucyB9ID0gY2hlY2tNb2R1bGUoJ3NyYy9qcy9zaG9wL2ZlYXR1cmVzL3NlbmQtZGlyZWN0LmpzJywgJ3Nob3Avc2VuZC1kaXJlY3QnKTsKICBpZiAoIWZ1bmN0aW9ucy5sZW5ndGgpIHRocm93IG5ldyBFcnJvcignbW9kdWxlIHJlZ2lzdGVycyBubyBmdW5jdGlvbicpOwp9KTsK
+import { test } from 'node:test';
+import { checkModule } from '../../helpers/modules.mjs';
+
+test('module shop/send-direct is self-contained', () => {
+  const { functions } = checkModule('src/js/shop/features/send-direct.js', 'shop/send-direct');
+  if (!functions.length) throw new Error('module registers no function');
+});

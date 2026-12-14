@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3Avc3RnLXVwZCcsIGZ1bmN0aW9uICgpIHsKCmFzeW5jIGZ1bmN0aW9uIHN0Z1VwZChlbCl7dmFyIG09JCgnc3RndXBkJyk7aWYobSl7bS50ZXh0Q29udGVudD0n2KjZitiq2K3ZgtmCLi4uJ310cnl7YXdhaXQgcmVmcmVzaCgpfWNhdGNoKGUpe31pZihtKXttLnRleHRDb250ZW50PSfYp9iq2K3Yr9mR2KvYqiDinJMnfXRyeXtzd1RvYXN0KCfYp9iq2K3Yr9mR2KvYqiDinJMnKX1jYXRjaChlKXt9fQpyZXR1cm4gW3N0Z1VwZF07Cn0pOwo=
+RoseApp.module('shop/stg-upd', function () {
+
+async function stgUpd(el){var m=$('stgupd');if(m){m.textContent='بيتحقق...'}try{await refresh()}catch(e){}if(m){m.textContent='اتحدّثت ✓'}try{swToast('اتحدّثت ✓')}catch(e){}}
+return [stgUpd];
+});

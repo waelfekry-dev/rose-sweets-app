@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3Avc3VwLW9wZW4nLCBmdW5jdGlvbiAoKSB7CgpmdW5jdGlvbiBzdXBPcGVuKCl7dHJ5e3ZhciB3PVNIT1AmJlNIT1Aud2hhdHNhcHA7aWYodyl7b3BlblVybCgnaHR0cHM6Ly93YS5tZS8nK3dhTnVtKHcpKTtyZXR1cm59fWNhdGNoKGUpe310cnl7c3dUb2FzdCgn2YXZgdmK2LQg2LHZgtmFINiv2LnZhSDZhdiq2KfYrSDYr9mE2YjZgtiq2YonKX1jYXRjaChlKXt9fQpyZXR1cm4gW3N1cE9wZW5dOwp9KTsK
+RoseApp.module('shop/sup-open', function () {
+
+function supOpen(){try{var w=SHOP&&SHOP.whatsapp;if(w){openUrl('https://wa.me/'+waNum(w));return}}catch(e){}try{swToast('مفيش رقم دعم متاح دلوقتي')}catch(e){}}
+return [supOpen];
+});

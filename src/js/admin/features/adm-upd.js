@@ -1,1 +1,6 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2FkbS11cGQnLCBmdW5jdGlvbiAoKSB7Cgphc3luYyBmdW5jdGlvbiBhZG1VcGQoKXtjb25zdCBiPSQoJ2FtbmInKSxtPSQoJ2Ftbm0nKTtiLmRpc2FibGVkPXRydWU7bS50ZXh0Q29udGVudD0n2KjZitit2K/ZkdirINin2YTZhdmG2YrZiC4uLic7bGV0IG9rPWZhbHNlO3RyeXtvaz1hd2FpdCByZWZyZXNoKCl9Y2F0Y2goZSl7fQpiLmRpc2FibGVkPWZhbHNlO20udGV4dENvbnRlbnQ9b2s/J9in2YTZhdmG2YrZiCDZiNin2YTYo9i12YbYp9mBINmI2KfZhNij2LPYudin2LEg2YXYrdiv2ZHYq9ipIOKckyc6J9mF2YHZiti0INin2KrYtdin2YQg2KjYp9mE2YbYqiDYr9mE2YjZgtiq2YouINis2LHZkdioINiq2KfZhtmKLid9CnJldHVybiBbYWRtVXBkXTsKfSk7Cg==
+RoseApp.module('admin/adm-upd', function () {
+
+async function admUpd(){const b=$('amnb'),m=$('amnm');b.disabled=true;m.textContent='بيحدّث المنيو...';let ok=false;try{ok=await refresh()}catch(e){}
+b.disabled=false;m.textContent=ok?'المنيو والأصناف والأسعار محدّثة ✓':'مفيش اتصال بالنت دلوقتي. جرّب تاني.'}
+return [admUpd];
+});

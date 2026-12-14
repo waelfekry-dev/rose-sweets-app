@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2NvZC1vcGVuLWEnLCBmdW5jdGlvbiAoKSB7Cgphc3luYyBmdW5jdGlvbiBjb2RPcGVuQSgpe3BhZ2UoJ2NvZG0nKTt2YXIgbT0kKCdjb2Rtc2cnKTttLnRleHRDb250ZW50PSfYrNin2LHZiiDYp9mE2KrYrdmF2YrZhC4uLic7JCgnY29kbCcpLmlubmVySFRNTD0nJzt2YXIgcj1hd2FpdCBhcGlQb3N0KHthY3Rpb246J2NvZGVsaXN0Jyx0b2tlbjp0b2soKX0pO2lmKHImJnIub2smJkFycmF5LmlzQXJyYXkoci5saXN0KSl7Q09ETD1yLmxpc3Q7bS50ZXh0Q29udGVudD0nJztjb2REcmF3KCl9ZWxzZXtDT0RMPVtdO2NvZERyYXcoKTttLnRleHRDb250ZW50PSfZhdin2YLYr9ix2YbYp9i0INmG2K3ZhdmR2YQg2KfZhNij2YPZiNin2K8uINiv2K7ZiNmEINin2YTZhdiv2YrYsSDYp9mE2YPYp9mF2YQg2YXYt9mE2YjYqC4nfX0KcmV0dXJuIFtjb2RPcGVuQV07Cn0pOwo=
+RoseApp.module('admin/cod-open-a', function () {
+
+async function codOpenA(){page('codm');var m=$('codmsg');m.textContent='جاري التحميل...';$('codl').innerHTML='';var r=await apiPost({action:'codelist',token:tok()});if(r&&r.ok&&Array.isArray(r.list)){CODL=r.list;m.textContent='';codDraw()}else{CODL=[];codDraw();m.textContent='ماقدرناش نحمّل الأكواد. دخول المدير الكامل مطلوب.'}}
+return [codOpenA];
+});

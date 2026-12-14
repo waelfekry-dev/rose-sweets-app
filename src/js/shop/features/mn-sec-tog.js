@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvbW4tc2VjLXRvZycsIGZ1bmN0aW9uICgpIHsKCmZ1bmN0aW9uIG1uU2VjVG9nKCl7TU5PUEVOPSFNTk9QRU47dmFyIGw9JCgnbW51bCcpLGE9JCgnbW5zZWNhJyk7aWYobClsLnN0eWxlLmRpc3BsYXk9TU5PUEVOPydibG9jayc6J25vbmUnO2lmKGEpYS50ZXh0Q29udGVudD1NTk9QRU4/J1x1MjViNCc6J1x1MjViZSc7aWYoTU5PUEVOKXRyeXttbnVGaWxsKCl9Y2F0Y2goZSl7fX0KcmV0dXJuIFttblNlY1RvZ107Cn0pOwo=
+RoseApp.module('shop/mn-sec-tog', function () {
+
+function mnSecTog(){MNOPEN=!MNOPEN;var l=$('mnul'),a=$('mnseca');if(l)l.style.display=MNOPEN?'block':'none';if(a)a.textContent=MNOPEN?'\u25b4':'\u25be';if(MNOPEN)try{mnuFill()}catch(e){}}
+return [mnSecTog];
+});

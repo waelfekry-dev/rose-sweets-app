@@ -1,1 +1,81 @@
-LyoqCiAqIE1pbmltYWwgQXBwcyBTY3JpcHQgcnVudGltZSBmb3IgdGVzdHM6IGxvYWRzIGRpc3QvQ29kZS5ncyBpbiBhIFZNIHdpdGggdGhlIEdvb2dsZQogKiBzZXJ2aWNlcyB0aGUgYXBwIHRvdWNoZXMsIGJhY2tlZCBieSBhbiBpbi1tZW1vcnkgcHJvcGVydHkgc3RvcmUuCiAqLwppbXBvcnQgZnMgZnJvbSAnbm9kZTpmcyc7CmltcG9ydCB2bSBmcm9tICdub2RlOnZtJzsKaW1wb3J0IGNyeXB0byBmcm9tICdub2RlOmNyeXB0byc7CmltcG9ydCBwYXRoIGZyb20gJ25vZGU6cGF0aCc7CmltcG9ydCB7IGZpbGVVUkxUb1BhdGggfSBmcm9tICdub2RlOnVybCc7CgpleHBvcnQgY29uc3QgUk9PVCA9IHBhdGgucmVzb2x2ZShwYXRoLmRpcm5hbWUoZmlsZVVSTFRvUGF0aChpbXBvcnQubWV0YS51cmwpKSwgJy4uLy4uJyk7CgpleHBvcnQgZnVuY3Rpb24gbG9hZEFwcCgpIHsKICBjb25zdCBjb2RlID0gZnMucmVhZEZpbGVTeW5jKHBhdGguam9pbihST09ULCAnZGlzdC9Db2RlLmdzJyksICd1dGY4Jyk7CiAgY29uc3Qgc3RvcmUgPSBuZXcgTWFwKCk7CiAgY29uc3QgYnl0ZXMgPSB2ID0+ICh0eXBlb2YgdiA9PT0gJ3N0cmluZycgPyBCdWZmZXIuZnJvbSh2LCAndXRmOCcpIDogQnVmZmVyLmZyb20odikpOwoKICBjb25zdCBVdGlsaXRpZXMgPSB7CiAgICBDaGFyc2V0OiB7IFVURl84OiAndXRmOCcgfSwKICAgIERpZ2VzdEFsZ29yaXRobTogeyBTSEFfMjU2OiAnc2hhMjU2JyB9LAogICAgYmFzZTY0RW5jb2RlV2ViU2FmZTogeCA9PiBieXRlcyh4KS50b1N0cmluZygnYmFzZTY0JykucmVwbGFjZSgvXCsvZywgJy0nKS5yZXBsYWNlKC9cLy9nLCAnXycpLAogICAgYmFzZTY0RW5jb2RlOiB4ID0+IGJ5dGVzKHgpLnRvU3RyaW5nKCdiYXNlNjQnKSwKICAgIGJhc2U2NERlY29kZVdlYlNhZmU6IHMgPT4gQnVmZmVyLmZyb20oU3RyaW5nKHMpLnJlcGxhY2UoLy0vZywgJysnKS5yZXBsYWNlKC9fL2csICcvJyksICdiYXNlNjQnKS50b1N0cmluZygndXRmOCcpLAogICAgYmFzZTY0RGVjb2RlOiBzID0+IEJ1ZmZlci5mcm9tKFN0cmluZyhzKSwgJ2Jhc2U2NCcpLnRvU3RyaW5nKCd1dGY4JyksCiAgICBjb21wdXRlRGlnZXN0OiAoYWxnbywgcykgPT4gQXJyYXkuZnJvbShjcnlwdG8uY3JlYXRlSGFzaCgnc2hhMjU2JykudXBkYXRlKGJ5dGVzKHMpKS5kaWdlc3QoKSksCiAgICBjb21wdXRlUnNhU2hhMjU2U2lnbmF0dXJlOiAocywgcGVtKSA9PiBBcnJheS5mcm9tKGNyeXB0by5zaWduKCdzaGEyNTYnLCBCdWZmZXIuZnJvbShzLCAndXRmOCcpLCBwZW0pKSwKICAgIGdldFV1aWQ6ICgpID0+IGNyeXB0by5yYW5kb21VVUlEKCksCiAgICBuZXdCbG9iOiAoZGF0YSwgbmFtZSwgdHlwZSkgPT4gKHsgZGF0YSwgbmFtZSwgdHlwZSB9KSwKICAgIHNsZWVwOiAoKSA9PiB7fSwKICB9OwoKICBjb25zdCBwcm9wcyA9IHsKICAgIGdldFByb3BlcnR5OiBrID0+IChzdG9yZS5oYXMoaykgPyBzdG9yZS5nZXQoaykgOiBudWxsKSwKICAgIHNldFByb3BlcnR5OiAoaywgdikgPT4geyBzdG9yZS5zZXQoaywgU3RyaW5nKHYpKTsgfSwKICAgIHNldFByb3BlcnRpZXM6IG8gPT4geyBmb3IgKGNvbnN0IFtrLCB2XSBvZiBPYmplY3QuZW50cmllcyhvKSkgc3RvcmUuc2V0KGssIFN0cmluZyh2KSk7IH0sCiAgICBkZWxldGVQcm9wZXJ0eTogayA9PiB7IHN0b3JlLmRlbGV0ZShrKTsgfSwKICAgIGdldFByb3BlcnRpZXM6ICgpID0+IE9iamVjdC5mcm9tRW50cmllcyhzdG9yZSksCiAgfTsKCiAgY29uc3Qgb3V0cHV0ID0gdGV4dCA9PiAoewogICAgdGV4dCwKICAgIHNldE1pbWVUeXBlKCkgeyByZXR1cm4gdGhpczsgfSwKICAgIGdldENvbnRlbnQoKSB7IHJldHVybiB0aGlzLnRleHQ7IH0sCiAgICBnZXRDb250ZW50VGV4dCgpIHsgcmV0dXJuIHRoaXMudGV4dDsgfSwKICB9KTsKCiAgY29uc3Qgc2FuZGJveCA9IHsKICAgIGNvbnNvbGUsCiAgICBVdGlsaXRpZXMsCiAgICBQcm9wZXJ0aWVzU2VydmljZTogeyBnZXRTY3JpcHRQcm9wZXJ0aWVzOiAoKSA9PiBwcm9wcyB9LAogICAgQ29udGVudFNlcnZpY2U6IHsgY3JlYXRlVGV4dE91dHB1dDogb3V0cHV0LCBNaW1lVHlwZTogeyBKU09OOiAnYXBwbGljYXRpb24vanNvbicgfSB9LAogICAgTG9ja1NlcnZpY2U6IHsgZ2V0U2NyaXB0TG9jazogKCkgPT4gKHsgd2FpdExvY2soKSB7fSwgcmVsZWFzZUxvY2soKSB7fSB9KSB9LAogICAgQ2FjaGVTZXJ2aWNlOiB7IGdldFNjcmlwdENhY2hlOiAoKSA9PiAoeyBnZXQ6ICgpID0+IG51bGwsIHB1dCgpIHt9LCByZW1vdmUoKSB7fSB9KSB9LAogICAgU2NyaXB0QXBwOiB7IGdldFNlcnZpY2U6ICgpID0+ICh7IGdldFVybDogKCkgPT4gJ2h0dHBzOi8vc2NyaXB0LmV4YW1wbGUudGVzdC9tYWNyb3Mvcy9kZW1vL2V4ZWMnIH0pIH0sCiAgICBTZXNzaW9uOiB7IGdldEFjdGl2ZVVzZXI6ICgpID0+ICh7IGdldEVtYWlsOiAoKSA9PiAnb3duZXJAZXhhbXBsZS5jb20nIH0pIH0sCiAgICBNYWlsQXBwOiB7IHNlbmRFbWFpbDogKCkgPT4gKHt9KSB9LAogICAgR21haWxBcHA6IHsgc2VuZEVtYWlsOiAoKSA9PiAoe30pIH0sCiAgICBMb2dnZXI6IHsgbG9nKCkge30gfSwKICAgIEh0bWxTZXJ2aWNlOiB7IGNyZWF0ZUh0bWxPdXRwdXQ6IHMgPT4gb3V0cHV0KHMpIH0sCiAgICBTcHJlYWRzaGVldEFwcDoge30sCiAgICBVcmxGZXRjaEFwcDogeyBmZXRjaDogKCkgPT4gKHsgZ2V0UmVzcG9uc2VDb2RlOiAoKSA9PiAyMDAsIGdldENvbnRlbnRUZXh0OiAoKSA9PiAne30nIH0pIH0sCiAgICBEcml2ZTogeyBGaWxlczogeyBjcmVhdGU6ICgpID0+ICh7IGlkOiAnZGVtby1maWxlLWlkJyB9KSwgdXBkYXRlOiAoKSA9PiAoe30pLCBnZXQ6ICgpID0+ICh7fSkgfSB9LAogICAgRHJpdmVBcHA6IHsgZ2V0Rm9sZGVyQnlJZDogKCkgPT4gKHsgY3JlYXRlRmlsZTogKCkgPT4gKHsgZ2V0SWQ6ICgpID0+ICdkZW1vLWZpbGUtaWQnIH0pIH0pIH0sCiAgfTsKICB2bS5jcmVhdGVDb250ZXh0KHNhbmRib3gpOwogIHZtLnJ1bkluQ29udGV4dChjb2RlLCBzYW5kYm94LCB7IGZpbGVuYW1lOiAnQ29kZS5ncycgfSk7CiAgc2FuZGJveC5fX3J1biA9IHNyYyA9PiB2bS5ydW5JbkNvbnRleHQoc3JjLCBzYW5kYm94KTsKICBzYW5kYm94Ll9fc3RvcmUgPSBzdG9yZTsKICBzYW5kYm94Ll9fcmVzZXQgPSAoKSA9PiBzdG9yZS5jbGVhcigpOwogIHJldHVybiBzYW5kYm94Owp9CgovKiogUmVhZCB0aGUgSlNPTiBib2R5IG9mIGEgZG9Qb3N0IHJlc3BvbnNlLiAqLwpleHBvcnQgZnVuY3Rpb24gYm9keShyZXMpIHsKICByZXR1cm4gSlNPTi5wYXJzZShyZXMuZ2V0Q29udGVudCgpKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHBvc3QoYXBwLCBwYXlsb2FkKSB7CiAgY29uc3QgY29udGVudHMgPSBKU09OLnN0cmluZ2lmeShwYXlsb2FkKTsKICByZXR1cm4gYXBwLmRvUG9zdCh7IHBvc3REYXRhOiB7IGNvbnRlbnRzLCBsZW5ndGg6IGNvbnRlbnRzLmxlbmd0aCB9LCBwYXJhbWV0ZXI6IHt9IH0pOwp9Cg==
+/**
+ * Minimal Apps Script runtime for tests: loads dist/Code.gs in a VM with the Google
+ * services the app touches, backed by an in-memory property store.
+ */
+import fs from 'node:fs';
+import vm from 'node:vm';
+import crypto from 'node:crypto';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
+
+export function loadApp() {
+  const code = fs.readFileSync(path.join(ROOT, 'dist/Code.gs'), 'utf8');
+  const store = new Map();
+  const bytes = v => (typeof v === 'string' ? Buffer.from(v, 'utf8') : Buffer.from(v));
+
+  const Utilities = {
+    Charset: { UTF_8: 'utf8' },
+    DigestAlgorithm: { SHA_256: 'sha256' },
+    base64EncodeWebSafe: x => bytes(x).toString('base64').replace(/\+/g, '-').replace(/\//g, '_'),
+    base64Encode: x => bytes(x).toString('base64'),
+    base64DecodeWebSafe: s => Buffer.from(String(s).replace(/-/g, '+').replace(/_/g, '/'), 'base64').toString('utf8'),
+    base64Decode: s => Buffer.from(String(s), 'base64').toString('utf8'),
+    computeDigest: (algo, s) => Array.from(crypto.createHash('sha256').update(bytes(s)).digest()),
+    computeRsaSha256Signature: (s, pem) => Array.from(crypto.sign('sha256', Buffer.from(s, 'utf8'), pem)),
+    getUuid: () => crypto.randomUUID(),
+    newBlob: (data, name, type) => ({ data, name, type }),
+    sleep: () => {},
+  };
+
+  const props = {
+    getProperty: k => (store.has(k) ? store.get(k) : null),
+    setProperty: (k, v) => { store.set(k, String(v)); },
+    setProperties: o => { for (const [k, v] of Object.entries(o)) store.set(k, String(v)); },
+    deleteProperty: k => { store.delete(k); },
+    getProperties: () => Object.fromEntries(store),
+  };
+
+  const output = text => ({
+    text,
+    setMimeType() { return this; },
+    getContent() { return this.text; },
+    getContentText() { return this.text; },
+  });
+
+  const sandbox = {
+    console,
+    Utilities,
+    PropertiesService: { getScriptProperties: () => props },
+    ContentService: { createTextOutput: output, MimeType: { JSON: 'application/json' } },
+    LockService: { getScriptLock: () => ({ waitLock() {}, releaseLock() {} }) },
+    CacheService: { getScriptCache: () => ({ get: () => null, put() {}, remove() {} }) },
+    ScriptApp: { getService: () => ({ getUrl: () => 'https://script.example.test/macros/s/demo/exec' }) },
+    Session: { getActiveUser: () => ({ getEmail: () => 'owner@example.com' }) },
+    MailApp: { sendEmail: () => ({}) },
+    GmailApp: { sendEmail: () => ({}) },
+    Logger: { log() {} },
+    HtmlService: { createHtmlOutput: s => output(s) },
+    SpreadsheetApp: {},
+    UrlFetchApp: { fetch: () => ({ getResponseCode: () => 200, getContentText: () => '{}' }) },
+    Drive: { Files: { create: () => ({ id: 'demo-file-id' }), update: () => ({}), get: () => ({}) } },
+    DriveApp: { getFolderById: () => ({ createFile: () => ({ getId: () => 'demo-file-id' }) }) },
+  };
+  vm.createContext(sandbox);
+  vm.runInContext(code, sandbox, { filename: 'Code.gs' });
+  sandbox.__run = src => vm.runInContext(src, sandbox);
+  sandbox.__store = store;
+  sandbox.__reset = () => store.clear();
+  return sandbox;
+}
+
+/** Read the JSON body of a doPost response. */
+export function body(res) {
+  return JSON.parse(res.getContent());
+}
+
+export function post(app, payload) {
+  const contents = JSON.stringify(payload);
+  return app.doPost({ postData: { contents, length: contents.length }, parameter: {} });
+}

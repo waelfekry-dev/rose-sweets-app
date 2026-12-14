@@ -1,1 +1,12 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvdHJrLWdvJywgZnVuY3Rpb24gKCkgewoKYXN5bmMgZnVuY3Rpb24gdHJrR28oKXt2YXIgaWQ9U3RyaW5nKCgkKCd0cmtfaWQnKS52YWx1ZXx8JycpKS5yZXBsYWNlKC9bXjAtOUEtWmEtel0vZywnJykudG9VcHBlckNhc2UoKSxwaD1waE5vcm0oJCgndHJrX3BoJykudmFsdWUpLG09JCgndHJrX21zZycpLG89JCgndHJrX291dCcpO2lmKCFtfHwhbylyZXR1cm47bS5zdHlsZS5jb2xvcj0nJztvLmlubmVySFRNTD0nJzsKaWYoIWlkKXttLnN0eWxlLmNvbG9yPScjYTAwJzttLnRleHRDb250ZW50PSfYp9mD2KrYqCDYsdmC2YUg2KfZhNi32YTYqCDYp9mE2KPZiNmEJztyZXR1cm59CmlmKCFwaCl7bS5zdHlsZS5jb2xvcj0nI2EwMCc7bS50ZXh0Q29udGVudD0n2KfZg9iq2Kgg2LHZgtmFINin2YTZhdmI2KjYp9mK2YQg2KfZhNmE2Yog2LfZhNio2Kog2KjZitmHJztyZXR1cm59Cm0udGV4dENvbnRlbnQ9J9io2YbYr9mI2LEg2LnZhNmJINi32YTYqNmDLi4uJzsKdmFyIHI9bnVsbDt0cnl7cj1hd2FpdCBhcGlQb3N0KHthY3Rpb246J3RyaycsaWQ6aWQscGhvbmU6cGh9KX1jYXRjaChlKXt9CmlmKCFyKXttLnN0eWxlLmNvbG9yPScjYTAwJzttLnRleHRDb250ZW50PSfZhdmC2K/YsdmG2KfYtCDZhtmI2LXZhCDZhNmE2YXYrdmELiDYp9iq2KPZg9ivINmF2YYg2KfZhNmG2Kog2YjYrNix2ZHYqCDYqtin2YbZii4nO3JldHVybn0KaWYoIXIub2spe20uc3R5bGUuY29sb3I9JyNhMDAnO20udGV4dENvbnRlbnQ9KHIuZXJyb3I9PT0nbmYnKT8n2YXZgdmK2LQg2LfZhNioINio2KfZhNix2YLZhSDZiNin2YTZhdmI2KjYp9mK2YQg2K/ZiNmELiDYp9iq2KPZg9ivINmF2YbZh9mFINij2Ygg2YPZhNmR2YUg2KfZhNmF2K3ZhC4nOihyLmVycm9yPT09J3dhaXQnPyfZhdit2KfZiNmE2KfYqiDZg9iq2YrYsdiMINin2LPYqtmG2Ykg2K/ZgtmK2YLYqSDZiNis2LHZkdioINiq2KfZhtmKLic6J9mF2LQg2YLYp9iv2LEg2KPYt9mE2Lkg2KfZhNi32YTYqCDYr9mE2YjZgtiq2YouINis2LHZkdioINiq2KfZhtmKLicpO3JldHVybn0KbS50ZXh0Q29udGVudD0nJzt0cmtTaG93KHIub3JkZXJ8fHIpfQpyZXR1cm4gW3Rya0dvXTsKfSk7Cg==
+RoseApp.module('shop/trk-go', function () {
+
+async function trkGo(){var id=String(($('trk_id').value||'')).replace(/[^0-9A-Za-z]/g,'').toUpperCase(),ph=phNorm($('trk_ph').value),m=$('trk_msg'),o=$('trk_out');if(!m||!o)return;m.style.color='';o.innerHTML='';
+if(!id){m.style.color='#a00';m.textContent='اكتب رقم الطلب الأول';return}
+if(!ph){m.style.color='#a00';m.textContent='اكتب رقم الموبايل اللي طلبت بيه';return}
+m.textContent='بندور على طلبك...';
+var r=null;try{r=await apiPost({action:'trk',id:id,phone:ph})}catch(e){}
+if(!r){m.style.color='#a00';m.textContent='مقدرناش نوصل للمحل. اتأكد من النت وجرّب تاني.';return}
+if(!r.ok){m.style.color='#a00';m.textContent=(r.error==='nf')?'مفيش طلب بالرقم والموبايل دول. اتأكد منهم أو كلّم المحل.':(r.error==='wait'?'محاولات كتير، استنى دقيقة وجرّب تاني.':'مش قادر أطلع الطلب دلوقتي. جرّب تاني.');return}
+m.textContent='';trkShow(r.order||r)}
+return [trkGo];
+});

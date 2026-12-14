@@ -1,1 +1,6 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2FkLW9wZW4tYScsIGZ1bmN0aW9uICgpIHsKCmZ1bmN0aW9uIGFkT3BlbkEoKXtwYWdlKCdhZG0nKTthZEZpbGwoKTthZFJlc2V0KCk7dmFyIG09JCgnYWRfbXNnJyk7bS5zdHlsZS5jb2xvcj0nJzttLnRleHRDb250ZW50PSfYrNin2LHZiiDYp9mE2KrYrdmF2YrZhC4uLic7JCgnYWRfbGlzdCcpLmlubmVySFRNTD0nJzsKYXBpUG9zdCh7YWN0aW9uOidhZGxpc3QnLHRva2VuOnRvaygpfSkudGhlbihmdW5jdGlvbihyKXtpZihyJiZyLm9rJiZBcnJheS5pc0FycmF5KHIubGlzdCkpe0FEUz1yLmxpc3Q7bS50ZXh0Q29udGVudD0nJ31lbHNle0FEUz1bXTttLnRleHRDb250ZW50PSfZhdin2YLYr9ix2YbYp9i0INmG2K3ZhdmR2YQg2KfZhNil2LnZhNin2YbYp9iqLiDYr9iu2YjZhCDYp9mE2YXYr9mK2LEg2KfZhNmD2KfZhdmEINmF2LfZhNmI2KguJ31hZExpc3QoKX0pLmNhdGNoKGZ1bmN0aW9uKCl7QURTPVtdO20udGV4dENvbnRlbnQ9J9mF2KfZgtiv2LHZhtin2LQg2YbYrdmF2ZHZhCDYp9mE2KXYudmE2KfZhtin2KouJzthZExpc3QoKX0pfQpyZXR1cm4gW2FkT3BlbkFdOwp9KTsK
+RoseApp.module('admin/ad-open-a', function () {
+
+function adOpenA(){page('adm');adFill();adReset();var m=$('ad_msg');m.style.color='';m.textContent='جاري التحميل...';$('ad_list').innerHTML='';
+apiPost({action:'adlist',token:tok()}).then(function(r){if(r&&r.ok&&Array.isArray(r.list)){ADS=r.list;m.textContent=''}else{ADS=[];m.textContent='ماقدرناش نحمّل الإعلانات. دخول المدير الكامل مطلوب.'}adList()}).catch(function(){ADS=[];m.textContent='ماقدرناش نحمّل الإعلانات.';adList()})}
+return [adOpenA];
+});

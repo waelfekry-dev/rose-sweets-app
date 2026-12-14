@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvY2F0LW9wZW4nLCBmdW5jdGlvbiAoKSB7CgpmdW5jdGlvbiBjYXRPcGVuKGkpe0ZBVk1PREU9ZmFsc2U7UVJZPScnO2NvbnN0IF9pPSQoJ3NyY2hpbicpO2lmKF9pKV9pLnZhbHVlPScnO2NvbnN0IF94PSQoJ3NyY2h4Jyk7aWYoX3gpX3guc3R5bGUuZGlzcGxheT0nbm9uZSc7c2V0Q2F0KGkpO25hdk9wZW5QYWdlKCdjYXRwYWdlJyk7JCgnY2F0aCcpLnRleHRDb250ZW50PWNhdHMoKVtjYXRdfHwnJztyZW5kZXJDYXRMaXN0KCk7cGFnZSgnY2F0cGFnZScpfQpyZXR1cm4gW2NhdE9wZW5dOwp9KTsK
+RoseApp.module('shop/cat-open', function () {
+
+function catOpen(i){FAVMODE=false;QRY='';const _i=$('srchin');if(_i)_i.value='';const _x=$('srchx');if(_x)_x.style.display='none';setCat(i);navOpenPage('catpage');$('cath').textContent=cats()[cat]||'';renderCatList();page('catpage')}
+return [catOpen];
+});

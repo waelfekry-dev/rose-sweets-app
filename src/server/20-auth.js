@@ -1,1 +1,102 @@
-LyoqCiAqIFBhc3N3b3JkcywgdG9rZW4gc2NvcGVzIGFuZCBwZXJtaXNzaW9uIGNoZWNrcy4KICogR2VuZXJhdGVkIGZyb20gdGhlIHNpbmdsZS1maWxlIEFwcHMgU2NyaXB0IHNvdXJjZTsgZWFjaCBmaWxlIGlzIGEgc2xpY2Ugb2YgdGhlIHNhbWUgcHJvamVjdC4KICovCgoKLyoqIGtpbmQgJ28nID0gcmVhZC1vbmx5IG9yZGVycyB0b2tlbiAodWlkIHNldCA9IGEgcGVyc29uJ3Mgb3duIGFjY291bnQsIG5vbmUgPSB0aGUgc2hhcmVkIGxlZ2FjeSBzdGFmZiBsb2dpbik7IGFueXRoaW5nIGVsc2UgPSBmdWxsIG93bmVyIHRva2VuLiBDYXBzIGFyZSBwZXIgYnVja2V0LiAqLwpmdW5jdGlvbiBidWNrZXRfKHgpIHsgcmV0dXJuIHguayA9PT0gJ28nID8gKHgudSB8fCAnbGVnYWN5JykgOiAoeC5rID09PSAnYycgPyAnY3VzdC0nICsgKHgudSB8fCAnJykgOiAoeC5rID09PSAnZCcgPyAnZHJ2LScgKyAoeC51IHx8ICcnKSA6ICdmdWxsJykpOyB9CgpmdW5jdGlvbiBpc3N1ZVRva2VuXyhraW5kLCB1aWQpIHsKICB2YXIgdG9rZW4gPSAoVXRpbGl0aWVzLmdldFV1aWQoKSArIFV0aWxpdGllcy5nZXRVdWlkKCkpLnJlcGxhY2UoLy0vZywgJycpOwogIHZhciBpc08gPSBraW5kID09PSAnbycsIGlzQyA9IGtpbmQgPT09ICdjJywgaXNEID0ga2luZCA9PT0gJ2QnOwogIHZhciBsaXN0ID0gZ2V0SnNvbl8oJ1RPS0VOUycsIFtdKS5maWx0ZXIoZnVuY3Rpb24gKHgpIHsgcmV0dXJuIHguZXhwID4gbm93XygpOyB9KTsKICB2YXIgZSA9IHtoOiBoYXNoXyh0b2tlbiksIGV4cDogbm93XygpICsgVE9LRU5fREFZUyAqIDg2NDAwMDAwfTsKICBpZiAoaXNPKSBlLmsgPSAnbyc7CiAgaWYgKGlzQykgZS5rID0gJ2MnOwogIGlmIChpc0QpIGUuayA9ICdkJzsKICBpZiAoKGlzTyB8fCBpc0MgfHwgaXNEKSAmJiB1aWQpIGUudSA9IHVpZDsKICBsaXN0LnB1c2goZSk7CiAgdmFyIGJrID0gYnVja2V0XyhlKSwgc2FtZSA9IGxpc3QuZmlsdGVyKGZ1bmN0aW9uICh4KSB7IHJldHVybiBidWNrZXRfKHgpID09PSBiazsgfSksIGNhcCA9IGlzQyA/IEFDQ1RfVE9LRU5TIDogKGlzRCA/IDQgOiAoIWlzTyA/IE1BWF9ERVZJQ0VTIDogKHVpZCA/IEFDQ1RfVE9LRU5TIDogTUFYX09SREVSX0RFVklDRVMpKSk7CiAgd2hpbGUgKHNhbWUubGVuZ3RoID4gY2FwKSB7IHZhciBvbGQgPSBzYW1lLnNoaWZ0KCk7IGxpc3Quc3BsaWNlKGxpc3QuaW5kZXhPZihvbGQpLCAxKTsgfQogIHNldEpzb25fKCdUT0tFTlMnLCBsaXN0KTsKICByZXR1cm4ge29rOiB0cnVlLCB0b2tlbjogdG9rZW59Owp9CgpmdW5jdGlvbiB1dGY4XyhzKSB7CiAgdmFyIGUgPSB1bmVzY2FwZShlbmNvZGVVUklDb21wb25lbnQoU3RyaW5nKHMpLm5vcm1hbGl6ZSgnTkZLQycpKSksIHUgPSBuZXcgVWludDhBcnJheShlLmxlbmd0aCk7CiAgZm9yICh2YXIgaSA9IDA7IGkgPCBlLmxlbmd0aDsgaSsrKSB1W2ldID0gZS5jaGFyQ29kZUF0KGkpOwogIHJldHVybiB1Owp9CgpmdW5jdGlvbiBoZXhfKHUpIHsgdmFyIHMgPSAnJzsgZm9yICh2YXIgaSA9IDA7IGkgPCB1Lmxlbmd0aDsgaSsrKSBzICs9ICgnMCcgKyB1W2ldLnRvU3RyaW5nKDE2KSkuc2xpY2UoLTIpOyByZXR1cm4gczsgfQoKZnVuY3Rpb24gdW5oZXhfKGgpIHsgdmFyIHUgPSBuZXcgVWludDhBcnJheShoLmxlbmd0aCAvIDIpOyBmb3IgKHZhciBpID0gMDsgaSA8IHUubGVuZ3RoOyBpKyspIHVbaV0gPSBwYXJzZUludChoLnN1YnN0cihpICogMiwgMiksIDE2KTsgcmV0dXJuIHU7IH0KCi8qKiBWZXJpZnkgYSBwYXNzd29yZCBhZ2FpbnN0IHRoZSBzdG9yZWQgc2NyeXB0IHJlY29yZCB7czpzYWx0SGV4LGg6aGFzaEhleCxOLHIscH0uIENvbnN0YW50LXRpbWUgY29tcGFyZS4gKi8KZnVuY3Rpb24gcHdPa18ocGFzc3dvcmQsIHJlYykgewogIHZhciBkayA9IGhleF8oTm9ibGVLZGYuc2NyeXB0KHV0ZjhfKHBhc3N3b3JkKSwgdW5oZXhfKHJlYy5zKSwge046IHJlYy5OLCByOiByZWMuciwgcDogcmVjLnAsIGRrTGVuOiAzMn0pKTsKICB2YXIgZCA9IGRrLmxlbmd0aCBeIHJlYy5oLmxlbmd0aDsKICBmb3IgKHZhciBpID0gMDsgaSA8IGRrLmxlbmd0aDsgaSsrKSBkIHw9IGRrLmNoYXJDb2RlQXQoaSkgXiByZWMuaC5jaGFyQ29kZUF0KGkgJSByZWMuaC5sZW5ndGgpOwogIHJldHVybiBkID09PSAwOwp9CgovKiogT3duZXItb25seSwgcnVuIGZyb20gdGhlIGVkaXRvciB3aXRoIGEgdmVyaWZpZXIgY29tcHV0ZWQgZWxzZXdoZXJlLiBTdG9yZXMgbm8gcGxhaW50ZXh0LiAqLwpmdW5jdGlvbiBzZXRQYXNzd29yZFZlcmlmaWVyKHNhbHRIZXgsIGhhc2hIZXgpIHsKICBpZiAoIS9eWzAtOWEtZl17MzJ9JC8udGVzdChzYWx0SGV4KSB8fCAhL15bMC05YS1mXXs2NH0kLy50ZXN0KGhhc2hIZXgpKSB0aHJvdyBuZXcgRXJyb3IoJ2JhZCB2ZXJpZmllcicpOwogIHNldEpzb25fKCdQVycsIHtzOiBzYWx0SGV4LCBoOiBoYXNoSGV4LCBOOiAxMzEwNzIsIHI6IDgsIHA6IDF9KTsKICBwcm9wc18oKS5kZWxldGVQcm9wZXJ0eSgnTEcnKTsKfQoKZnVuY3Rpb24gY2xlYXJQYXNzd29yZCgpIHsgcHJvcHNfKCkuZGVsZXRlUHJvcGVydHkoJ1BXJyk7IHByb3BzXygpLmRlbGV0ZVByb3BlcnR5KCdMRycpOyB9CgoKLyoqIFNoYXJlZCBwYXNzd29yZCBsb2dpbi4gT3duZXI6IFBXL0xHIC0+IGZ1bGwgdG9rZW4uIFN0YWZmOiBQV1MvTEdTIC0+IHJlYWQtb25seSBvcmRlcnMgdG9rZW4uIEJhY2tvZmYgY291bnRlcnMgYXJlIHNlcGFyYXRlIHNvIHN0YWZmIGd1ZXNzaW5nIG5ldmVyIHNsb3dzIHRoZSBvd25lci4gKi8KZnVuY3Rpb24gcGFzc3dvcmRMb2dpbl8oYiwgcHdLZXksIGxnS2V5LCBraW5kKSB7CiAgdmFyIHB3ID0gZ2V0SnNvbl8ocHdLZXksIG51bGwpLCBsZyA9IGdldEpzb25fKGxnS2V5LCB7ZjogMCwgdDogMCwgdTogMH0pLCBuMCA9IG5vd18oKTsKICBpZiAoIXB3KSByZXR1cm4ge29rOiBmYWxzZSwgZXJyb3I6ICdub3B3J307CiAgaWYgKGxnLnUgPiBuMCkgcmV0dXJuIHtvazogZmFsc2UsIGVycm9yOiAnd2FpdCcsIHJldHJ5OiBNYXRoLmNlaWwoKGxnLnUgLSBuMCkgLyAxMDAwKX07CiAgaWYgKHR5cGVvZiBiLnBhc3N3b3JkICE9PSAnc3RyaW5nJyB8fCBiLnBhc3N3b3JkLmxlbmd0aCA8IDEgfHwgYi5wYXNzd29yZC5sZW5ndGggPiAyMDApIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ3B3J307CiAgaWYgKG4wIC0gKGxnLnQgfHwgMCkgPiAzNjAwMDAwKSBsZy5mID0gMDsKICBpZiAoIXB3T2tfKGIucGFzc3dvcmQsIHB3KSkgewogICAgbGcuZiA9IChsZy5mIHx8IDApICsgMTsgbGcudCA9IG4wOyBsZy51ID0gbjAgKyBNYXRoLm1pbigzMDAwMDAsIDUwMDAgKiBNYXRoLnBvdygyLCBsZy5mIC0gMSkpOwogICAgc2V0SnNvbl8obGdLZXksIGxnKTsKICAgIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ3B3J307CiAgfQogIHByb3BzXygpLmRlbGV0ZVByb3BlcnR5KGxnS2V5KTsKICByZXR1cm4gaXNzdWVUb2tlbl8oa2luZCk7Cn0KCi8qKiBPd25lci1vbmx5LCBydW4gZnJvbSB0aGUgZWRpdG9yOiB0aGUgU1RBRkYgdmVyaWZpZXIgKHNjcnlwdCwgY29tcHV0ZWQgZWxzZXdoZXJlKS4gU3RhZmYgY2FuIG9ubHkgcmVhZCBvcmRlcnMuICovCmZ1bmN0aW9uIHNldFN0YWZmVmVyaWZpZXIoc2FsdEhleCwgaGFzaEhleCkgewogIGlmICghL15bMC05YS1mXXszMn0kLy50ZXN0KHNhbHRIZXgpIHx8ICEvXlswLTlhLWZdezY0fSQvLnRlc3QoaGFzaEhleCkpIHRocm93IG5ldyBFcnJvcignYmFkIHZlcmlmaWVyJyk7CiAgc2V0SnNvbl8oJ1BXUycsIHtzOiBzYWx0SGV4LCBoOiBoYXNoSGV4LCBOOiAxMzEwNzIsIHI6IDgsIHA6IDF9KTsKICBwcm9wc18oKS5kZWxldGVQcm9wZXJ0eSgnTEdTJyk7Cn0KCi8qKiBSZW1vdmVzIHRoZSBzdGFmZiBwYXNzd29yZCBhbmQgZXZlcnkgc3RhZmYgKHJlYWQtb25seSkgdG9rZW4uICovCmZ1bmN0aW9uIGNsZWFyU3RhZmYoKSB7CiAgcHJvcHNfKCkuZGVsZXRlUHJvcGVydHkoJ1BXUycpOyBwcm9wc18oKS5kZWxldGVQcm9wZXJ0eSgnTEdTJyk7CiAgc2V0SnNvbl8oJ1RPS0VOUycsIGdldEpzb25fKCdUT0tFTlMnLCBbXSkuZmlsdGVyKGZ1bmN0aW9uICh4KSB7IHJldHVybiB4LmsgIT09ICdvJyB8fCAhIXgudTsgfSkpOwp9CgoKLyoqIFJldHVybnMge3Njb3BlOidmdWxsJ3wnb3JkZXJzJywgdWlkLCBofSBmb3IgYSBsaXZlIHRva2VuLCBlbHNlIG51bGwuIEEgcGVyc29uJ3MgdG9rZW4gZGllcyB3aXRoIHRoZSBwZXJzb24uICovCmZ1bmN0aW9uIHRva2VuSW5mb18odCkgewogIGlmICh0eXBlb2YgdCAhPT0gJ3N0cmluZycgfHwgdC5sZW5ndGggPCA0MCkgcmV0dXJuIG51bGw7CiAgdmFyIGggPSBoYXNoXyh0KSwgbGlzdCA9IGdldEpzb25fKCdUT0tFTlMnLCBbXSksIG4gPSBub3dfKCk7CiAgZm9yICh2YXIgaSA9IDA7IGkgPCBsaXN0Lmxlbmd0aDsgaSsrKSBpZiAobGlzdFtpXS5oID09PSBoICYmIGxpc3RbaV0uZXhwID4gbikgewogICAgdmFyIHggPSBsaXN0W2ldOwogICAgaWYgKHguayA9PT0gJ2MnKSB7IHZhciBjdSA9IHVzZXJCeV8odXNlcnNfKCksICdpZCcsIHgudSk7IGlmICghY3UpIGN1ID0gY3VzdEJ5XyhjdXN0c18oKSwgJ2lkJywgeC51KTsgaWYgKCFjdSB8fCBjdS5zdCAhPT0gJ2FjdGl2ZScpIHJldHVybiBudWxsOyByZXR1cm4ge3Njb3BlOiAnY3VzdG9tZXInLCB1aWQ6IHgudSB8fCAnJywgaDogaH07IH0KICAgIGlmICh4LmsgPT09ICdkJykgeyB2YXIgZGMwID0gY291cmllckJ5SWRfKHgudSk7IGlmICghZGMwIHx8IGRjMC5vbiA9PT0gZmFsc2UpIHJldHVybiBudWxsOyByZXR1cm4ge3Njb3BlOiAnY291cmllcicsIHVpZDogeC51IHx8ICcnLCBoOiBofTsgfQogICAgaWYgKHguayAhPT0gJ28nKSByZXR1cm4ge3Njb3BlOiAnZnVsbCcsIHVpZDogJ293bmVyJywgaDogaH07CiAgICBpZiAoeC51KSB7IHZhciB1ID0gdXNlckJ5Xyh1c2Vyc18oKSwgJ2lkJywgeC51KTsgaWYgKCF1IHx8IHUuc3QgIT09ICdhY3RpdmUnKSByZXR1cm4gbnVsbDsgfQogICAgcmV0dXJuIHtzY29wZTogJ29yZGVycycsIHVpZDogeC51IHx8ICcnLCBoOiBofTsKICB9CiAgcmV0dXJuIG51bGw7Cn0KCmZ1bmN0aW9uIHRva2VuU2NvcGVfKHQpIHsgdmFyIGkgPSB0b2tlbkluZm9fKHQpOyByZXR1cm4gaSA/IGkuc2NvcGUgOiAnJzsgfQoKLyoqIEZ1bGwgb3duZXIgYXV0aG9yaXR5IG9ubHkuIEV2ZXJ5IHdyaXRlIGFjdGlvbiB1c2VzIHRoaXMsIHNvIGEgcmVhZC1vbmx5IG9yZGVycyB0b2tlbiBjYW4gbmV2ZXIgY2hhbmdlIGFueXRoaW5nLiAqLwpmdW5jdGlvbiB0b2tlbk9rXyh0KSB7IHJldHVybiB0b2tlblNjb3BlXyh0KSA9PT0gJ2Z1bGwnOyB9Cg==
+/**
+ * Passwords, token scopes and permission checks.
+ * Generated from the single-file Apps Script source; each file is a slice of the same project.
+ */
+
+
+/** kind 'o' = read-only orders token (uid set = a person's own account, none = the shared legacy staff login); anything else = full owner token. Caps are per bucket. */
+function bucket_(x) { return x.k === 'o' ? (x.u || 'legacy') : (x.k === 'c' ? 'cust-' + (x.u || '') : (x.k === 'd' ? 'drv-' + (x.u || '') : 'full')); }
+
+function issueToken_(kind, uid) {
+  var token = (Utilities.getUuid() + Utilities.getUuid()).replace(/-/g, '');
+  var isO = kind === 'o', isC = kind === 'c', isD = kind === 'd';
+  var list = getJson_('TOKENS', []).filter(function (x) { return x.exp > now_(); });
+  var e = {h: hash_(token), exp: now_() + TOKEN_DAYS * 86400000};
+  if (isO) e.k = 'o';
+  if (isC) e.k = 'c';
+  if (isD) e.k = 'd';
+  if ((isO || isC || isD) && uid) e.u = uid;
+  list.push(e);
+  var bk = bucket_(e), same = list.filter(function (x) { return bucket_(x) === bk; }), cap = isC ? ACCT_TOKENS : (isD ? 4 : (!isO ? MAX_DEVICES : (uid ? ACCT_TOKENS : MAX_ORDER_DEVICES)));
+  while (same.length > cap) { var old = same.shift(); list.splice(list.indexOf(old), 1); }
+  setJson_('TOKENS', list);
+  return {ok: true, token: token};
+}
+
+function utf8_(s) {
+  var e = unescape(encodeURIComponent(String(s).normalize('NFKC'))), u = new Uint8Array(e.length);
+  for (var i = 0; i < e.length; i++) u[i] = e.charCodeAt(i);
+  return u;
+}
+
+function hex_(u) { var s = ''; for (var i = 0; i < u.length; i++) s += ('0' + u[i].toString(16)).slice(-2); return s; }
+
+function unhex_(h) { var u = new Uint8Array(h.length / 2); for (var i = 0; i < u.length; i++) u[i] = parseInt(h.substr(i * 2, 2), 16); return u; }
+
+/** Verify a password against the stored scrypt record {s:saltHex,h:hashHex,N,r,p}. Constant-time compare. */
+function pwOk_(password, rec) {
+  var dk = hex_(NobleKdf.scrypt(utf8_(password), unhex_(rec.s), {N: rec.N, r: rec.r, p: rec.p, dkLen: 32}));
+  var d = dk.length ^ rec.h.length;
+  for (var i = 0; i < dk.length; i++) d |= dk.charCodeAt(i) ^ rec.h.charCodeAt(i % rec.h.length);
+  return d === 0;
+}
+
+/** Owner-only, run from the editor with a verifier computed elsewhere. Stores no plaintext. */
+function setPasswordVerifier(saltHex, hashHex) {
+  if (!/^[0-9a-f]{32}$/.test(saltHex) || !/^[0-9a-f]{64}$/.test(hashHex)) throw new Error('bad verifier');
+  setJson_('PW', {s: saltHex, h: hashHex, N: 131072, r: 8, p: 1});
+  props_().deleteProperty('LG');
+}
+
+function clearPassword() { props_().deleteProperty('PW'); props_().deleteProperty('LG'); }
+
+
+/** Shared password login. Owner: PW/LG -> full token. Staff: PWS/LGS -> read-only orders token. Backoff counters are separate so staff guessing never slows the owner. */
+function passwordLogin_(b, pwKey, lgKey, kind) {
+  var pw = getJson_(pwKey, null), lg = getJson_(lgKey, {f: 0, t: 0, u: 0}), n0 = now_();
+  if (!pw) return {ok: false, error: 'nopw'};
+  if (lg.u > n0) return {ok: false, error: 'wait', retry: Math.ceil((lg.u - n0) / 1000)};
+  if (typeof b.password !== 'string' || b.password.length < 1 || b.password.length > 200) return {ok: false, error: 'pw'};
+  if (n0 - (lg.t || 0) > 3600000) lg.f = 0;
+  if (!pwOk_(b.password, pw)) {
+    lg.f = (lg.f || 0) + 1; lg.t = n0; lg.u = n0 + Math.min(300000, 5000 * Math.pow(2, lg.f - 1));
+    setJson_(lgKey, lg);
+    return {ok: false, error: 'pw'};
+  }
+  props_().deleteProperty(lgKey);
+  return issueToken_(kind);
+}
+
+/** Owner-only, run from the editor: the STAFF verifier (scrypt, computed elsewhere). Staff can only read orders. */
+function setStaffVerifier(saltHex, hashHex) {
+  if (!/^[0-9a-f]{32}$/.test(saltHex) || !/^[0-9a-f]{64}$/.test(hashHex)) throw new Error('bad verifier');
+  setJson_('PWS', {s: saltHex, h: hashHex, N: 131072, r: 8, p: 1});
+  props_().deleteProperty('LGS');
+}
+
+/** Removes the staff password and every staff (read-only) token. */
+function clearStaff() {
+  props_().deleteProperty('PWS'); props_().deleteProperty('LGS');
+  setJson_('TOKENS', getJson_('TOKENS', []).filter(function (x) { return x.k !== 'o' || !!x.u; }));
+}
+
+
+/** Returns {scope:'full'|'orders', uid, h} for a live token, else null. A person's token dies with the person. */
+function tokenInfo_(t) {
+  if (typeof t !== 'string' || t.length < 40) return null;
+  var h = hash_(t), list = getJson_('TOKENS', []), n = now_();
+  for (var i = 0; i < list.length; i++) if (list[i].h === h && list[i].exp > n) {
+    var x = list[i];
+    if (x.k === 'c') { var cu = userBy_(users_(), 'id', x.u); if (!cu) cu = custBy_(custs_(), 'id', x.u); if (!cu || cu.st !== 'active') return null; return {scope: 'customer', uid: x.u || '', h: h}; }
+    if (x.k === 'd') { var dc0 = courierById_(x.u); if (!dc0 || dc0.on === false) return null; return {scope: 'courier', uid: x.u || '', h: h}; }
+    if (x.k !== 'o') return {scope: 'full', uid: 'owner', h: h};
+    if (x.u) { var u = userBy_(users_(), 'id', x.u); if (!u || u.st !== 'active') return null; }
+    return {scope: 'orders', uid: x.u || '', h: h};
+  }
+  return null;
+}
+
+function tokenScope_(t) { var i = tokenInfo_(t); return i ? i.scope : ''; }
+
+/** Full owner authority only. Every write action uses this, so a read-only orders token can never change anything. */
+function tokenOk_(t) { return tokenScope_(t) === 'full'; }

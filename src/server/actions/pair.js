@@ -1,1 +1,13 @@
-LyoqCiAqIEFjdGlvbiBgcGFpcmAuCiAqIFJvdXRlcjogc3JjL3NlcnZlci83NS1hcGktcG9zdC5qcyAoZGlzcGF0Y2ggdGFibGUpLgogKi8KZnVuY3Rpb24gYWN0X3BhaXIoYiwgc2MsIGluZm8pIHsKdmFyIHByID0gZ2V0SnNvbl8oJ1BBSVInLCBudWxsKTsKICAgICAgaWYgKCFwciB8fCBwci5leHAgPCBub3dfKCkgfHwgcHIudHJpZXMgPj0gQ09ERV9UUklFUykgeyBwcm9wc18oKS5kZWxldGVQcm9wZXJ0eSgnUEFJUicpOyByZXR1cm4ganNvbl8oe29rOiBmYWxzZSwgZXJyb3I6ICdjb2RlJ30pOyB9CiAgICAgIGlmICh0eXBlb2YgYi5jb2RlICE9PSAnc3RyaW5nJyB8fCBoYXNoXyhiLmNvZGUudG9VcHBlckNhc2UoKSkgIT09IHByLmgpIHsKICAgICAgICBwci50cmllcysrOyBzZXRKc29uXygnUEFJUicsIHByKTsgcmV0dXJuIGpzb25fKHtvazogZmFsc2UsIGVycm9yOiAnY29kZSd9KTsKICAgICAgfQogICAgICBwcm9wc18oKS5kZWxldGVQcm9wZXJ0eSgnUEFJUicpOyAvLyBzaW5nbGUgdXNlCiAgICAgIHJldHVybiBqc29uXyhpc3N1ZVRva2VuXygpKTsKfQo=
+/**
+ * Action `pair`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_pair(b, sc, info) {
+var pr = getJson_('PAIR', null);
+      if (!pr || pr.exp < now_() || pr.tries >= CODE_TRIES) { props_().deleteProperty('PAIR'); return json_({ok: false, error: 'code'}); }
+      if (typeof b.code !== 'string' || hash_(b.code.toUpperCase()) !== pr.h) {
+        pr.tries++; setJson_('PAIR', pr); return json_({ok: false, error: 'code'});
+      }
+      props_().deleteProperty('PAIR'); // single use
+      return json_(issueToken_());
+}

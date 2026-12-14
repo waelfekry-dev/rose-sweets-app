@@ -1,1 +1,19 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2N1c3QtZ28nLCBmdW5jdGlvbiAoKSB7Cgphc3luYyBmdW5jdGlvbiBjdXN0R28oKXt0cnl7CiB2YXIgcGg9Y3VzdFBoKChkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnY19waCcpfHx7fSkudmFsdWUpLHB3PShkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnY19wdycpfHx7fSkudmFsdWV8fCcnLHAyPShkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnY19wdzInKXx8e30pLnZhbHVlfHwnJzsKIGlmKCEvXjAxWzAtOV17OX0kLy50ZXN0KHBoKSl7Y3VzdE1zZygn2KfZg9iq2Kgg2LHZgtmFINmF2YjYqNin2YrZhCDZhdi12LHZiiDYtdit2YrYrSAoMTEg2LHZgtmFINmK2KjYr9ijINioIDAxKScpO3JldHVybn0KIGlmKENVU1QubW9kZT09PSdsb2dpbicpe2lmKCFwdyl7Y3VzdE1zZygn2KfZg9iq2Kgg2YPZhNmF2Kkg2KfZhNiz2LEnKTtyZXR1cm59CiAgY3VzdE1zZygn2KjZitiq2K3ZgtmCLi4uJywnIzY2NicpO3ZhciByPWF3YWl0IGFwaVBvc3Qoe2FjdGlvbjonY3VzdGxvZ2luJyxwaG9uZTpwaCxwYXNzd29yZDpwd30pOwogIGlmKCFyfHwhci5vayl7Y3VzdE1zZyhjdXN0RXJyKHIpKTtyZXR1cm59CiAgaWYoci5mcCl7Y3VzdE1zZygn2YPZhNmF2Kkg2KfZhNiz2LEg2YLYr9mK2YXYqdiMINmE2KfYstmFINiq2LrZitmR2LHZh9inINmF2YYg2KfZhNiq2LfYqNmK2YIuINin2YHYqtitINin2YTZhdiq2KzYsSDZiNiz2KzZkdmEINiv2K7ZiNmELicpO3JldHVybn0KICBjdXN0RG9uZShyLnRva2VuLHBoKTtyZXR1cm59CiBpZihwdy5sZW5ndGg8Nil7Y3VzdE1zZygn2YPZhNmF2Kkg2KfZhNiz2LEg2YTYp9iy2YUgNiDYrtin2YbYp9iqINij2Ygg2KPZg9iq2LEnKTtyZXR1cm59CiBpZihwdyE9PXAyKXtjdXN0TXNnKCfZg9mE2YXYqtinINin2YTYs9ixINmF2LQg2YXYqti32KfYqNmC2KrZitmGJyk7cmV0dXJufQogY3VzdE1zZygn2KzYp9ix2Yog2KXZhti02KfYoSDYp9mE2K3Ys9in2KguLi4nLCcjNjY2Jyk7CiB2YXIgcjI9YXdhaXQgYXBpUG9zdCh7YWN0aW9uOidjdXN0bmV3JyxwaG9uZTpwaCxwYXNzd29yZDpwd30pOwogaWYoIXIyfHwhcjIub2spe2N1c3RNc2coY3VzdEVycihyMikpO3JldHVybn0KIGN1c3REb25lKHIyLnRva2VuLHBoKQp9Y2F0Y2goZSl7Y3VzdE1zZygn2K3YtdmE2Kog2YXYtNmD2YTYqdiMINis2LHZkdioINiq2KfZhtmKJyl9fQpyZXR1cm4gW2N1c3RHb107Cn0pOwo=
+RoseApp.module('admin/cust-go', function () {
+
+async function custGo(){try{
+ var ph=custPh((document.getElementById('c_ph')||{}).value),pw=(document.getElementById('c_pw')||{}).value||'',p2=(document.getElementById('c_pw2')||{}).value||'';
+ if(!/^01[0-9]{9}$/.test(ph)){custMsg('اكتب رقم موبايل مصري صحيح (11 رقم يبدأ ب 01)');return}
+ if(CUST.mode==='login'){if(!pw){custMsg('اكتب كلمة السر');return}
+  custMsg('بيتحقق...','#666');var r=await apiPost({action:'custlogin',phone:ph,password:pw});
+  if(!r||!r.ok){custMsg(custErr(r));return}
+  if(r.fp){custMsg('كلمة السر قديمة، لازم تغيّرها من التطبيق. افتح المتجر وسجّل دخول.');return}
+  custDone(r.token,ph);return}
+ if(pw.length<6){custMsg('كلمة السر لازم 6 خانات أو أكتر');return}
+ if(pw!==p2){custMsg('كلمتا السر مش متطابقتين');return}
+ custMsg('جاري إنشاء الحساب...','#666');
+ var r2=await apiPost({action:'custnew',phone:ph,password:pw});
+ if(!r2||!r2.ok){custMsg(custErr(r2));return}
+ custDone(r2.token,ph)
+}catch(e){custMsg('حصلت مشكلة، جرّب تاني')}}
+return [custGo];
+});

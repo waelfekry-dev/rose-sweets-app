@@ -1,1 +1,8 @@
-LyoqCiAqIEFjdGlvbiBgbG95ZmluZGAuCiAqIFJvdXRlcjogc3JjL3NlcnZlci83NS1hcGktcG9zdC5qcyAoZGlzcGF0Y2ggdGFibGUpLgogKi8KZnVuY3Rpb24gYWN0X2xveWZpbmQoYiwgc2MsIGluZm8pIHsKdmFyIGZwaCA9IG5vcm1QaG9uZV8oYi5waG9uZSk7IGlmICghZnBoKSByZXR1cm4ganNvbl8oe29rOiBmYWxzZSwgZXJyb3I6ICdwaG9uZSd9KTsKICAgICAgdmFyIGZlID0gbG95R2V0XyhmcGgpOyByZXR1cm4ganNvbl8oe29rOiB0cnVlLCBwdHM6IE51bWJlcihmZS5wKSB8fCAwLCBib3VuZDogISFmZS5ofSk7Cn0K
+/**
+ * Action `loyfind`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_loyfind(b, sc, info) {
+var fph = normPhone_(b.phone); if (!fph) return json_({ok: false, error: 'phone'});
+      var fe = loyGet_(fph); return json_({ok: true, pts: Number(fe.p) || 0, bound: !!fe.h});
+}

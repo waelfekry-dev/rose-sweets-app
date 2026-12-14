@@ -1,1 +1,5 @@
-CiNzb2NtbCAubW5yb3csI3ByZWYgLm1ucm93e2Rpc3BsYXk6ZmxleDthbGlnbi1pdGVtczpjZW50ZXI7anVzdGlmeS1jb250ZW50OmZsZXgtc3RhcnQ7Z2FwOjEycHg7d2lkdGg6MTAwJTtib3gtc2l6aW5nOmJvcmRlci1ib3g7YmFja2dyb3VuZDojZmZmO2JvcmRlcjoxcHggc29saWQgI2VhZGJlMztib3JkZXItcmFkaXVzOjEycHg7cGFkZGluZzoxMHB4IDEycHg7bWFyZ2luOjhweCAwO2NvbG9yOiMxMjIwNGE7Zm9udC1mYW1pbHk6aW5oZXJpdDtmb250LXNpemU6MTQuNXB4O2ZvbnQtd2VpZ2h0OjgwMDt0ZXh0LWRlY29yYXRpb246bm9uZX0KI3NvY21sIC5zbWlje3dpZHRoOjMycHg7aGVpZ2h0OjMycHg7Ym9yZGVyLXJhZGl1czoxMHB4O2Rpc3BsYXk6ZmxleDthbGlnbi1pdGVtczpjZW50ZXI7anVzdGlmeS1jb250ZW50OmNlbnRlcjtmbGV4OjAgMCAzMnB4O2NvbG9yOiNmZmY7Zm9udC1zaXplOjE2cHh9CiNzb2NtbCAuc21pYyBzdmd7d2lkdGg6MThweDtoZWlnaHQ6MThweDtmaWxsOiNmZmY7ZGlzcGxheTpibG9ja30KI3NvY21sIC5zbW5te2ZsZXg6MTt0ZXh0LWFsaWduOnJpZ2h0O2ZvbnQtd2VpZ2h0OjgwMH0K
+
+#socml .mnrow,#pref .mnrow{display:flex;align-items:center;justify-content:flex-start;gap:12px;width:100%;box-sizing:border-box;background:#fff;border:1px solid #eadbe3;border-radius:12px;padding:10px 12px;margin:8px 0;color:#12204a;font-family:inherit;font-size:14.5px;font-weight:800;text-decoration:none}
+#socml .smic{width:32px;height:32px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex:0 0 32px;color:#fff;font-size:16px}
+#socml .smic svg{width:18px;height:18px;fill:#fff;display:block}
+#socml .smnm{flex:1;text-align:right;font-weight:800}

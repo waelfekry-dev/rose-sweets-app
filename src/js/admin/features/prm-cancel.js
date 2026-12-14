@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL3BybS1jYW5jZWwnLCBmdW5jdGlvbiAoKSB7CgpmdW5jdGlvbiBwcm1DYW5jZWwoKXtQUkU9bnVsbDtwcm1EcmF3KCl9CnJldHVybiBbcHJtQ2FuY2VsXTsKfSk7Cg==
+RoseApp.module('admin/prm-cancel', function () {
+
+function prmCancel(){PRE=null;prmDraw()}
+return [prmCancel];
+});

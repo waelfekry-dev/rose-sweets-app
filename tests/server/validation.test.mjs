@@ -1,1 +1,54 @@
-aW1wb3J0IHsgdGVzdCB9IGZyb20gJ25vZGU6dGVzdCc7CmltcG9ydCBhc3NlcnQgZnJvbSAnbm9kZTphc3NlcnQvc3RyaWN0JzsKaW1wb3J0IHsgbG9hZEFwcCB9IGZyb20gJy4uL2hlbHBlcnMvZ2FzLm1qcyc7Cgpjb25zdCBhcHAgPSBsb2FkQXBwKCk7Cgp0ZXN0KCdub3JtUGhvbmVfIGFjY2VwdHMgZXZlcnkgc2hhcGUgb2YgYW4gRWd5cHRpYW4gbW9iaWxlIG51bWJlcicsICgpID0+IHsKICBmb3IgKGNvbnN0IHYgb2YgWycwMTAxMjM0NTY3OCcsICcwMTAxIDIzNCA1Njc4JywgJzAxMDEtMjM0LTU2NzgnLCAnKzIwMTAxMjM0NTY3OCcsICcwMDIwMTAxMjM0NTY3OCcsICcyMDEwMTIzNDU2NzgnLCAn2aDZodmg2aHZotmj2aTZpdmm2afZqCddKSB7CiAgICBhc3NlcnQuZXF1YWwoYXBwLm5vcm1QaG9uZV8odiksICcwMTAxMjM0NTY3OCcsIGBpbnB1dCAke3Z9YCk7CiAgfQp9KTsKCnRlc3QoJ25vcm1QaG9uZV8gcmVqZWN0cyBsYW5kbGluZXMsIHdyb25nIGxlbmd0aHMgYW5kIGp1bmsnLCAoKSA9PiB7CiAgZm9yIChjb25zdCB2IG9mIFsnJywgJzEyMycsICcwMjIzNDU2Nzg5JywgJzAxMDEyMzQ1NjcnLCAnMDEwMTIzNDU2Nzg5JywgJzAyMDEyMzQ1Njc4JywgJ2FiYycsIG51bGwsIHVuZGVmaW5lZF0pIHsKICAgIGFzc2VydC5lcXVhbChhcHAubm9ybVBob25lXyh2KSwgJycsIGBpbnB1dCAke1N0cmluZyh2KX1gKTsKICB9Cn0pOwoKdGVzdCgncU9rXyBhbGxvd3Mgd2hvbGUgcGllY2VzIGFuZCBoYWxmLWtpbG8gc3RlcHMgb25seScsICgpID0+IHsKICBhc3NlcnQuZXF1YWwoYXBwLnFPa18oMiwgJycpLCB0cnVlKTsKICBhc3NlcnQuZXF1YWwoYXBwLnFPa18oMS41LCAn2YPZitmE2YgnKSwgdHJ1ZSk7CiAgYXNzZXJ0LmVxdWFsKGFwcC5xT2tfKDAuMjUsICfZg9mK2YTZiCcpLCBmYWxzZSk7CiAgYXNzZXJ0LmVxdWFsKGFwcC5xT2tfKDEuNSwgJycpLCBmYWxzZSwgJ2EgcGllY2UgY2Fubm90IGJlIHNvbGQgaW4gaGFsdmVzJyk7CiAgYXNzZXJ0LmVxdWFsKGFwcC5xT2tfKDAsICcnKSwgZmFsc2UpOwogIGFzc2VydC5lcXVhbChhcHAucU9rXyg1MSwgJycpLCBmYWxzZSk7Cn0pOwoKdGVzdCgnbm9ybUVtYWlsXyBrZWVwcyBhIHBsYWluIGFkZHJlc3MgYW5kIHJlamVjdHMgaGVhZGVyLWluamVjdGlvbiBzaGFwZXMnLCAoKSA9PiB7CiAgYXNzZXJ0LmVxdWFsKGFwcC5ub3JtRW1haWxfKCcgIE93bmVyQEV4YW1wbGUuQ09NICcpLCAnb3duZXJAZXhhbXBsZS5jb20nKTsKICBhc3NlcnQuZXF1YWwoYXBwLm5vcm1FbWFpbF8oJ25vLWF0LXNpZ24nKSwgJycpOwogIGFzc2VydC5lcXVhbChhcHAubm9ybUVtYWlsXygnYUBiJyksICcnKTsKICBhc3NlcnQuZXF1YWwoYXBwLm5vcm1FbWFpbF8oJ2FAZXhhbXBsZS5jb21cbkJjYzogYkBleGFtcGxlLmNvbScpLCAnJyk7Cn0pOwoKdGVzdCgnY2xlYW5OYW1lXyBzdHJpcHMgbWFya3VwIGNoYXJhY3RlcnMgYW5kIHNxdWVlemVzIHNwYWNlcycsICgpID0+IHsKICBjb25zdCBjbGVhbmVkID0gYXBwLmNsZWFuTmFtZV8oJyAgQWhtZWQgICA8Yj5BbGk8L2I+ICcpOwogIGFzc2VydC5vayghY2xlYW5lZC5pbmNsdWRlcygnPCcpICYmICFjbGVhbmVkLmluY2x1ZGVzKCc+JyksICdtYXJrdXAgY2hhcmFjdGVycyBhcmUgcmVtb3ZlZCcpOwogIGFzc2VydC5vayhjbGVhbmVkLnN0YXJ0c1dpdGgoJ0FobWVkJykpOwogIGFzc2VydC5lcXVhbChhcHAuY2xlYW5OYW1lXygneCcucmVwZWF0KDgwKSkubGVuZ3RoLCA0MCk7Cn0pOwoKdGVzdCgnbm9ybUNvZGVfIGZvbGRzIEFyYWJpYyBkaWdpdHMgYW5kIGlnbm9yZXMgc2VwYXJhdG9ycycsICgpID0+IHsKICBhc3NlcnQuZXF1YWwoYXBwLm5vcm1Db2RlXygnICBzLWEgMTAgJyksICdTQTEwJyk7CiAgYXNzZXJ0LmVxdWFsKGFwcC5ub3JtQ29kZV8oJ9mh2aLZoycpLCAnMTIzJyk7CiAgYXNzZXJ0LmVxdWFsKGFwcC5ub3JtQ29kZV8oJycpLCAnJyk7Cn0pOwoKdGVzdCgnb3duZXIgcGFzc3dvcmQgcG9saWN5OiAxMisgY2hhcmFjdGVycywgbm90IGEga25vd24gd2VhayBvbmUsIG5vdCB0aGUgZW1haWwnLCAoKSA9PiB7CiAgYXNzZXJ0LmVxdWFsKGFwcC5wd1BvbGljeV8oJ3Nob3J0MTIzNCcsIHRydWUpLCAnd2VhaycpOwogIGFzc2VydC5lcXVhbChhcHAucHdQb2xpY3lfKCdhYWFhYWFhYWFhYWFhJywgdHJ1ZSksICd3ZWFrJyk7CiAgYXNzZXJ0LmVxdWFsKGFwcC5wd1BvbGljeV8oJ3Bhc3N3b3JkMScsIHRydWUpLCAnd2VhaycpOwogIGFzc2VydC5lcXVhbChhcHAucHdQb2xpY3lfKCdvd25lckBleGFtcGxlLmNvbScsIHRydWUsICdvd25lckBleGFtcGxlLmNvbScpLCAnd2VhaycpOwogIGFzc2VydC5lcXVhbChhcHAucHdQb2xpY3lfKCdhLWdvb2QtcGFzc3BocmFzZS00MicsIHRydWUpLCAnJyk7Cn0pOwo=
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { loadApp } from '../helpers/gas.mjs';
+
+const app = loadApp();
+
+test('normPhone_ accepts every shape of an Egyptian mobile number', () => {
+  for (const v of ['01012345678', '0101 234 5678', '0101-234-5678', '+201012345678', '00201012345678', '201012345678', '٠١٠١٢٣٤٥٦٧٨']) {
+    assert.equal(app.normPhone_(v), '01012345678', `input ${v}`);
+  }
+});
+
+test('normPhone_ rejects landlines, wrong lengths and junk', () => {
+  for (const v of ['', '123', '0223456789', '0101234567', '010123456789', '02012345678', 'abc', null, undefined]) {
+    assert.equal(app.normPhone_(v), '', `input ${String(v)}`);
+  }
+});
+
+test('qOk_ allows whole pieces and half-kilo steps only', () => {
+  assert.equal(app.qOk_(2, ''), true);
+  assert.equal(app.qOk_(1.5, 'كيلو'), true);
+  assert.equal(app.qOk_(0.25, 'كيلو'), false);
+  assert.equal(app.qOk_(1.5, ''), false, 'a piece cannot be sold in halves');
+  assert.equal(app.qOk_(0, ''), false);
+  assert.equal(app.qOk_(51, ''), false);
+});
+
+test('normEmail_ keeps a plain address and rejects header-injection shapes', () => {
+  assert.equal(app.normEmail_('  Owner@Example.COM '), 'owner@example.com');
+  assert.equal(app.normEmail_('no-at-sign'), '');
+  assert.equal(app.normEmail_('a@b'), '');
+  assert.equal(app.normEmail_('a@example.com\nBcc: b@example.com'), '');
+});
+
+test('cleanName_ strips markup characters and squeezes spaces', () => {
+  const cleaned = app.cleanName_('  Ahmed   <b>Ali</b> ');
+  assert.ok(!cleaned.includes('<') && !cleaned.includes('>'), 'markup characters are removed');
+  assert.ok(cleaned.startsWith('Ahmed'));
+  assert.equal(app.cleanName_('x'.repeat(80)).length, 40);
+});
+
+test('normCode_ folds Arabic digits and ignores separators', () => {
+  assert.equal(app.normCode_('  s-a 10 '), 'SA10');
+  assert.equal(app.normCode_('١٢٣'), '123');
+  assert.equal(app.normCode_(''), '');
+});
+
+test('owner password policy: 12+ characters, not a known weak one, not the email', () => {
+  assert.equal(app.pwPolicy_('short1234', true), 'weak');
+  assert.equal(app.pwPolicy_('aaaaaaaaaaaaa', true), 'weak');
+  assert.equal(app.pwPolicy_('password1', true), 'weak');
+  assert.equal(app.pwPolicy_('owner@example.com', true, 'owner@example.com'), 'weak');
+  assert.equal(app.pwPolicy_('a-good-passphrase-42', true), '');
+});

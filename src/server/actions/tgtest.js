@@ -1,1 +1,8 @@
-LyoqCiAqIEFjdGlvbiBgdGd0ZXN0YC4KICogUm91dGVyOiBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzIChkaXNwYXRjaCB0YWJsZSkuCiAqLwpmdW5jdGlvbiBhY3RfdGd0ZXN0KGIsIHNjLCBpbmZvKSB7CnZhciBzZW50ID0gdGdTZW5kXygn4pyFINiq2KzYsdio2Kkg2KXYtNi52KfYsSDZhdmGINiq2LfYqNmK2YIgUk9TRSBTV0VFVFMnKTsKICAgICAgcmV0dXJuIGpzb25fKHtvazogdHJ1ZSwgc2VudDogc2VudCwgaGFzVG9rZW46ICEhcHJvcHNfKCkuZ2V0UHJvcGVydHkoJ1RHX1RPS0VOJyksIGhhc0NoYXQ6ICEhcHJvcHNfKCkuZ2V0UHJvcGVydHkoJ1RHX0NIQVQnKX0pOwp9Cg==
+/**
+ * Action `tgtest`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_tgtest(b, sc, info) {
+var sent = tgSend_('✅ تجربة إشعار من تطبيق ROSE SWEETS');
+      return json_({ok: true, sent: sent, hasToken: !!props_().getProperty('TG_TOKEN'), hasChat: !!props_().getProperty('TG_CHAT')});
+}

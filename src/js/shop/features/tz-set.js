@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvdHotc2V0JywgZnVuY3Rpb24gKCkgewoKZnVuY3Rpb24gdHpTZXQobil7dHJ5e0xTLnNldCgnc3dlZXRzX3R6JyxTdHJpbmcobikpfWNhdGNoKGUpe31kb2N1bWVudC5ib2R5LmNsYXNzTGlzdC5yZW1vdmUoJ3R6MScsJ3R6MicpO2lmKG4pZG9jdW1lbnQuYm9keS5jbGFzc0xpc3QuYWRkKCd0eicrbik7WzAsMSwyXS5mb3JFYWNoKGk9Pntjb25zdCBiPSQoJ3R6JytpKTtpZihiKWIuY2xhc3NMaXN0LnRvZ2dsZSgnb24nLGk9PT1uKX0pfQpyZXR1cm4gW3R6U2V0XTsKfSk7Cg==
+RoseApp.module('shop/tz-set', function () {
+
+function tzSet(n){try{LS.set('sweets_tz',String(n))}catch(e){}document.body.classList.remove('tz1','tz2');if(n)document.body.classList.add('tz'+n);[0,1,2].forEach(i=>{const b=$('tz'+i);if(b)b.classList.toggle('on',i===n)})}
+return [tzSet];
+});

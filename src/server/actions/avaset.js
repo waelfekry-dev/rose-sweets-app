@@ -1,1 +1,13 @@
-LyoqCiAqIEFjdGlvbiBgYXZhc2V0YC4KICogUm91dGVyOiBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzIChkaXNwYXRjaCB0YWJsZSkuCiAqLwpmdW5jdGlvbiBhY3RfYXZhc2V0KGIsIHNjLCBpbmZvKSB7CnZhciBhdnBoID0gbm9ybVBob25lXyhiLnBoKSB8fCAnJzsKICAgICAgdmFyIGF2aW1nID0gU3RyaW5nKGIuaW1nIHx8ICcnKTsKICAgICAgaWYgKCFhdnBoIHx8IGF2aW1nLmluZGV4T2YoJ2RhdGE6aW1hZ2UvJykgIT09IDAgfHwgYXZpbWcubGVuZ3RoID4gMjAwMDAwKSByZXR1cm4ganNvbl8oe29rOiBmYWxzZSwgZXJyb3I6ICdpbWcnfSk7CiAgICAgIHZhciBhdm0gPSBnZXRKc29uXygnQVZBUycsIHt9KTsgaWYgKCFhdm0gfHwgdHlwZW9mIGF2bSAhPT0gJ29iamVjdCcpIGF2bSA9IHt9OwogICAgICBhdm1bYXZwaF0gPSBhdmltZzsKICAgICAgc2V0SnNvbl8oJ0FWQVMnLCBhdm0pOwogICAgICByZXR1cm4ganNvbl8oe29rOiB0cnVlfSk7Cn0K
+/**
+ * Action `avaset`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_avaset(b, sc, info) {
+var avph = normPhone_(b.ph) || '';
+      var avimg = String(b.img || '');
+      if (!avph || avimg.indexOf('data:image/') !== 0 || avimg.length > 200000) return json_({ok: false, error: 'img'});
+      var avm = getJson_('AVAS', {}); if (!avm || typeof avm !== 'object') avm = {};
+      avm[avph] = avimg;
+      setJson_('AVAS', avm);
+      return json_({ok: true});
+}

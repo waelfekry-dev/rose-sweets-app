@@ -1,1 +1,7 @@
-LyoqCiAqIEFjdGlvbiBgcHJvbW9saXN0YC4KICogUm91dGVyOiBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzIChkaXNwYXRjaCB0YWJsZSkuCiAqLwpmdW5jdGlvbiBhY3RfcHJvbW9saXN0KGIsIHNjLCBpbmZvKSB7CnJldHVybiBqc29uXyh7b2s6IHRydWUsIGxpc3Q6IGdldEpzb25fKCdQUk9NT1MnLCBbXSksIGNvZGVzOiBnZXRKc29uXygnQ09ERVMnLCBbXSl9KTsKfQo=
+/**
+ * Action `promolist`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_promolist(b, sc, info) {
+return json_({ok: true, list: getJson_('PROMOS', []), codes: getJson_('CODES', [])});
+}

@@ -1,1 +1,13 @@
-LyoqCiAqIEFjdGlvbiBgYXVkdXJsYC4KICogUm91dGVyOiBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzIChkaXNwYXRjaCB0YWJsZSkuCiAqLwpmdW5jdGlvbiBhY3RfYXVkdXJsKGIsIHNjLCBpbmZvKSB7CnZhciBhdSA9IFN0cmluZyhiLnVybCB8fCAnJykudHJpbSgpLCBkbSA9IGF1Lm1hdGNoKC9eaHR0cHM6XC9cL2RyaXZlXC5nb29nbGVcLmNvbVwvZmlsZVwvZFwvKFtBLVphLXowLTlfLV17MTAsfSkvKSB8fCBhdS5tYXRjaCgvXmh0dHBzOlwvXC9kcml2ZVwuZ29vZ2xlXC5jb21cLyg/Om9wZW58dWMpXD8oPzpbXiNdKiYpP2lkPShbQS1aYS16MC05Xy1dezEwLH0pLyk7CiAgICAgIGlmIChkbSkgYXUgPSAnaHR0cHM6Ly9kcml2ZS5nb29nbGUuY29tL3VjP2V4cG9ydD1kb3dubG9hZCZpZD0nICsgZG1bMV07CiAgICAgIGlmICghL15odHRwczpcL1wvW15cc1wvXStcL1xTKiR8Xmh0dHBzOlwvXC9bXlxzXC9dKyQvLnRlc3QoYXUpIHx8IGF1Lmxlbmd0aCA+IDYwMCkgcmV0dXJuIGpzb25fKHtvazogZmFsc2UsIGVycm9yOiAndXJsJ30pOwogICAgICB2YXIgYXVyOwogICAgICB0cnkgeyBhdXIgPSBVcmxGZXRjaEFwcC5mZXRjaChhdSwge211dGVIdHRwRXhjZXB0aW9uczogdHJ1ZSwgZm9sbG93UmVkaXJlY3RzOiB0cnVlfSk7IH0gY2F0Y2ggKGUxMCkgeyByZXR1cm4ganNvbl8oe29rOiBmYWxzZSwgZXJyb3I6ICdmZXRjaCd9KTsgfQogICAgICBpZiAoYXVyLmdldFJlc3BvbnNlQ29kZSgpICE9PSAyMDApIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ2ZldGNoJ30pOwogICAgICByZXR1cm4ganNvbl8oYXVkU3RvcmVfKGF1ci5nZXRDb250ZW50KCkpKTsKfQo=
+/**
+ * Action `audurl`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_audurl(b, sc, info) {
+var au = String(b.url || '').trim(), dm = au.match(/^https:\/\/drive\.google\.com\/file\/d\/([A-Za-z0-9_-]{10,})/) || au.match(/^https:\/\/drive\.google\.com\/(?:open|uc)\?(?:[^#]*&)?id=([A-Za-z0-9_-]{10,})/);
+      if (dm) au = 'https://drive.google.com/uc?export=download&id=' + dm[1];
+      if (!/^https:\/\/[^\s\/]+\/\S*$|^https:\/\/[^\s\/]+$/.test(au) || au.length > 600) return json_({ok: false, error: 'url'});
+      var aur;
+      try { aur = UrlFetchApp.fetch(au, {muteHttpExceptions: true, followRedirects: true}); } catch (e10) { return json_({ok: false, error: 'fetch'}); }
+      if (aur.getResponseCode() !== 200) return json_({ok: false, error: 'fetch'});
+      return json_(audStore_(aur.getContent()));
+}

@@ -1,1 +1,6 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2EtY2gtcHcnLCBmdW5jdGlvbiAoKSB7Cgphc3luYyBmdW5jdGlvbiBhQ2hQdygpe2NvbnN0IHI9YXdhaXQgYXBpUG9zdCh7YWN0aW9uOidjaHB3Jyx0b2tlbjpteVRvaygpLG9sZDokKCdtX29sZCcpLnZhbHVlLHBhc3N3b3JkOiQoJ21fbmV3JykudmFsdWV9KTskKCdtX2VycicpLnN0eWxlLmNvbG9yPXImJnIub2s/JyMwNzAnOicjYTAwJzsKJCgnbV9lcnInKS50ZXh0Q29udGVudD1yJiZyLm9rPyfYp9iq2LrZitix2Kog2YPZhNmF2Kkg2KfZhNiz2LEuJzphZXJyKHIpO2lmKHImJnIub2speyQoJ21fb2xkJykudmFsdWU9Jyc7JCgnbV9uZXcnKS52YWx1ZT0nJztpZihtZU93bmVyJiZiaW9TdGF0ZSgpPT09J29uJyliaW9DYWxsKCdiaW9PZmYnKX19CnJldHVybiBbYUNoUHddOwp9KTsK
+RoseApp.module('admin/a-ch-pw', function () {
+
+async function aChPw(){const r=await apiPost({action:'chpw',token:myTok(),old:$('m_old').value,password:$('m_new').value});$('m_err').style.color=r&&r.ok?'#070':'#a00';
+$('m_err').textContent=r&&r.ok?'اتغيرت كلمة السر.':aerr(r);if(r&&r.ok){$('m_old').value='';$('m_new').value='';if(meOwner&&bioState()==='on')bioCall('bioOff')}}
+return [aChPw];
+});

@@ -1,1 +1,17 @@
-LyoqCiAqIEFjdGlvbiBgZmJhZGRgLgogKiBSb3V0ZXI6IHNyYy9zZXJ2ZXIvNzUtYXBpLXBvc3QuanMgKGRpc3BhdGNoIHRhYmxlKS4KICovCmZ1bmN0aW9uIGFjdF9mYmFkZChiLCBzYywgaW5mbykgewp2YXIgZnBoMCA9IG5vcm1QaG9uZV8oYi5waCkgfHwgJyc7CiAgICAgIGlmICghY3VzdExpbWl0XygnRicgKyAoZnBoMCB8fCAneCcpKSkgcmV0dXJuIGpzb25fKHtvazogZmFsc2UsIGVycm9yOiAnd2FpdCd9KTsKICAgICAgdmFyIGZ0eHQgPSBTdHJpbmcoYi50eHQgfHwgJycpLnRyaW0oKS5zbGljZSgwLCAxMDAwKTsKICAgICAgaWYgKCFmdHh0KSByZXR1cm4ganNvbl8oe29rOiBmYWxzZSwgZXJyb3I6ICdlbXB0eSd9KTsKICAgICAgdmFyIGZubSA9IFN0cmluZyhiLm4gfHwgJycpLnRyaW0oKS5zbGljZSgwLCA2MCk7CiAgICAgIHZhciBmbDAgPSBnZXRKc29uXygnRkVFREJBQ0snLCBbXSk7CiAgICAgIGlmICghQXJyYXkuaXNBcnJheShmbDApKSBmbDAgPSBbXTsKICAgICAgZmwwLnVuc2hpZnQoe2lkOiAnZicgKyBub3dfKCkgKyBNYXRoLmZsb29yKE1hdGgucmFuZG9tKCkgKiA5MDAgKyAxMDApLCB0eHQ6IGZ0eHQsIG46IGZubSwgcGg6IGZwaDAsIHQ6IG5vd18oKSwgcjogZmFsc2V9KTsKICAgICAgaWYgKGZsMC5sZW5ndGggPiA1MDApIGZsMCA9IGZsMC5zbGljZSgwLCA1MDApOwogICAgICBzZXRKc29uXygnRkVFREJBQ0snLCBmbDApOwogICAgICByZXR1cm4ganNvbl8oe29rOiB0cnVlfSk7Cn0K
+/**
+ * Action `fbadd`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_fbadd(b, sc, info) {
+var fph0 = normPhone_(b.ph) || '';
+      if (!custLimit_('F' + (fph0 || 'x'))) return json_({ok: false, error: 'wait'});
+      var ftxt = String(b.txt || '').trim().slice(0, 1000);
+      if (!ftxt) return json_({ok: false, error: 'empty'});
+      var fnm = String(b.n || '').trim().slice(0, 60);
+      var fl0 = getJson_('FEEDBACK', []);
+      if (!Array.isArray(fl0)) fl0 = [];
+      fl0.unshift({id: 'f' + now_() + Math.floor(Math.random() * 900 + 100), txt: ftxt, n: fnm, ph: fph0, t: now_(), r: false});
+      if (fl0.length > 500) fl0 = fl0.slice(0, 500);
+      setJson_('FEEDBACK', fl0);
+      return json_({ok: true});
+}

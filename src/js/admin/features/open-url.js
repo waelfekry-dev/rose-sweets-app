@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL29wZW4tdXJsJywgZnVuY3Rpb24gKCkgewoKZnVuY3Rpb24gb3BlblVybCh1KXt0cnl7dmFyIHc9d2luZG93Lm9wZW4odSwnX2JsYW5rJywnbm9vcGVuZXInKTtpZih3KXJldHVybn1jYXRjaChlKXt9dHJ5e2lmKHdpbmRvdy50b3AmJndpbmRvdy50b3AhPT13aW5kb3cpe3dpbmRvdy50b3AubG9jYXRpb24uaHJlZj11O3JldHVybn19Y2F0Y2goZTIpe31sb2NhdGlvbi5ocmVmPXV9CnJldHVybiBbb3BlblVybF07Cn0pOwo=
+RoseApp.module('admin/open-url', function () {
+
+function openUrl(u){try{var w=window.open(u,'_blank','noopener');if(w)return}catch(e){}try{if(window.top&&window.top!==window){window.top.location.href=u;return}}catch(e2){}location.href=u}
+return [openUrl];
+});

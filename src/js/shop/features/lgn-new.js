@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvbGduLW5ldycsIGZ1bmN0aW9uICgpIHsKCmFzeW5jIGZ1bmN0aW9uIGxnbk5ldygpe2NvbnN0IHAxPSgkKCdsZ19wdycpfHx7fSkudmFsdWV8fCcnLHAyPSgkKCdsZ19wdzInKXx8e30pLnZhbHVlfHwnJzt2YXIgYjE9cDEubGVuZ3RoPDYsYjI9cDEhPT1wMjtpZihiMSlmRXJyKCdsZ19wdycscDE/J9mD2YTZhdipINin2YTYs9ixINmE2KfYstmFIDYg2K7Yp9mG2KfYqiDYo9mIINij2YPYqtixJzon2KfZg9iq2Kgg2YPZhNmF2Kkg2KfZhNiz2LEnLCdwdzYnKTtpZihiMilmRXJyKCdsZ19wdzInLCfZg9mE2YXYqtinINin2YTYs9ixINmF2LQg2YXYqti32KfYqNmC2KrZitmGJywnbXQnLGIxKTtpZihiMXx8YjIpe2xnbk1zZygnJyk7cmV0dXJufWxnbk1zZygn2KzYp9ix2Yog2KXZhti02KfYoSDYp9mE2K3Ys9in2KguLi4nLCcjNjY2Jyk7Y29uc3Qgcj1hd2FpdCBhcGlQb3N0KHthY3Rpb246J2N1c3RuZXcnLHBob25lOkxHLnBoLHBhc3N3b3JkOnAxfSk7aWYoIXJ8fCFyLm9rKXtsZ25Nc2cobGduRXJyKHIpKTtyZXR1cm59bGduRG9uZShyLnRva2VuLExHLnBoKX0KcmV0dXJuIFtsZ25OZXddOwp9KTsK
+RoseApp.module('shop/lgn-new', function () {
+
+async function lgnNew(){const p1=($('lg_pw')||{}).value||'',p2=($('lg_pw2')||{}).value||'';var b1=p1.length<6,b2=p1!==p2;if(b1)fErr('lg_pw',p1?'كلمة السر لازم 6 خانات أو أكتر':'اكتب كلمة السر','pw6');if(b2)fErr('lg_pw2','كلمتا السر مش متطابقتين','mt',b1);if(b1||b2){lgnMsg('');return}lgnMsg('جاري إنشاء الحساب...','#666');const r=await apiPost({action:'custnew',phone:LG.ph,password:p1});if(!r||!r.ok){lgnMsg(lgnErr(r));return}lgnDone(r.token,LG.ph)}
+return [lgnNew];
+});

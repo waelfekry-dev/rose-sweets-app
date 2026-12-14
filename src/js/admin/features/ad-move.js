@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2FkLW1vdmUnLCBmdW5jdGlvbiAoKSB7Cgphc3luYyBmdW5jdGlvbiBhZE1vdmUoaSxkaXIpe3ZhciBqPWkrZGlyO2lmKCFBRFNbaV18fGo8MHx8aj49QURTLmxlbmd0aClyZXR1cm47dmFyIGxpc3Q9QURTLnNsaWNlKCk7dmFyIHQ9bGlzdFtpXTtsaXN0W2ldPWxpc3Rbal07bGlzdFtqXT10O3ZhciByPWF3YWl0IGFwaVBvc3Qoe2FjdGlvbjonYWRzZXQnLHRva2VuOnRvaygpLGl0ZW1zOmxpc3R9KTt2YXIgbT0kKCdhZF9tc2cnKTtpZihyJiZyLm9rKXtBRFM9QXJyYXkuaXNBcnJheShyLmxpc3QpP3IubGlzdDpsaXN0O2FkTGlzdCgpO20uc3R5bGUuY29sb3I9JyMwYTcnO20udGV4dENvbnRlbnQ9J9in2KrYutmK2LEg2KfZhNiq2LHYqtmK2KguJ31lbHNle20uc3R5bGUuY29sb3I9JyNhMDAnO20udGV4dENvbnRlbnQ9J9mF2KfZgtiv2LHZhtin2LQg2YbYutmK2LEg2KfZhNiq2LHYqtmK2KguINis2LHZkdioINiq2KfZhtmKJ319CnJldHVybiBbYWRNb3ZlXTsKfSk7Cg==
+RoseApp.module('admin/ad-move', function () {
+
+async function adMove(i,dir){var j=i+dir;if(!ADS[i]||j<0||j>=ADS.length)return;var list=ADS.slice();var t=list[i];list[i]=list[j];list[j]=t;var r=await apiPost({action:'adset',token:tok(),items:list});var m=$('ad_msg');if(r&&r.ok){ADS=Array.isArray(r.list)?r.list:list;adList();m.style.color='#0a7';m.textContent='اتغير الترتيب.'}else{m.style.color='#a00';m.textContent='ماقدرناش نغير الترتيب. جرّب تاني'}}
+return [adMove];
+});

@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvdHJrLXBpY2snLCBmdW5jdGlvbiAoKSB7CgpmdW5jdGlvbiB0cmtQaWNrKGlkKXt2YXIgaT0kKCd0cmtfaWQnKSxwPSQoJ3Rya19waCcpO2lmKGkpaS52YWx1ZT1yZWYoaWQpO2lmKHAmJiFwLnZhbHVlKXt0cnl7cC52YWx1ZT1MUy5nZXQoJ3N3ZWV0c19waCcpfHwnJ31jYXRjaChlKXt9fXRya0dvKCl9CnJldHVybiBbdHJrUGlja107Cn0pOwo=
+RoseApp.module('shop/trk-pick', function () {
+
+function trkPick(id){var i=$('trk_id'),p=$('trk_ph');if(i)i.value=ref(id);if(p&&!p.value){try{p.value=LS.get('sweets_ph')||''}catch(e){}}trkGo()}
+return [trkPick];
+});

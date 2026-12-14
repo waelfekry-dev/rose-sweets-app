@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvcmF0ZS1lZGl0JywgZnVuY3Rpb24gKCkgewoKZnVuY3Rpb24gcmF0ZUVkaXQoKXtMUy5zZXQoJ3N3ZWV0c19yZG9uZScsJycpO1JWUz0wO2lmKHdpbmRvdy5yU3Jlc2V0KXJTcmVzZXQoKTt2YXIgYT0kKCdybXNnJyksYj0kKCdydl9tJyk7aWYoYSlhLnRleHRDb250ZW50PScnO2lmKGIpYi50ZXh0Q29udGVudD0nJzt2YXIgYz0kKCdyYnRuJyk7aWYoYyljLmRpc2FibGVkPXRydWU7cnZTdGFycygpO3JhdGVVaSgpfQpyZXR1cm4gW3JhdGVFZGl0XTsKfSk7Cg==
+RoseApp.module('shop/rate-edit', function () {
+
+function rateEdit(){LS.set('sweets_rdone','');RVS=0;if(window.rSreset)rSreset();var a=$('rmsg'),b=$('rv_m');if(a)a.textContent='';if(b)b.textContent='';var c=$('rbtn');if(c)c.disabled=true;rvStars();rateUi()}
+return [rateEdit];
+});

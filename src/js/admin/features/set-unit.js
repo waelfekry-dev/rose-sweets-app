@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL3NldC11bml0JywgZnVuY3Rpb24gKCkgewoKZnVuY3Rpb24gc2V0VW5pdCh2KXt0cnl7dmFyIGk9ZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ2VfdW5pdCcpO2lmKGkpe2kudmFsdWU9dn19Y2F0Y2goZSl7fXVuaXRSZW5kZXIoKX0KcmV0dXJuIFtzZXRVbml0XTsKfSk7Cg==
+RoseApp.module('admin/set-unit', function () {
+
+function setUnit(v){try{var i=document.getElementById('e_unit');if(i){i.value=v}}catch(e){}unitRender()}
+return [setUnit];
+});

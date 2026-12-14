@@ -1,1 +1,4 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2FjYy1iYWNrJywgZnVuY3Rpb24gKCkgewpmdW5jdGlvbiBhY2NCYWNrKCl7aWYod2luZG93Ll9fcGlja2QpcGlja09wZW4oKTtlbHNlIHBpbk9wZW4yKCl9CnJldHVybiBbYWNjQmFja107Cn0pOwo=
+RoseApp.module('admin/acc-back', function () {
+function accBack(){if(window.__pickd)pickOpen();else pinOpen2()}
+return [accBack];
+});

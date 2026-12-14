@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL3B3LWV5ZScsIGZ1bmN0aW9uICgpIHsKCmZ1bmN0aW9uIHB3RXllKGlkLGIsdil7Y29uc3QgaT0kKGlkKTtjb25zdCBvbj12PT09dW5kZWZpbmVkP2kudHlwZT09PSdwYXNzd29yZCc6ISF2O2kudHlwZT1vbj8ndGV4dCc6J3Bhc3N3b3JkJztiLnF1ZXJ5U2VsZWN0b3IoJy5leScpLnN0eWxlLmRpc3BsYXk9b24/J25vbmUnOicnO2IucXVlcnlTZWxlY3RvcignLmV5eCcpLnN0eWxlLmRpc3BsYXk9b24/Jyc6J25vbmUnO2Iuc2V0QXR0cmlidXRlKCdhcmlhLXByZXNzZWQnLG9uKX0KcmV0dXJuIFtwd0V5ZV07Cn0pOwo=
+RoseApp.module('admin/pw-eye', function () {
+
+function pwEye(id,b,v){const i=$(id);const on=v===undefined?i.type==='password':!!v;i.type=on?'text':'password';b.querySelector('.ey').style.display=on?'none':'';b.querySelector('.eyx').style.display=on?'':'none';b.setAttribute('aria-pressed',on)}
+return [pwEye];
+});

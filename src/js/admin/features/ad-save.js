@@ -1,1 +1,16 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2FkLXNhdmUnLCBmdW5jdGlvbiAoKSB7Cgphc3luYyBmdW5jdGlvbiBhZFNhdmUocHViKXt2YXIgbT0kKCdhZF9tc2cnKTttLnN0eWxlLmNvbG9yPScnOwppZighQUQuaXRlbUlkKXttLnN0eWxlLmNvbG9yPScjYTAwJzttLnRleHRDb250ZW50PSfYp9iu2KrYp9ixINin2YTYtdmG2YEg2KfZhNij2YjZhC4nO3JldHVybn0KaWYoIVN0cmluZyhBRC50fHwnJykudHJpbSgpKXttLnN0eWxlLmNvbG9yPScjYTAwJzttLnRleHRDb250ZW50PSfYp9mD2KrYqCDYudmG2YjYp9mGINin2YTYpdi52YTYp9mGLic7cmV0dXJufQp2YXIgaXQ9YWRJdGVtKEFELml0ZW1JZCk7dmFyIGxpc3Q9QURTLnNsaWNlKCk7CnZhciByZWM9e2lkOkFELmlkfHwoJ2FkJytEYXRlLm5vdygpLnRvU3RyaW5nKDM2KSksaXRlbUlkOkFELml0ZW1JZCx0OlN0cmluZyhBRC50KS50cmltKCkuc2xpY2UoMCw2MCksc3ViOlN0cmluZyhBRC5zdWJ8fCcnKS50cmltKCkuc2xpY2UoMCw0MCksazooQUQuaz09PSdhJz8nYSc6J28nKSxwMTooQUQucDF8fG51bGwpLHAyOihBRC5wMnx8bnVsbCksaW1nOkFELmltZ3x8JycscHViOiEhcHVifTsKaWYoIXJlYy5pbWcmJml0JiZpdC5waG90b3MmJml0LnBob3Rvc1swXSlyZWMuaW1nPWl0LnBob3Rvc1swXTsKdmFyIGF0PS0xO2xpc3QuZm9yRWFjaChmdW5jdGlvbih4LGkpe2lmKHgmJnguaWQ9PT1yZWMuaWQpYXQ9aX0pOwppZihhdDwwKXtpZihsaXN0Lmxlbmd0aD49MjApe20uc3R5bGUuY29sb3I9JyNhMDAnO20udGV4dENvbnRlbnQ9J9ij2YLYtdmJINi52K/YryDYpdi52YTYp9mG2KfYqiAyMC4g2KfZhdiz2K0g2YjYp9it2K8g2KfZhNij2YjZhC4nO3JldHVybn1saXN0LnB1c2gocmVjKX1lbHNlIGxpc3RbYXRdPXJlYzsKbS50ZXh0Q29udGVudD0n2KjZitiq2K3Zgdi4Li4uJzsKdmFyIHI9YXdhaXQgYXBpUG9zdCh7YWN0aW9uOidhZHNldCcsdG9rZW46dG9rKCksaXRlbXM6bGlzdH0pOwppZihyJiZyLm9rKXtBRFM9QXJyYXkuaXNBcnJheShyLmxpc3QpP3IubGlzdDpsaXN0O0FELmlkPXJlYy5pZDtBRC5wdWI9cmVjLnB1YjthZExpc3QoKTttLnN0eWxlLmNvbG9yPScjMGE3JzttLnRleHRDb250ZW50PXB1Yj8n2KfZhNil2LnZhNin2YYg2KfYqtmG2LTYsS4g2YfZiti42YfYsSDZgdmKINin2YTYqNin2YbYsSDYo9mI2YQg2YXYpyDYp9mE2LnZhdmK2YQg2YrZgdiq2K0g2KfZhNiq2LfYqNmK2YIuJzon2KfYqtit2YHYuCDZg9mF2LPZiNiv2Kkg4oCUINmF2LQg2YfZiti42YfYsSDZhNmE2LnZhdmE2KfYoS4nfQplbHNle20uc3R5bGUuY29sb3I9JyNhMDAnO20udGV4dENvbnRlbnQ9KHImJnIuZXJyb3I9PT0nYXV0aCcpPyfYp9mG2KrZh9iqINi12YTYp9it2YrYqSDYp9mE2K/YrtmI2YQuINin2LHYrNi5INmI2KfYr9iu2YQg2KrYp9mG2YonOifZhdin2YLYr9ix2YbYp9i0INmG2K3Zgdi4LiDYrNix2ZHYqCDYqtin2YbZiid9fQpyZXR1cm4gW2FkU2F2ZV07Cn0pOwo=
+RoseApp.module('admin/ad-save', function () {
+
+async function adSave(pub){var m=$('ad_msg');m.style.color='';
+if(!AD.itemId){m.style.color='#a00';m.textContent='اختار الصنف الأول.';return}
+if(!String(AD.t||'').trim()){m.style.color='#a00';m.textContent='اكتب عنوان الإعلان.';return}
+var it=adItem(AD.itemId);var list=ADS.slice();
+var rec={id:AD.id||('ad'+Date.now().toString(36)),itemId:AD.itemId,t:String(AD.t).trim().slice(0,60),sub:String(AD.sub||'').trim().slice(0,40),k:(AD.k==='a'?'a':'o'),p1:(AD.p1||null),p2:(AD.p2||null),img:AD.img||'',pub:!!pub};
+if(!rec.img&&it&&it.photos&&it.photos[0])rec.img=it.photos[0];
+var at=-1;list.forEach(function(x,i){if(x&&x.id===rec.id)at=i});
+if(at<0){if(list.length>=20){m.style.color='#a00';m.textContent='أقصى عدد إعلانات 20. امسح واحد الأول.';return}list.push(rec)}else list[at]=rec;
+m.textContent='بيتحفظ...';
+var r=await apiPost({action:'adset',token:tok(),items:list});
+if(r&&r.ok){ADS=Array.isArray(r.list)?r.list:list;AD.id=rec.id;AD.pub=rec.pub;adList();m.style.color='#0a7';m.textContent=pub?'الإعلان اتنشر. هيظهر في البانر أول ما العميل يفتح التطبيق.':'اتحفظ كمسودة — مش هيظهر للعملاء.'}
+else{m.style.color='#a00';m.textContent=(r&&r.error==='auth')?'انتهت صلاحية الدخول. ارجع وادخل تاني':'ماقدرناش نحفظ. جرّب تاني'}}
+return [adSave];
+});

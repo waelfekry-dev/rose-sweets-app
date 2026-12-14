@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL3N0YWZmLW91dCcsIGZ1bmN0aW9uICgpIHsKCmFzeW5jIGZ1bmN0aW9uIHN0YWZmT3V0KCl7aWYoc3RvaygpKWF3YWl0IGFwaVBvc3Qoe2FjdGlvbjonbG9nb3V0Jyx0b2tlbjpzdG9rKCl9KTt0cnl7YXdhaXQgYmlvQ2FsbCgncHVzaE9mZicpfWNhdGNoKGUpe31MUy5kZWwoJ3N3ZWV0c19zdG9rJyk7TFMuZGVsKCdzd2VldHNfcHN0Jyk7cGFnZSgncGluJyl9CnJldHVybiBbc3RhZmZPdXRdOwp9KTsK
+RoseApp.module('admin/staff-out', function () {
+
+async function staffOut(){if(stok())await apiPost({action:'logout',token:stok()});try{await bioCall('pushOff')}catch(e){}LS.del('sweets_stok');LS.del('sweets_pst');page('pin')}
+return [staffOut];
+});

@@ -1,1 +1,7 @@
-aW1wb3J0IHsgdGVzdCB9IGZyb20gJ25vZGU6dGVzdCc7CmltcG9ydCB7IGNoZWNrTW9kdWxlIH0gZnJvbSAnLi4vLi4vaGVscGVycy9tb2R1bGVzLm1qcyc7Cgp0ZXN0KCdtb2R1bGUgc2hvcC9zaG93IGlzIHNlbGYtY29udGFpbmVkJywgKCkgPT4gewogIGNvbnN0IHsgZnVuY3Rpb25zIH0gPSBjaGVja01vZHVsZSgnc3JjL2pzL3Nob3AvZmVhdHVyZXMvc2hvdy5qcycsICdzaG9wL3Nob3cnKTsKICBpZiAoIWZ1bmN0aW9ucy5sZW5ndGgpIHRocm93IG5ldyBFcnJvcignbW9kdWxlIHJlZ2lzdGVycyBubyBmdW5jdGlvbicpOwp9KTsK
+import { test } from 'node:test';
+import { checkModule } from '../../helpers/modules.mjs';
+
+test('module shop/show is self-contained', () => {
+  const { functions } = checkModule('src/js/shop/features/show.js', 'shop/show');
+  if (!functions.length) throw new Error('module registers no function');
+});

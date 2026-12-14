@@ -1,1 +1,7 @@
-aW1wb3J0IHsgdGVzdCB9IGZyb20gJ25vZGU6dGVzdCc7CmltcG9ydCB7IGNoZWNrTW9kdWxlIH0gZnJvbSAnLi4vLi4vaGVscGVycy9tb2R1bGVzLm1qcyc7Cgp0ZXN0KCdtb2R1bGUgYWRtaW4vYS1jaC1lbS1kb25lIGlzIHNlbGYtY29udGFpbmVkJywgKCkgPT4gewogIGNvbnN0IHsgZnVuY3Rpb25zIH0gPSBjaGVja01vZHVsZSgnc3JjL2pzL2FkbWluL2ZlYXR1cmVzL2EtY2gtZW0tZG9uZS5qcycsICdhZG1pbi9hLWNoLWVtLWRvbmUnKTsKICBpZiAoIWZ1bmN0aW9ucy5sZW5ndGgpIHRocm93IG5ldyBFcnJvcignbW9kdWxlIHJlZ2lzdGVycyBubyBmdW5jdGlvbicpOwp9KTsK
+import { test } from 'node:test';
+import { checkModule } from '../../helpers/modules.mjs';
+
+test('module admin/a-ch-em-done is self-contained', () => {
+  const { functions } = checkModule('src/js/admin/features/a-ch-em-done.js', 'admin/a-ch-em-done');
+  if (!functions.length) throw new Error('module registers no function');
+});

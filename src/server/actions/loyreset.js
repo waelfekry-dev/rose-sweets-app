@@ -1,1 +1,8 @@
-LyoqCiAqIEFjdGlvbiBgbG95cmVzZXRgLgogKiBSb3V0ZXI6IHNyYy9zZXJ2ZXIvNzUtYXBpLXBvc3QuanMgKGRpc3BhdGNoIHRhYmxlKS4KICovCmZ1bmN0aW9uIGFjdF9sb3lyZXNldChiLCBzYywgaW5mbykgewp2YXIgcnBoID0gbm9ybVBob25lXyhiLnBob25lKTsgaWYgKCFycGgpIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ3Bob25lJ30pOwogICAgICB2YXIgcmUgPSBsb3lHZXRfKHJwaCk7IHJlLmggPSAnJzsgbG95UHV0XyhycGgsIHJlKTsgdmFyIHJzbCA9IGdldEpzb25fKCdTVUJTJywgW10pOyByc2wuZm9yRWFjaChmdW5jdGlvbiAoeCkgeyBpZiAoeC5wID09PSBycGgpIGRlbGV0ZSB4Lmg7IH0pOyBzZXRKc29uXygnU1VCUycsIHJzbCk7IHJldHVybiBqc29uXyh7b2s6IHRydWV9KTsKfQo=
+/**
+ * Action `loyreset`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_loyreset(b, sc, info) {
+var rph = normPhone_(b.phone); if (!rph) return json_({ok: false, error: 'phone'});
+      var re = loyGet_(rph); re.h = ''; loyPut_(rph, re); var rsl = getJson_('SUBS', []); rsl.forEach(function (x) { if (x.p === rph) delete x.h; }); setJson_('SUBS', rsl); return json_({ok: true});
+}

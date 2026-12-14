@@ -1,1 +1,9 @@
-LyoqCiAqIEFjdGlvbiBgY3VzdGdldGAuCiAqIFJvdXRlcjogc3JjL3NlcnZlci83NS1hcGktcG9zdC5qcyAoZGlzcGF0Y2ggdGFibGUpLgogKi8KZnVuY3Rpb24gYWN0X2N1c3RnZXQoYiwgc2MsIGluZm8pIHsKdmFyIHBwaDIgPSBub3JtUGhvbmVfKGIucGgpIHx8ICcnOwogICAgICB2YXIgdXM0ID0gY3VzdHNfKCksIHU0ID0gcHBoMiA/IGN1c3RCeV8odXM0LCAnaWQnLCBwcGgyKSA6IG51bGw7CiAgICAgIHJldHVybiBqc29uXyh7b2s6IHRydWUsIG5hbWU6IHU0ID8gU3RyaW5nKHU0Lm5hbWUgfHwgJycpIDogJycsIGFkZHI6IHU0ID8gU3RyaW5nKHU0LmFkZHIgfHwgJycpIDogJycsIHBoOiBwcGgyfSk7Cn0K
+/**
+ * Action `custget`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_custget(b, sc, info) {
+var pph2 = normPhone_(b.ph) || '';
+      var us4 = custs_(), u4 = pph2 ? custBy_(us4, 'id', pph2) : null;
+      return json_({ok: true, name: u4 ? String(u4.name || '') : '', addr: u4 ? String(u4.addr || '') : '', ph: pph2});
+}

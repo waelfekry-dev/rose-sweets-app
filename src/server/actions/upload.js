@@ -1,1 +1,8 @@
-LyoqCiAqIEFjdGlvbiBgdXBsb2FkYC4KICogUm91dGVyOiBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzIChkaXNwYXRjaCB0YWJsZSkuCiAqLwpmdW5jdGlvbiBhY3RfdXBsb2FkKGIsIHNjLCBpbmZvKSB7CmlmICh0eXBlb2YgYi5kYXRhICE9PSAnc3RyaW5nJyB8fCAhL15bQS1aYS16MC05K1wvPV0rJC8udGVzdChiLmRhdGEpKSByZXR1cm4ganNvbl8oe29rOiBmYWxzZSwgZXJyb3I6ICdkYXRhJ30pOwogICAgICByZXR1cm4ganNvbl8oc2F2ZUltZ18oYi5kYXRhLCBiLm5hbWUpKTsKfQo=
+/**
+ * Action `upload`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_upload(b, sc, info) {
+if (typeof b.data !== 'string' || !/^[A-Za-z0-9+\/=]+$/.test(b.data)) return json_({ok: false, error: 'data'});
+      return json_(saveImg_(b.data, b.name));
+}

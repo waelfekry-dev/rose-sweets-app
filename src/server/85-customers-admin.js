@@ -1,1 +1,300 @@
-LyoqCiAqIEN1c3RvbWVyIGFkbWluLCByYXRpbmdzIGFuZCBwdWJsaWMgYWNjb3VudCBoZWxwZXJzLgogKiBHZW5lcmF0ZWQgZnJvbSB0aGUgc2luZ2xlLWZpbGUgQXBwcyBTY3JpcHQgc291cmNlOyBlYWNoIGZpbGUgaXMgYSBzbGljZSBvZiB0aGUgc2FtZSBwcm9qZWN0LgogKi8KCmZ1bmN0aW9uIHFPa18ocSwgdSkgeyByZXR1cm4gcSA+PSAwLjUgJiYgcSA8PSA1MCAmJiBNYXRoLmZsb29yKHEgKiAyKSA9PT0gcSAqIDIgJiYgKE1hdGguZmxvb3IocSkgPT09IHEgfHwga2dVbml0Xyh1KSk7IH0KCmZ1bmN0aW9uIGN1c3RBZG1pbl8oYikgewogIHZhciB1cyA9IGN1c3RzXygpLCB1ID0gY3VzdEJ5Xyh1cywgJ2lkJywgbm9ybVBob25lXyhiLnBob25lKSk7CiAgaWYgKCF1KSByZXR1cm4ge29rOiBmYWxzZSwgZXJyb3I6ICdub25lJ307CiAgaWYgKGIuYWN0aW9uID09PSAnY3VzdGRlbCcpIHsgc2F2ZUN1c3RzXyh1cy5maWx0ZXIoZnVuY3Rpb24gKHgpIHsgcmV0dXJuIHguaWQgIT09IHUuaWQ7IH0pKTsgcmV0dXJuIHtvazogdHJ1ZX07IH0KICBpZiAoYi5hY3Rpb24gPT09ICdjdXN0YmxvY2snKSB7IHUuc3QgPSAnYmxvY2tlZCc7IHNhdmVDdXN0c18odXMpOyByZXR1cm4ge29rOiB0cnVlLCBzdDogdS5zdH07IH0KICBpZiAoYi5hY3Rpb24gPT09ICdjdXN0c3VzcGVuZCcpIHsgdS5zdCA9ICdzdXNwZW5kZWQnOyBzYXZlQ3VzdHNfKHVzKTsgcmV0dXJuIHtvazogdHJ1ZSwgc3Q6IHUuc3R9OyB9CiAgaWYgKGIuYWN0aW9uID09PSAnY3VzdHVuYmxvY2snIHx8IGIuYWN0aW9uID09PSAnY3VzdHJlc3VtZScpIHsgdS5zdCA9IHUucHcgPyAnYWN0aXZlJyA6ICdwZW5kaW5nJzsgc2F2ZUN1c3RzXyh1cyk7IHJldHVybiB7b2s6IHRydWUsIHN0OiB1LnN0fTsgfQogIGlmIChiLmFjdGlvbiA9PT0gJ2N1c3R1cGQnKSB7CiAgICB2YXIgZW0gPSBub3JtRW1haWxfKGIuZW1haWwpOwogICAgaWYgKCFlbSkgcmV0dXJuIHtvazogZmFsc2UsIGVycm9yOiAnbWFpbCd9OwogICAgdmFyIGR1cCA9IGN1c3RCeV8odXMsICdlbScsIGVtKTsKICAgIGlmIChkdXAgJiYgZHVwICE9PSB1KSByZXR1cm4ge29rOiBmYWxzZSwgZXJyb3I6ICdleGlzdHMnfTsKICAgIHUuZW0gPSBlbTsKICAgIHZhciBubSA9IGNsZWFuTmFtZV8oYi5uYW1lKTsKICAgIGlmIChubSkgdS5uYW1lID0gbm07IGVsc2UgZGVsZXRlIHUubmFtZTsKICAgIHNhdmVDdXN0c18odXMpOwogICAgcmV0dXJuIHtvazogdHJ1ZX07CiAgfQogIGlmIChiLmFjdGlvbiA9PT0gJ2N1c3RzZXRwdycpIHsKICAgIHZhciBwc3MgPSBTdHJpbmcoYi5wYXNzd29yZCB8fCAnJykubm9ybWFsaXplKCdORktDJyk7CiAgICBpZiAoQXJyYXkuZnJvbShwc3MpLmxlbmd0aCA8IDYgfHwgQXJyYXkuZnJvbShwc3MpLmxlbmd0aCA+IDIwMCB8fCAvXiguKVwxKiQvdS50ZXN0KHBzcykpIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ3dlYWsnfTsKICAgIHUucHcgPSBtYWtlVmVyaWZpZXJfKHBzcyk7CiAgICBkZWxldGUgdS5mcDsKICAgIGlmICh1LnN0ID09PSAncGVuZGluZycpIHUuc3QgPSAnYWN0aXZlJzsKICAgIHNhdmVDdXN0c18odXMpOwogICAgcmV0dXJuIHtvazogdHJ1ZX07CiAgfQogIGlmIChiLmFjdGlvbiA9PT0gJ2N1c3RwdycpIHsKICAgIHZhciBwdyA9IHJhbmRDb2RlXygpOwogICAgdS5wdyA9IG1ha2VWZXJpZmllcl8ocHcpOwogICAgdS5mcCA9IHRydWU7CiAgICBzYXZlQ3VzdHNfKHVzKTsKICAgIHZhciBtYWlsZWQgPSBmYWxzZTsKICAgIGlmICh1LmVtICYmIG1haWxBbGxvd2VkXyh1LmVtKSkgewogICAgICB2YXIgc2hvcE5tID0gKHNob3BJbmZvXygpIHx8IHt9KS5uYW1lIHx8ICdST1NFIFNXRUVUUyc7CiAgICAgIHRyeSB7IE1haWxBcHAuc2VuZEVtYWlsKHt0bzogdS5lbSwgc3ViamVjdDogJ9mD2YTZhdipINiz2LEg2YXYpNmC2KrYqSAtICcgKyBzaG9wTm0sIGJvZHk6ICfYo9mH2YTYp9mLICcgKyAodS5uYW1lIHx8ICfYudmF2YrZhNmG2KcnKSArICfYjCDZg9mE2YXYqSDYp9mE2LPYsSDYp9mE2YXYpNmC2KrYqSDZhNit2LPYp9io2YMg2YHZiiDYqti32KjZitmCICcgKyBzaG9wTm0gKyAnINmH2YogJyArIHB3ICsgJy4g2YfZitiq2LfZhNioINmF2YbZgyDYqti62YrZitix2YfYpyDYudmG2K8g2KPZiNmEINiv2K7ZiNmELiDZhNmIINmF2Kcg2LfZhNio2KrYtCDYr9mH2Iwg2YPZhNmR2YUg2KfZhNmF2K3ZhC4nLCBuYW1lOiBzaG9wTm19KTsgbWFpbGVkID0gdHJ1ZTsgfSBjYXRjaCAoZSkgeyBjb25zb2xlLmxvZygnbWFpbGZhaWw6ICcgKyBlKTsgfQogICAgfQogICAgcmV0dXJuIHtvazogdHJ1ZSwgbWFpbGVkOiBtYWlsZWQsIHB3OiBwd307CiAgfQogIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ2JhZCd9Owp9CgpmdW5jdGlvbiBjdXN0UHVibGljXyhiKSB7CiAgdmFyIHBoID0gbm9ybVBob25lXyhiLnBob25lKSwgdXMgPSBjdXN0c18oKSwgYSwgdTsKICBpZiAoYi5hY3Rpb24gPT09ICdjdXN0bWUnKSB7CiAgICB2YXIgdGkgPSB0b2tlbkluZm9fKFN0cmluZyhiLnRva2VuIHx8ICcnKSk7CiAgICBpZiAoIXRpIHx8IHRpLnNjb3BlICE9PSAnY3VzdG9tZXInKSByZXR1cm4ge29rOiBmYWxzZSwgZXJyb3I6ICdsb2dpbid9OwogICAgdSA9IGN1c3RCeV8odXMsICdpZCcsIHRpLnVpZCk7CiAgICBpZiAoIXUgfHwgdS5zdCAhPT0gJ2FjdGl2ZScpIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ2xvZ2luJ307CiAgICB2YXIgb3JkcyA9IHN3ZWVwRG9uZV8oKS5maWx0ZXIoZnVuY3Rpb24gKG8pIHsgcmV0dXJuIG8ucGhvbmUgPT09IHUuaWQ7IH0pOwogICAgb3Jkcy5zb3J0KGZ1bmN0aW9uICh4LCB5KSB7IHJldHVybiAoeS50IHx8IDApIC0gKHgudCB8fCAwKTsgfSk7CiAgICByZXR1cm4ge29rOiB0cnVlLCBwaG9uZTogdS5pZCwgZW1haWw6IHUuZW0gfHwgJycsIG5hbWU6IHUubmFtZSB8fCAnJywgbG95OiBsb3lHZXRfKHUuaWQpLnAgfHwgMCwgb3JkZXJzOiBvcmRzLnNsaWNlKDAsIDIwKS5tYXAoZnVuY3Rpb24gKG8pIHsgcmV0dXJuIGN1c3RWaWV3XyhvKTsgfSl9OwogIH0KICBpZiAoYi5hY3Rpb24gPT09ICdjdXN0Y2hlY2snKSB7CiAgICBhID0gYWxnXygnYycgKyAocGggfHwgJ25vbmUnKSk7CiAgICBpZiAoYWxnV2FpdF8oYSkpIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ3dhaXQnLCByZXRyeTogYWxnV2FpdF8oYSl9OwogICAgaWYgKCFwaCkgcmV0dXJuIHtvazogZmFsc2UsIGVycm9yOiAncGhvbmUnfTsKICAgIHZhciB1YzAgPSBjdXN0QnlfKHVzLCAnaWQnLCBwaCk7CiAgICByZXR1cm4ge29rOiB0cnVlLCBleGlzdHM6ICEhKHVjMCAmJiB1YzAuc3QgPT09ICdhY3RpdmUnKX07CiAgfQogIGlmIChiLmFjdGlvbiA9PT0gJ2N1c3RuZXcnKSB7CiAgICBhID0gYWxnXygnYycgKyAocGggfHwgJ25vbmUnKSk7CiAgICBpZiAoYWxnV2FpdF8oYSkpIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ3dhaXQnLCByZXRyeTogYWxnV2FpdF8oYSl9OwogICAgaWYgKCFwaCkgcmV0dXJuIHtvazogZmFsc2UsIGVycm9yOiAncGhvbmUnfTsKICAgIHZhciBwc24gPSBTdHJpbmcoYi5wYXNzd29yZCB8fCAnJykubm9ybWFsaXplKCdORktDJyk7CiAgICBpZiAoQXJyYXkuZnJvbShwc24pLmxlbmd0aCA8IDYgfHwgQXJyYXkuZnJvbShwc24pLmxlbmd0aCA+IDIwMCB8fCAvXiguKVwxKiQvdS50ZXN0KHBzbikpIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ3dlYWsnfTsKICAgIHUgPSBjdXN0QnlfKHVzLCAnaWQnLCBwaCk7CiAgICBpZiAodSAmJiB1LnN0ID09PSAnYWN0aXZlJykgcmV0dXJuIHtvazogZmFsc2UsIGVycm9yOiAnZXhpc3RzJ307CiAgICBpZiAodSAmJiB1LnN0ID09PSAnYmxvY2tlZCcpIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ2Jsb2NrZWQnfTsKICAgIGlmICh1ICYmIHUuc3QgPT09ICdzdXNwZW5kZWQnKSByZXR1cm4ge29rOiBmYWxzZSwgZXJyb3I6ICdzdXNwZW5kZWQnfTsKICAgIGlmICghdSkgeyB1ID0ge2lkOiBwaH07IHVzLnB1c2godSk7IH0KICAgIGRlbGV0ZSB1LmN2OyBkZWxldGUgdS5jcjsgZGVsZXRlIHUuZnA7CiAgICB1LnB3ID0gbWFrZVZlcmlmaWVyXyhwc24pOyB1LnN0ID0gJ2FjdGl2ZSc7IHUudCA9IG5vd18oKTsKICAgIHNhdmVDdXN0c18odXMpOwogICAgcmV0dXJuIGlzc3VlVG9rZW5fKCdjJywgdS5pZCk7CiAgfQogIGlmIChiLmFjdGlvbiA9PT0gJ2N1c3RzdGFydCcpIHsKICAgIGEgPSBhbGdfKCdjJyArIChwaCB8fCAnbm9uZScpKTsKICAgIGlmIChhbGdXYWl0XyhhKSkgcmV0dXJuIHtvazogZmFsc2UsIGVycm9yOiAnd2FpdCcsIHJldHJ5OiBhbGdXYWl0XyhhKX07CiAgICB2YXIgZW0gPSBub3JtRW1haWxfKGIuZW1haWwpOwogICAgaWYgKCFwaCkgcmV0dXJuIHtvazogZmFsc2UsIGVycm9yOiAncGhvbmUnfTsKICAgIGlmICghZW0pIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ2VtYWlsJ307CiAgICB1ID0gY3VzdEJ5Xyh1cywgJ2lkJywgcGgpOwogICAgaWYgKHUgJiYgdS5zdCA9PT0gJ2FjdGl2ZScpIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ2V4aXN0cyd9OwogICAgdmFyIGNvZGUgPSBtYWlsQ29kZV8oKTsKICAgIGlmICghc2VuZENvZGVfKCfYudmF2YrZhCcsIGVtLCAndicsIGNvZGUpKSByZXR1cm4ge29rOiBmYWxzZSwgZXJyb3I6IE1BSUxXSFkgfHwgJ21haWwnfTsKICAgIGlmICghdSkgeyB1ID0ge2lkOiBwaCwgc3Q6ICdwZW5kaW5nJ307IHVzLnB1c2godSk7IH0KICAgIHUuZW0gPSBlbTsgdS5jdiA9IG5ld0NkXygndicsIGNvZGUsIGVtKTsKICAgIHZhciBubSA9IGNsZWFuTmFtZV8oYi5uYW1lKTsgaWYgKG5tKSB1Lm5hbWUgPSBubTsKICAgIHNhdmVDdXN0c18odXMpOwogICAgcmV0dXJuIHtvazogdHJ1ZSwgcGVuZGluZzogdHJ1ZX07CiAgfQogIGlmIChiLmFjdGlvbiA9PT0gJ2N1c3R2ZXJpZnknKSB7CiAgICB1ID0gcGggPyBjdXN0QnlfKHVzLCAnaWQnLCBwaCkgOiBudWxsOwogICAgaWYgKCF1IHx8IHUuc3QgIT09ICdwZW5kaW5nJyB8fCAhdS5jdikgcmV0dXJuIHtvazogZmFsc2UsIGVycm9yOiAnY29kZSd9OwogICAgaWYgKCFjZE9rXyh1LCAndicsIGIuY29kZSkpIHsgc2F2ZUN1c3RzXyh1cyk7IHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ2NvZGUnfTsgfQogICAgdmFyIHBzID0gU3RyaW5nKGIucGFzc3dvcmQgfHwgJycpLm5vcm1hbGl6ZSgnTkZLQycpOwogICAgaWYgKEFycmF5LmZyb20ocHMpLmxlbmd0aCA8IDYgfHwgQXJyYXkuZnJvbShwcykubGVuZ3RoID4gMjAwIHx8IC9eKC4pXDEqJC91LnRlc3QocHMpKSByZXR1cm4ge29rOiBmYWxzZSwgZXJyb3I6ICd3ZWFrJ307CiAgICBkZWxldGUgdS5jdjsgdS5wdyA9IG1ha2VWZXJpZmllcl8ocHMpOyB1LnN0ID0gJ2FjdGl2ZSc7IHUudCA9IG5vd18oKTsKICAgIHNhdmVDdXN0c18odXMpOwogICAgcmV0dXJuIGlzc3VlVG9rZW5fKCdjJywgdS5pZCk7CiAgfQogIGlmIChiLmFjdGlvbiA9PT0gJ2N1c3Rsb2dpbicpIHsKICAgIGEgPSBhbGdfKCdjJyArIChwaCB8fCAnbm9uZScpKTsKICAgIGlmIChhbGdXYWl0XyhhKSkgcmV0dXJuIHtvazogZmFsc2UsIGVycm9yOiAnd2FpdCcsIHJldHJ5OiBhbGdXYWl0XyhhKX07CiAgICBpZiAodHlwZW9mIGIucGFzc3dvcmQgIT09ICdzdHJpbmcnIHx8IGIucGFzc3dvcmQubGVuZ3RoIDwgMSB8fCBiLnBhc3N3b3JkLmxlbmd0aCA+IDIwMCkgcmV0dXJuIHtvazogZmFsc2UsIGVycm9yOiAncHcnfTsKICAgIHUgPSBwaCA/IGN1c3RCeV8odXMsICdpZCcsIHBoKSA6IG51bGw7CiAgICBpZiAodSAmJiB1LnN0ID09PSAnYmxvY2tlZCcpIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ2Jsb2NrZWQnfTsKICAgIGlmICh1ICYmIHUuc3QgPT09ICdzdXNwZW5kZWQnKSByZXR1cm4ge29rOiBmYWxzZSwgZXJyb3I6ICdzdXNwZW5kZWQnfTsKICAgIHZhciByZWMgPSAodSAmJiB1LnN0ID09PSAnYWN0aXZlJyAmJiB1LnB3KSA/IHUucHcgOiBEVU1NWV9QVzsKICAgIGlmICghKHB3T2tfKGIucGFzc3dvcmQsIHJlYykgJiYgcmVjICE9PSBEVU1NWV9QVykpIHsgYWxnRmFpbF8oYSk7IHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ3B3J307IH0KICAgIGFsZ0NsZWFyXyhhKTsKICAgIHZhciBpdGsgPSBpc3N1ZVRva2VuXygnYycsIHUuaWQpOwogICAgaWYgKHUuZnApIGl0ay5mcCA9IHRydWU7CiAgICByZXR1cm4gaXRrOwogIH0KICBpZiAoYi5hY3Rpb24gPT09ICdjdXN0Y2hwdycpIHsKICAgIHUgPSBwaCA/IGN1c3RCeV8odXMsICdpZCcsIHBoKSA6IG51bGw7CiAgICBpZiAoIXUgfHwgdS5zdCAhPT0gJ2FjdGl2ZScgfHwgIXUucHcpIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ3B3J307CiAgICBhID0gYWxnXygnYycgKyAocGggfHwgJ25vbmUnKSk7CiAgICBpZiAoYWxnV2FpdF8oYSkpIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ3dhaXQnLCByZXRyeTogYWxnV2FpdF8oYSl9OwogICAgaWYgKHR5cGVvZiBiLm9sZCAhPT0gJ3N0cmluZycgfHwgIXB3T2tfKGIub2xkLCB1LnB3KSkgeyBhbGdGYWlsXyhhKTsgcmV0dXJuIHtvazogZmFsc2UsIGVycm9yOiAncHcnfTsgfQogICAgdmFyIHBzMyA9IFN0cmluZyhiLnBhc3N3b3JkIHx8ICcnKS5ub3JtYWxpemUoJ05GS0MnKTsKICAgIGlmIChBcnJheS5mcm9tKHBzMykubGVuZ3RoIDwgNiB8fCBBcnJheS5mcm9tKHBzMykubGVuZ3RoID4gMjAwIHx8IC9eKC4pXDEqJC91LnRlc3QocHMzKSkgcmV0dXJuIHtvazogZmFsc2UsIGVycm9yOiAnd2Vhayd9OwogICAgdS5wdyA9IG1ha2VWZXJpZmllcl8ocHMzKTsKICAgIGRlbGV0ZSB1LmZwOwogICAgYWxnQ2xlYXJfKGEpOwogICAgc2F2ZUN1c3RzXyh1cyk7CiAgICByZXR1cm4ge29rOiB0cnVlfTsKICB9CiAgaWYgKGIuYWN0aW9uID09PSAnY3VzdGZvcmdvdCcpIHsgLy8gYWx3YXlzIHRoZSBzYW1lIHJlcGx5LCB3aGV0aGVyIG9yIG5vdCB0aGUgYWNjb3VudCBtYXRjaGVzCiAgICBpZiAocGgpIHsKICAgICAgdSA9IGN1c3RCeV8odXMsICdpZCcsIHBoKTsKICAgICAgdmFyIGVtZiA9IG5vcm1FbWFpbF8oYi5lbWFpbCk7CiAgICAgIGlmICh1ICYmIHUuc3QgPT09ICdhY3RpdmUnICYmIGVtZiAmJiB1LmVtID09PSBlbWYpIHsKICAgICAgICB2YXIgYzQgPSBtYWlsQ29kZV8oKTsKICAgICAgICBpZiAoc2VuZENvZGVfKHUubmFtZSB8fCAn2LnZhdmK2YQnLCBlbWYsICdyJywgYzQpKSB7IHUuY3IgPSBuZXdDZF8oJ3InLCBjNCwgZW1mKTsgc2F2ZUN1c3RzXyh1cyk7IH0KICAgICAgfQogICAgfQogICAgcmV0dXJuIHtvazogdHJ1ZX07CiAgfQogIGlmIChiLmFjdGlvbiA9PT0gJ2N1c3RyZXNldCcpIHsKICAgIHUgPSBwaCA/IGN1c3RCeV8odXMsICdpZCcsIHBoKSA6IG51bGw7CiAgICB2YXIgZW0yID0gdSA/IG5vcm1FbWFpbF8oYi5lbWFpbCkgOiAnJzsKICAgIGlmICghdSB8fCB1LnN0ICE9PSAnYWN0aXZlJyB8fCAhdS5jciB8fCAhZW0yIHx8IGVtMiAhPT0gdS5lbSkgcmV0dXJuIHtvazogZmFsc2UsIGVycm9yOiAnY29kZSd9OwogICAgaWYgKCFjZE9rXyh1LCAncicsIGIuY29kZSkpIHsgc2F2ZUN1c3RzXyh1cyk7IHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ2NvZGUnfTsgfQogICAgdmFyIHBzMiA9IFN0cmluZyhiLnBhc3N3b3JkIHx8ICcnKS5ub3JtYWxpemUoJ05GS0MnKTsKICAgIGlmIChBcnJheS5mcm9tKHBzMikubGVuZ3RoIDwgNiB8fCBBcnJheS5mcm9tKHBzMikubGVuZ3RoID4gMjAwIHx8IC9eKC4pXDEqJC91LnRlc3QocHMyKSkgcmV0dXJuIHtvazogZmFsc2UsIGVycm9yOiAnd2Vhayd9OwogICAgZGVsZXRlIHUuY3I7IHUucHcgPSBtYWtlVmVyaWZpZXJfKHBzMik7CiAgICBzYXZlQ3VzdHNfKHVzKTsKICAgIHJldHVybiBpc3N1ZVRva2VuXygnYycsIHUuaWQpOwogIH0KICByZXR1cm4ge29rOiBmYWxzZSwgZXJyb3I6ICdhY3Rpb24nfTsKfQoKZnVuY3Rpb24gYWNjdFB1YmxpY18oYikgewogIHZhciBlbSA9IG5vcm1FbWFpbF8oYi5lbWFpbCksIHVzID0gdXNlcnNfKCksIHUsIGE7CiAgaWYgKGIuYWN0aW9uID09PSAnYWNjdHJlZGVlbScpIHsKICAgIHUgPSBlbSA/IHVzZXJCeV8odXMsICdlbWFpbCcsIGVtKSA6IG51bGw7CiAgICBpZiAoIXUgfHwgdS5zdCAhPT0gJ2ludml0ZWQnIHx8ICF1LmludiB8fCB1Lmludi5leHAgPCBub3dfKCkgfHwgdS5pbnYudHJpZXMgPj0gQ09ERV9UUklFUykgcmV0dXJuIHtvazogZmFsc2UsIGVycm9yOiAnY29kZSd9OwogICAgaWYgKHR5cGVvZiBiLmNvZGUgIT09ICdzdHJpbmcnIHx8IGhhc2hfKGIuY29kZS50cmltKCkudG9VcHBlckNhc2UoKSkgIT09IHUuaW52LmgpIHsgdS5pbnYudHJpZXMrKzsgc2F2ZVVzZXJzXyh1cyk7IHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ2NvZGUnfTsgfQogICAgdmFyIHBlID0gcHdQb2xpY3lfKGIucGFzc3dvcmQsIGZhbHNlLCBlbSk7CiAgICBpZiAocGUpIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogcGV9OwogICAgdmFyIGNvZGUgPSBtYWlsQ29kZV8oKTsKICAgIGlmICghc2VuZENvZGVfKHUubmFtZSwgZW0sICd2JywgY29kZSkpIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogTUFJTFdIWSB8fCAnbWFpbCd9OwogICAgdS5wdyA9IG1ha2VWZXJpZmllcl8oYi5wYXNzd29yZCk7IHUuc3QgPSAncGVuZGluZyc7IGRlbGV0ZSB1LmludjsgdS5jdiA9IG5ld0NkXygndicsIGNvZGUsIGVtKTsKICAgIHNhdmVVc2Vyc18odXMpOwogICAgcmV0dXJuIHtvazogdHJ1ZSwgcGVuZGluZzogdHJ1ZX07CiAgfQogIGlmIChiLmFjdGlvbiA9PT0gJ2FjY3R2ZXJpZnknKSB7CiAgICB1ID0gZW0gPyB1c2VyQnlfKHVzLCAnZW1haWwnLCBlbSkgOiBudWxsOwogICAgaWYgKCF1IHx8IHUuc3QgIT09ICdwZW5kaW5nJykgcmV0dXJuIHtvazogZmFsc2UsIGVycm9yOiAnY29kZSd9OwogICAgdmFyIGdvb2QgPSBjZE9rXyh1LCAndicsIGIuY29kZSk7CiAgICBpZiAoZ29vZCkgeyBkZWxldGUgdS5jdjsgdS5zdCA9ICdhY3RpdmUnOyB9CiAgICBzYXZlVXNlcnNfKHVzKTsKICAgIHJldHVybiBnb29kID8ge29rOiB0cnVlfSA6IHtvazogZmFsc2UsIGVycm9yOiAnY29kZSd9OwogIH0KICBpZiAoYi5hY3Rpb24gPT09ICdhY2N0cmVzZW5kJykgeyAvLyBhIHBlbmRpbmcgcGVyc29uIHByb3ZlcyB0aGVpciBwYXNzd29yZCB0byBnZXQgYSBmcmVzaCB2ZXJpZmljYXRpb24gY29kZQogICAgdSA9IGVtID8gdXNlckJ5Xyh1cywgJ2VtYWlsJywgZW0pIDogbnVsbDsgYSA9IGFsZ18oZW0gfHwgJ25vbmUnKTsKICAgIHZhciBva3AgPSBmYWxzZTsKICAgIGlmIChhbGdXYWl0XyhhKSkgcmV0dXJuIHtvazogZmFsc2UsIGVycm9yOiAnd2FpdCcsIHJldHJ5OiBhbGdXYWl0XyhhKX07CiAgICBpZiAodHlwZW9mIGIucGFzc3dvcmQgIT09ICdzdHJpbmcnIHx8IGIucGFzc3dvcmQubGVuZ3RoID4gMjAwKSByZXR1cm4ge29rOiBmYWxzZSwgZXJyb3I6ICdwdyd9OwogICAgdmFyIHJlYyA9ICh1ICYmIHUuc3QgPT09ICdwZW5kaW5nJyAmJiB1LnB3ICYmIHUuY3YpID8gdS5wdyA6IERVTU1ZX1BXOwogICAgb2twID0gcHdPa18oYi5wYXNzd29yZCwgcmVjKSAmJiByZWMgIT09IERVTU1ZX1BXOwogICAgaWYgKCFva3ApIHsgYWxnRmFpbF8oYSk7IHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ3B3J307IH0KICAgIGFsZ0NsZWFyXyhhKTsKICAgIHZhciBjMyA9IHJhbmRDb2RlXygpOwogICAgaWYgKCFzZW5kQ29kZV8odS5uYW1lLCBlbSwgJ3YnLCBjMykpIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogTUFJTFdIWSB8fCAnbWFpbCd9OwogICAgdS5jdiA9IG5ld0NkXygndicsIGMzLCBlbSk7IHNhdmVVc2Vyc18odXMpOwogICAgcmV0dXJuIHtvazogdHJ1ZX07CiAgfQogIGlmIChiLmFjdGlvbiA9PT0gJ2FjY3RkZXYnKSB7CiAgICB1ID0gZW0gPyB1c2VyQnlfKHVzLCAnZW1haWwnLCBlbSkgOiBudWxsOyBhID0gYWxnXyhlbSB8fCAnbm9uZScpOwogICAgaWYgKGFsZ1dhaXRfKGEpKSByZXR1cm4ge29rOiBmYWxzZSwgZXJyb3I6ICd3YWl0JywgcmV0cnk6IGFsZ1dhaXRfKGEpfTsKICAgIHZhciBkdjIgPSBTdHJpbmcoYi5kayB8fCAnJyksIGRoMiA9IC9eW0EtWmEtejAtOV8tXXsxNiw2NH0kLy50ZXN0KGR2MikgPyBoYXNoXygnVEQnICsgZHYyKS5zbGljZSgwLCAxNikgOiAnJzsKICAgIHZhciByYzMgPSAodSAmJiB1LnN0ID09PSAnYWN0aXZlJyAmJiB1LnB3ICYmIHUucm9sZSA9PT0gJ3N0YWZmJykgPyB1LnB3IDogRFVNTVlfUFc7CiAgICBpZiAodHlwZW9mIGIucGFzc3dvcmQgIT09ICdzdHJpbmcnIHx8IGIucGFzc3dvcmQubGVuZ3RoIDwgMSB8fCBiLnBhc3N3b3JkLmxlbmd0aCA+IDIwMCB8fCAhKHB3T2tfKGIucGFzc3dvcmQsIHJjMykgJiYgcmMzICE9PSBEVU1NWV9QVykpIHsgYWxnRmFpbF8oYSk7IHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ3B3J307IH0KICAgIGlmICghZGgyIHx8IHUuY2RrICE9PSBkaDIgfHwgIWNkT2tfKHUsICdkJywgYi5jb2RlKSkgeyBzYXZlVXNlcnNfKHVzKTsgcmV0dXJuIHtvazogZmFsc2UsIGVycm9yOiAnY29kZSd9OyB9CiAgICBhbGdDbGVhcl8oYSk7CiAgICBkZWxldGUgdS5jZDsgZGVsZXRlIHUuY2RrOyB1LnRkID0gKHUudGQgfHwgW10pLmZpbHRlcihmdW5jdGlvbiAoeCkgeyByZXR1cm4geCAhPT0gZGgyOyB9KTsgdS50ZC5wdXNoKGRoMik7IHdoaWxlICh1LnRkLmxlbmd0aCA+IDUpIHUudGQuc2hpZnQoKTsKICAgIHNhdmVVc2Vyc18odXMpOwogICAgcmV0dXJuIGlzc3VlVG9rZW5fKCdvJywgdS5pZCk7CiAgfQogIGlmIChiLmFjdGlvbiA9PT0gJ2FjY3Rsb2dpbicpIHsKICAgIHUgPSBlbSA/IHVzZXJCeV8odXMsICdlbWFpbCcsIGVtKSA6IG51bGw7IGEgPSBhbGdfKGVtIHx8ICdub25lJyk7CiAgICBpZiAoYWxnV2FpdF8oYSkpIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ3dhaXQnLCByZXRyeTogYWxnV2FpdF8oYSl9OwogICAgaWYgKHR5cGVvZiBiLnBhc3N3b3JkICE9PSAnc3RyaW5nJyB8fCBiLnBhc3N3b3JkLmxlbmd0aCA8IDEgfHwgYi5wYXNzd29yZC5sZW5ndGggPiAyMDApIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ3B3J307CiAgICB2YXIgcmVjMiA9ICh1ICYmIHUuc3QgPT09ICdhY3RpdmUnICYmIHUucHcpID8gdS5wdyA6IERVTU1ZX1BXOwogICAgaWYgKCEocHdPa18oYi5wYXNzd29yZCwgcmVjMikgJiYgcmVjMiAhPT0gRFVNTVlfUFcpKSB7IGFsZ0ZhaWxfKGEpOyByZXR1cm4ge29rOiBmYWxzZSwgZXJyb3I6ICdwdyd9OyB9CiAgICBhbGdDbGVhcl8oYSk7CiAgICAvLyB2MTM6IHN0YWZmIHNpZ24gaW4gd2l0aCBlbWFpbCArIDYtZGlnaXQgcGFzc3dvcmQgb25seSAobm8gbmV3LWRldmljZSBlbWFpbCBjb2RlKQogICAgcmV0dXJuIGlzc3VlVG9rZW5fKHUucm9sZSA9PT0gJ3N0YWZmJyA/ICdvJyA6ICdjJywgdS5pZCk7CiAgfQogIGlmIChiLmFjdGlvbiA9PT0gJ3JlY292ZXInKSB7IC8vIGFsd2F5cyB0aGUgc2FtZSByZXBseSwgd2hldGhlciBvciBub3QgdGhlIGFkZHJlc3MgZXhpc3RzCiAgICB2YXIgbyA9IGdldEpzb25fKCdPV04nLCB7fSksIHRhcmdldCA9IG51bGwsIGlzT3duZXIgPSBmYWxzZTsKICAgIGlmIChlbSkgewogICAgICB1ID0gdXNlckJ5Xyh1cywgJ2VtYWlsJywgZW0pOwogICAgICBpZiAodSAmJiB1LnN0ID09PSAnYWN0aXZlJyAmJiB1LnJvbGUgIT09ICdzdGFmZicpIHRhcmdldCA9IHU7CiAgICAgIGVsc2UgaWYgKG8uZW1haWwgPT09IGVtICYmIG8uZW0pIHsgdGFyZ2V0ID0gbzsgaXNPd25lciA9IHRydWU7IH0KICAgIH0KICAgIGlmICh0YXJnZXQpIHsKICAgICAgdmFyIGM0ID0gbWFpbENvZGVfKCk7CiAgICAgIGlmIChzZW5kQ29kZV8oaXNPd25lciA/ICfYp9mE2YXYr9mK2LEnIDogdGFyZ2V0Lm5hbWUsIGVtLCAncicsIGM0KSkgewogICAgICAgIHRhcmdldC5jciA9IG5ld0NkXygncicsIGM0LCBlbSk7CiAgICAgICAgaWYgKGlzT3duZXIpIHNldEpzb25fKCdPV04nLCBvKTsgZWxzZSBzYXZlVXNlcnNfKHVzKTsKICAgICAgfQogICAgfQogICAgcmV0dXJuIHtvazogdHJ1ZX07CiAgfQogIGlmIChiLmFjdGlvbiA9PT0gJ3JlY292ZXJkb25lJykgewogICAgdmFyIG8yID0gZ2V0SnNvbl8oJ09XTicsIHt9KSwgdDIgPSBudWxsLCBpc08yID0gZmFsc2U7CiAgICB1ID0gZW0gPyB1c2VyQnlfKHVzLCAnZW1haWwnLCBlbSkgOiBudWxsOwogICAgaWYgKHUgJiYgdS5zdCA9PT0gJ2FjdGl2ZScgJiYgdS5yb2xlICE9PSAnc3RhZmYnKSB0MiA9IHU7IGVsc2UgaWYgKGVtICYmIG8yLmVtYWlsID09PSBlbSAmJiBvMi5lbSkgeyB0MiA9IG8yOyBpc08yID0gdHJ1ZTsgfQogICAgaWYgKCF0MikgcmV0dXJuIHtvazogZmFsc2UsIGVycm9yOiAnY29kZSd9OwogICAgdmFyIGdkID0gY2RPa18odDIsICdyJywgYi5jb2RlKTsKICAgIGlmICghZ2QpIHsgaWYgKGlzTzIpIHNldEpzb25fKCdPV04nLCBvMik7IGVsc2Ugc2F2ZVVzZXJzXyh1cyk7IHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ2NvZGUnfTsgfQogICAgdmFyIHBlMiA9IHB3UG9saWN5XyhiLnBhc3N3b3JkLCBpc08yLCBlbSk7CiAgICBpZiAocGUyKSByZXR1cm4ge29rOiBmYWxzZSwgZXJyb3I6IHBlMn07CiAgICBkZWxldGUgdDIuY3I7CiAgICBpZiAoaXNPMikgeyBzZXRKc29uXygnUFcnLCBtYWtlVmVyaWZpZXJfKGIucGFzc3dvcmQpKTsgcHJvcHNfKCkuZGVsZXRlUHJvcGVydHkoJ0xHJyk7IHNldEpzb25fKCdPV04nLCBvMik7IHJldm9rZU93bmVyVG9rZW5zXygpOyBwcm9wc18oKS5kZWxldGVQcm9wZXJ0eSgnUEFJUicpOyB9CiAgICBlbHNlIHsgdDIucHcgPSBtYWtlVmVyaWZpZXJfKGIucGFzc3dvcmQpOyBkZWxldGUgdDIudGQ7IGRlbGV0ZSB0Mi5jZDsgZGVsZXRlIHQyLmNkazsgc2F2ZVVzZXJzXyh1cyk7IHJldm9rZVVzZXJfKHQyLmlkKTsgdmFyIGEyID0gYWxnXyhlbSk7IGFsZ0NsZWFyXyhhMik7IH0KICAgIHJldHVybiB7b2s6IHRydWV9OwogIH0KICByZXR1cm4ge29rOiBmYWxzZSwgZXJyb3I6ICdhY3Rpb24nfTsKfQoKCi8qKiBPd24tYWNjb3VudCBhY3Rpb25zOiBjaGFuZ2UgcGFzc3dvcmQsIGNoYW5nZSBlbWFpbCAodmVyaWZpZWQgYXQgdGhlIG5ldyBhZGRyZXNzKS4gaW5mbyA9IHtzY29wZSwgdWlkLCBofS4gKi8KZnVuY3Rpb24gYWNjdFNlbGZfKGIsIGluZm8pIHsKICB2YXIgaXNPd25lciA9IGluZm8uc2NvcGUgPT09ICdmdWxsJywgdXMgPSB1c2Vyc18oKSwgbyA9IGdldEpzb25fKCdPV04nLCB7fSksIHUgPSBudWxsLCByZWMsIGVtYWlsOwogIGlmICghaXNPd25lcikgeyB1ID0gdXNlckJ5Xyh1cywgJ2lkJywgaW5mby51aWQpOyBpZiAoIXUgfHwgdS5zdCAhPT0gJ2FjdGl2ZScpIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ2F1dGgnfTsgcmVjID0gdS5wdzsgZW1haWwgPSB1LmVtYWlsOyB9CiAgZWxzZSB7IHJlYyA9IGdldEpzb25fKCdQVycsIG51bGwpOyBlbWFpbCA9IG8uZW1haWwgfHwgJyc7IH0KICBpZiAoYi5hY3Rpb24gPT09ICdjaGVtYWlsZG9uZScpIHsKICAgIHZhciBob2xkZXIgPSBpc093bmVyID8gbyA6IHU7CiAgICB2YXIgZ29vZCA9IGNkT2tfKGhvbGRlciwgJ2UnLCBiLmNvZGUpOwogICAgaWYgKCFnb29kKSB7IGlmIChpc093bmVyKSBzZXRKc29uXygnT1dOJywgbyk7IGVsc2Ugc2F2ZVVzZXJzXyh1cyk7IHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ2NvZGUnfTsgfQogICAgdmFyIG5hID0gaG9sZGVyLmNlLmE7CiAgICBpZiAoKHVzZXJCeV8odXMsICdlbWFpbCcsIG5hKSAmJiB1c2VyQnlfKHVzLCAnZW1haWwnLCBuYSkgIT09IHUpIHx8IChvLmVtYWlsID09PSBuYSAmJiAhaXNPd25lcikpIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ2R1cCd9OwogICAgaG9sZGVyLmVtYWlsID0gbmE7IGhvbGRlci5lbSA9IHRydWU7IGRlbGV0ZSBob2xkZXIuY2U7CiAgICBpZiAoaXNPd25lcikgc2V0SnNvbl8oJ09XTicsIG8pOyBlbHNlIHNhdmVVc2Vyc18odXMpOwogICAgcmV0dXJuIHtvazogdHJ1ZX07CiAgfQogIC8vIHBhc3N3b3JkLWdhdGVkOiBjaHB3LCBjaGVtYWlsCiAgdmFyIGxnS2V5ID0gJ0xHJywgbGcsIGEgPSBudWxsLCB3YWl0ID0gMDsKICBpZiAoaXNPd25lcikgeyBsZyA9IGdldEpzb25fKCdMRycsIHtmOiAwLCB0OiAwLCB1OiAwfSk7IHdhaXQgPSBsZy51ID4gbm93XygpID8gTWF0aC5jZWlsKChsZy51IC0gbm93XygpKSAvIDEwMDApIDogMDsgfQogIGVsc2UgeyBhID0gYWxnXyh1LmVtYWlsKTsgd2FpdCA9IGFsZ1dhaXRfKGEpOyB9CiAgaWYgKHdhaXQpIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ3dhaXQnLCByZXRyeTogd2FpdH07CiAgdmFyIG9sZCA9IGIub2xkICE9PSB1bmRlZmluZWQgPyBiLm9sZCA6IGIucGFzc3dvcmQ7CiAgaWYgKCFyZWMgfHwgdHlwZW9mIG9sZCAhPT0gJ3N0cmluZycgfHwgb2xkLmxlbmd0aCA8IDEgfHwgb2xkLmxlbmd0aCA+IDIwMCB8fCAhcHdPa18ob2xkLCByZWMpKSB7CiAgICBpZiAoaXNPd25lcikgeyBsZy5mID0gKGxnLmYgfHwgMCkgKyAxOyBsZy50ID0gbm93XygpOyBsZy51ID0gbm93XygpICsgTWF0aC5taW4oMzAwMDAwLCA1MDAwICogTWF0aC5wb3coMiwgbGcuZiAtIDEpKTsgc2V0SnNvbl8oJ0xHJywgbGcpOyB9IGVsc2UgYWxnRmFpbF8oYSk7CiAgICByZXR1cm4ge29rOiBmYWxzZSwgZXJyb3I6ICdwdyd9OwogIH0KICBpZiAoaXNPd25lcikgcHJvcHNfKCkuZGVsZXRlUHJvcGVydHkoJ0xHJyk7IGVsc2UgYWxnQ2xlYXJfKGEpOwogIGlmIChiLmFjdGlvbiA9PT0gJ2NocHcnKSB7CiAgICB2YXIgcGUgPSBwd1BvbGljeV8oYi5wYXNzd29yZCwgaXNPd25lciwgZW1haWwpOwogICAgaWYgKHBlKSByZXR1cm4ge29rOiBmYWxzZSwgZXJyb3I6IHBlfTsKICAgIHZhciB2ID0gbWFrZVZlcmlmaWVyXyhiLnBhc3N3b3JkKTsKICAgIGlmIChpc093bmVyKSB7IHNldEpzb25fKCdQVycsIHYpOyByZXZva2VPd25lclRva2Vuc18oaW5mby5oKTsgfQogICAgZWxzZSB7IHUucHcgPSB2OyBzYXZlVXNlcnNfKHVzKTsgc2V0SnNvbl8oJ1RPS0VOUycsIGdldEpzb25fKCdUT0tFTlMnLCBbXSkuZmlsdGVyKGZ1bmN0aW9uICh4KSB7IHJldHVybiB4LnUgIT09IHUuaWQgfHwgeC5oID09PSBpbmZvLmg7IH0pKTsgfQogICAgcmV0dXJuIHtvazogdHJ1ZX07CiAgfQogIGlmIChiLmFjdGlvbiA9PT0gJ2NoZW1haWwnKSB7CiAgICB2YXIgbmUgPSBub3JtRW1haWxfKGIuZW1haWwpOwogICAgaWYgKCFuZSkgcmV0dXJuIHtvazogZmFsc2UsIGVycm9yOiAnYmFkJ307CiAgICBpZiAoKHVzZXJCeV8odXMsICdlbWFpbCcsIG5lKSAmJiB1c2VyQnlfKHVzLCAnZW1haWwnLCBuZSkgIT09IHUpIHx8IChvLmVtYWlsID09PSBuZSAmJiAhaXNPd25lcikpIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogJ2R1cCd9OwogICAgdmFyIGNvZGUgPSBtYWlsQ29kZV8oKTsKICAgIGlmICghc2VuZENvZGVfKGlzT3duZXIgPyAn2KfZhNmF2K/ZitixJyA6IHUubmFtZSwgbmUsICd2JywgY29kZSkpIHJldHVybiB7b2s6IGZhbHNlLCBlcnJvcjogTUFJTFdIWSB8fCAnbWFpbCd9OwogICAgdmFyIGgyID0gaXNPd25lciA/IG8gOiB1OyBoMi5jZSA9IG5ld0NkXygnZScsIGNvZGUsIG5lKTsKICAgIGlmIChpc093bmVyKSBzZXRKc29uXygnT1dOJywgbyk7IGVsc2Ugc2F2ZVVzZXJzXyh1cyk7CiAgICByZXR1cm4ge29rOiB0cnVlfTsKICB9CiAgcmV0dXJuIHtvazogZmFsc2UsIGVycm9yOiAnYWN0aW9uJ307Cn0K
+/**
+ * Customer admin, ratings and public account helpers.
+ * Generated from the single-file Apps Script source; each file is a slice of the same project.
+ */
+
+function qOk_(q, u) { return q >= 0.5 && q <= 50 && Math.floor(q * 2) === q * 2 && (Math.floor(q) === q || kgUnit_(u)); }
+
+function custAdmin_(b) {
+  var us = custs_(), u = custBy_(us, 'id', normPhone_(b.phone));
+  if (!u) return {ok: false, error: 'none'};
+  if (b.action === 'custdel') { saveCusts_(us.filter(function (x) { return x.id !== u.id; })); return {ok: true}; }
+  if (b.action === 'custblock') { u.st = 'blocked'; saveCusts_(us); return {ok: true, st: u.st}; }
+  if (b.action === 'custsuspend') { u.st = 'suspended'; saveCusts_(us); return {ok: true, st: u.st}; }
+  if (b.action === 'custunblock' || b.action === 'custresume') { u.st = u.pw ? 'active' : 'pending'; saveCusts_(us); return {ok: true, st: u.st}; }
+  if (b.action === 'custupd') {
+    var em = normEmail_(b.email);
+    if (!em) return {ok: false, error: 'mail'};
+    var dup = custBy_(us, 'em', em);
+    if (dup && dup !== u) return {ok: false, error: 'exists'};
+    u.em = em;
+    var nm = cleanName_(b.name);
+    if (nm) u.name = nm; else delete u.name;
+    saveCusts_(us);
+    return {ok: true};
+  }
+  if (b.action === 'custsetpw') {
+    var pss = String(b.password || '').normalize('NFKC');
+    if (Array.from(pss).length < 6 || Array.from(pss).length > 200 || /^(.)\1*$/u.test(pss)) return {ok: false, error: 'weak'};
+    u.pw = makeVerifier_(pss);
+    delete u.fp;
+    if (u.st === 'pending') u.st = 'active';
+    saveCusts_(us);
+    return {ok: true};
+  }
+  if (b.action === 'custpw') {
+    var pw = randCode_();
+    u.pw = makeVerifier_(pw);
+    u.fp = true;
+    saveCusts_(us);
+    var mailed = false;
+    if (u.em && mailAllowed_(u.em)) {
+      var shopNm = (shopInfo_() || {}).name || 'ROSE SWEETS';
+      try { MailApp.sendEmail({to: u.em, subject: 'كلمة سر مؤقتة - ' + shopNm, body: 'أهلاً ' + (u.name || 'عميلنا') + '، كلمة السر المؤقتة لحسابك في تطبيق ' + shopNm + ' هي ' + pw + '. هيتطلب منك تغييرها عند أول دخول. لو ما طلبتش ده، كلّم المحل.', name: shopNm}); mailed = true; } catch (e) { console.log('mailfail: ' + e); }
+    }
+    return {ok: true, mailed: mailed, pw: pw};
+  }
+  return {ok: false, error: 'bad'};
+}
+
+function custPublic_(b) {
+  var ph = normPhone_(b.phone), us = custs_(), a, u;
+  if (b.action === 'custme') {
+    var ti = tokenInfo_(String(b.token || ''));
+    if (!ti || ti.scope !== 'customer') return {ok: false, error: 'login'};
+    u = custBy_(us, 'id', ti.uid);
+    if (!u || u.st !== 'active') return {ok: false, error: 'login'};
+    var ords = sweepDone_().filter(function (o) { return o.phone === u.id; });
+    ords.sort(function (x, y) { return (y.t || 0) - (x.t || 0); });
+    return {ok: true, phone: u.id, email: u.em || '', name: u.name || '', loy: loyGet_(u.id).p || 0, orders: ords.slice(0, 20).map(function (o) { return custView_(o); })};
+  }
+  if (b.action === 'custcheck') {
+    a = alg_('c' + (ph || 'none'));
+    if (algWait_(a)) return {ok: false, error: 'wait', retry: algWait_(a)};
+    if (!ph) return {ok: false, error: 'phone'};
+    var uc0 = custBy_(us, 'id', ph);
+    return {ok: true, exists: !!(uc0 && uc0.st === 'active')};
+  }
+  if (b.action === 'custnew') {
+    a = alg_('c' + (ph || 'none'));
+    if (algWait_(a)) return {ok: false, error: 'wait', retry: algWait_(a)};
+    if (!ph) return {ok: false, error: 'phone'};
+    var psn = String(b.password || '').normalize('NFKC');
+    if (Array.from(psn).length < 6 || Array.from(psn).length > 200 || /^(.)\1*$/u.test(psn)) return {ok: false, error: 'weak'};
+    u = custBy_(us, 'id', ph);
+    if (u && u.st === 'active') return {ok: false, error: 'exists'};
+    if (u && u.st === 'blocked') return {ok: false, error: 'blocked'};
+    if (u && u.st === 'suspended') return {ok: false, error: 'suspended'};
+    if (!u) { u = {id: ph}; us.push(u); }
+    delete u.cv; delete u.cr; delete u.fp;
+    u.pw = makeVerifier_(psn); u.st = 'active'; u.t = now_();
+    saveCusts_(us);
+    return issueToken_('c', u.id);
+  }
+  if (b.action === 'custstart') {
+    a = alg_('c' + (ph || 'none'));
+    if (algWait_(a)) return {ok: false, error: 'wait', retry: algWait_(a)};
+    var em = normEmail_(b.email);
+    if (!ph) return {ok: false, error: 'phone'};
+    if (!em) return {ok: false, error: 'email'};
+    u = custBy_(us, 'id', ph);
+    if (u && u.st === 'active') return {ok: false, error: 'exists'};
+    var code = mailCode_();
+    if (!sendCode_('عميل', em, 'v', code)) return {ok: false, error: MAILWHY || 'mail'};
+    if (!u) { u = {id: ph, st: 'pending'}; us.push(u); }
+    u.em = em; u.cv = newCd_('v', code, em);
+    var nm = cleanName_(b.name); if (nm) u.name = nm;
+    saveCusts_(us);
+    return {ok: true, pending: true};
+  }
+  if (b.action === 'custverify') {
+    u = ph ? custBy_(us, 'id', ph) : null;
+    if (!u || u.st !== 'pending' || !u.cv) return {ok: false, error: 'code'};
+    if (!cdOk_(u, 'v', b.code)) { saveCusts_(us); return {ok: false, error: 'code'}; }
+    var ps = String(b.password || '').normalize('NFKC');
+    if (Array.from(ps).length < 6 || Array.from(ps).length > 200 || /^(.)\1*$/u.test(ps)) return {ok: false, error: 'weak'};
+    delete u.cv; u.pw = makeVerifier_(ps); u.st = 'active'; u.t = now_();
+    saveCusts_(us);
+    return issueToken_('c', u.id);
+  }
+  if (b.action === 'custlogin') {
+    a = alg_('c' + (ph || 'none'));
+    if (algWait_(a)) return {ok: false, error: 'wait', retry: algWait_(a)};
+    if (typeof b.password !== 'string' || b.password.length < 1 || b.password.length > 200) return {ok: false, error: 'pw'};
+    u = ph ? custBy_(us, 'id', ph) : null;
+    if (u && u.st === 'blocked') return {ok: false, error: 'blocked'};
+    if (u && u.st === 'suspended') return {ok: false, error: 'suspended'};
+    var rec = (u && u.st === 'active' && u.pw) ? u.pw : DUMMY_PW;
+    if (!(pwOk_(b.password, rec) && rec !== DUMMY_PW)) { algFail_(a); return {ok: false, error: 'pw'}; }
+    algClear_(a);
+    var itk = issueToken_('c', u.id);
+    if (u.fp) itk.fp = true;
+    return itk;
+  }
+  if (b.action === 'custchpw') {
+    u = ph ? custBy_(us, 'id', ph) : null;
+    if (!u || u.st !== 'active' || !u.pw) return {ok: false, error: 'pw'};
+    a = alg_('c' + (ph || 'none'));
+    if (algWait_(a)) return {ok: false, error: 'wait', retry: algWait_(a)};
+    if (typeof b.old !== 'string' || !pwOk_(b.old, u.pw)) { algFail_(a); return {ok: false, error: 'pw'}; }
+    var ps3 = String(b.password || '').normalize('NFKC');
+    if (Array.from(ps3).length < 6 || Array.from(ps3).length > 200 || /^(.)\1*$/u.test(ps3)) return {ok: false, error: 'weak'};
+    u.pw = makeVerifier_(ps3);
+    delete u.fp;
+    algClear_(a);
+    saveCusts_(us);
+    return {ok: true};
+  }
+  if (b.action === 'custforgot') { // always the same reply, whether or not the account matches
+    if (ph) {
+      u = custBy_(us, 'id', ph);
+      var emf = normEmail_(b.email);
+      if (u && u.st === 'active' && emf && u.em === emf) {
+        var c4 = mailCode_();
+        if (sendCode_(u.name || 'عميل', emf, 'r', c4)) { u.cr = newCd_('r', c4, emf); saveCusts_(us); }
+      }
+    }
+    return {ok: true};
+  }
+  if (b.action === 'custreset') {
+    u = ph ? custBy_(us, 'id', ph) : null;
+    var em2 = u ? normEmail_(b.email) : '';
+    if (!u || u.st !== 'active' || !u.cr || !em2 || em2 !== u.em) return {ok: false, error: 'code'};
+    if (!cdOk_(u, 'r', b.code)) { saveCusts_(us); return {ok: false, error: 'code'}; }
+    var ps2 = String(b.password || '').normalize('NFKC');
+    if (Array.from(ps2).length < 6 || Array.from(ps2).length > 200 || /^(.)\1*$/u.test(ps2)) return {ok: false, error: 'weak'};
+    delete u.cr; u.pw = makeVerifier_(ps2);
+    saveCusts_(us);
+    return issueToken_('c', u.id);
+  }
+  return {ok: false, error: 'action'};
+}
+
+function acctPublic_(b) {
+  var em = normEmail_(b.email), us = users_(), u, a;
+  if (b.action === 'acctredeem') {
+    u = em ? userBy_(us, 'email', em) : null;
+    if (!u || u.st !== 'invited' || !u.inv || u.inv.exp < now_() || u.inv.tries >= CODE_TRIES) return {ok: false, error: 'code'};
+    if (typeof b.code !== 'string' || hash_(b.code.trim().toUpperCase()) !== u.inv.h) { u.inv.tries++; saveUsers_(us); return {ok: false, error: 'code'}; }
+    var pe = pwPolicy_(b.password, false, em);
+    if (pe) return {ok: false, error: pe};
+    var code = mailCode_();
+    if (!sendCode_(u.name, em, 'v', code)) return {ok: false, error: MAILWHY || 'mail'};
+    u.pw = makeVerifier_(b.password); u.st = 'pending'; delete u.inv; u.cv = newCd_('v', code, em);
+    saveUsers_(us);
+    return {ok: true, pending: true};
+  }
+  if (b.action === 'acctverify') {
+    u = em ? userBy_(us, 'email', em) : null;
+    if (!u || u.st !== 'pending') return {ok: false, error: 'code'};
+    var good = cdOk_(u, 'v', b.code);
+    if (good) { delete u.cv; u.st = 'active'; }
+    saveUsers_(us);
+    return good ? {ok: true} : {ok: false, error: 'code'};
+  }
+  if (b.action === 'acctresend') { // a pending person proves their password to get a fresh verification code
+    u = em ? userBy_(us, 'email', em) : null; a = alg_(em || 'none');
+    var okp = false;
+    if (algWait_(a)) return {ok: false, error: 'wait', retry: algWait_(a)};
+    if (typeof b.password !== 'string' || b.password.length > 200) return {ok: false, error: 'pw'};
+    var rec = (u && u.st === 'pending' && u.pw && u.cv) ? u.pw : DUMMY_PW;
+    okp = pwOk_(b.password, rec) && rec !== DUMMY_PW;
+    if (!okp) { algFail_(a); return {ok: false, error: 'pw'}; }
+    algClear_(a);
+    var c3 = randCode_();
+    if (!sendCode_(u.name, em, 'v', c3)) return {ok: false, error: MAILWHY || 'mail'};
+    u.cv = newCd_('v', c3, em); saveUsers_(us);
+    return {ok: true};
+  }
+  if (b.action === 'acctdev') {
+    u = em ? userBy_(us, 'email', em) : null; a = alg_(em || 'none');
+    if (algWait_(a)) return {ok: false, error: 'wait', retry: algWait_(a)};
+    var dv2 = String(b.dk || ''), dh2 = /^[A-Za-z0-9_-]{16,64}$/.test(dv2) ? hash_('TD' + dv2).slice(0, 16) : '';
+    var rc3 = (u && u.st === 'active' && u.pw && u.role === 'staff') ? u.pw : DUMMY_PW;
+    if (typeof b.password !== 'string' || b.password.length < 1 || b.password.length > 200 || !(pwOk_(b.password, rc3) && rc3 !== DUMMY_PW)) { algFail_(a); return {ok: false, error: 'pw'}; }
+    if (!dh2 || u.cdk !== dh2 || !cdOk_(u, 'd', b.code)) { saveUsers_(us); return {ok: false, error: 'code'}; }
+    algClear_(a);
+    delete u.cd; delete u.cdk; u.td = (u.td || []).filter(function (x) { return x !== dh2; }); u.td.push(dh2); while (u.td.length > 5) u.td.shift();
+    saveUsers_(us);
+    return issueToken_('o', u.id);
+  }
+  if (b.action === 'acctlogin') {
+    u = em ? userBy_(us, 'email', em) : null; a = alg_(em || 'none');
+    if (algWait_(a)) return {ok: false, error: 'wait', retry: algWait_(a)};
+    if (typeof b.password !== 'string' || b.password.length < 1 || b.password.length > 200) return {ok: false, error: 'pw'};
+    var rec2 = (u && u.st === 'active' && u.pw) ? u.pw : DUMMY_PW;
+    if (!(pwOk_(b.password, rec2) && rec2 !== DUMMY_PW)) { algFail_(a); return {ok: false, error: 'pw'}; }
+    algClear_(a);
+    // v13: staff sign in with email + 6-digit password only (no new-device email code)
+    return issueToken_(u.role === 'staff' ? 'o' : 'c', u.id);
+  }
+  if (b.action === 'recover') { // always the same reply, whether or not the address exists
+    var o = getJson_('OWN', {}), target = null, isOwner = false;
+    if (em) {
+      u = userBy_(us, 'email', em);
+      if (u && u.st === 'active' && u.role !== 'staff') target = u;
+      else if (o.email === em && o.em) { target = o; isOwner = true; }
+    }
+    if (target) {
+      var c4 = mailCode_();
+      if (sendCode_(isOwner ? 'المدير' : target.name, em, 'r', c4)) {
+        target.cr = newCd_('r', c4, em);
+        if (isOwner) setJson_('OWN', o); else saveUsers_(us);
+      }
+    }
+    return {ok: true};
+  }
+  if (b.action === 'recoverdone') {
+    var o2 = getJson_('OWN', {}), t2 = null, isO2 = false;
+    u = em ? userBy_(us, 'email', em) : null;
+    if (u && u.st === 'active' && u.role !== 'staff') t2 = u; else if (em && o2.email === em && o2.em) { t2 = o2; isO2 = true; }
+    if (!t2) return {ok: false, error: 'code'};
+    var gd = cdOk_(t2, 'r', b.code);
+    if (!gd) { if (isO2) setJson_('OWN', o2); else saveUsers_(us); return {ok: false, error: 'code'}; }
+    var pe2 = pwPolicy_(b.password, isO2, em);
+    if (pe2) return {ok: false, error: pe2};
+    delete t2.cr;
+    if (isO2) { setJson_('PW', makeVerifier_(b.password)); props_().deleteProperty('LG'); setJson_('OWN', o2); revokeOwnerTokens_(); props_().deleteProperty('PAIR'); }
+    else { t2.pw = makeVerifier_(b.password); delete t2.td; delete t2.cd; delete t2.cdk; saveUsers_(us); revokeUser_(t2.id); var a2 = alg_(em); algClear_(a2); }
+    return {ok: true};
+  }
+  return {ok: false, error: 'action'};
+}
+
+
+/** Own-account actions: change password, change email (verified at the new address). info = {scope, uid, h}. */
+function acctSelf_(b, info) {
+  var isOwner = info.scope === 'full', us = users_(), o = getJson_('OWN', {}), u = null, rec, email;
+  if (!isOwner) { u = userBy_(us, 'id', info.uid); if (!u || u.st !== 'active') return {ok: false, error: 'auth'}; rec = u.pw; email = u.email; }
+  else { rec = getJson_('PW', null); email = o.email || ''; }
+  if (b.action === 'chemaildone') {
+    var holder = isOwner ? o : u;
+    var good = cdOk_(holder, 'e', b.code);
+    if (!good) { if (isOwner) setJson_('OWN', o); else saveUsers_(us); return {ok: false, error: 'code'}; }
+    var na = holder.ce.a;
+    if ((userBy_(us, 'email', na) && userBy_(us, 'email', na) !== u) || (o.email === na && !isOwner)) return {ok: false, error: 'dup'};
+    holder.email = na; holder.em = true; delete holder.ce;
+    if (isOwner) setJson_('OWN', o); else saveUsers_(us);
+    return {ok: true};
+  }
+  // password-gated: chpw, chemail
+  var lgKey = 'LG', lg, a = null, wait = 0;
+  if (isOwner) { lg = getJson_('LG', {f: 0, t: 0, u: 0}); wait = lg.u > now_() ? Math.ceil((lg.u - now_()) / 1000) : 0; }
+  else { a = alg_(u.email); wait = algWait_(a); }
+  if (wait) return {ok: false, error: 'wait', retry: wait};
+  var old = b.old !== undefined ? b.old : b.password;
+  if (!rec || typeof old !== 'string' || old.length < 1 || old.length > 200 || !pwOk_(old, rec)) {
+    if (isOwner) { lg.f = (lg.f || 0) + 1; lg.t = now_(); lg.u = now_() + Math.min(300000, 5000 * Math.pow(2, lg.f - 1)); setJson_('LG', lg); } else algFail_(a);
+    return {ok: false, error: 'pw'};
+  }
+  if (isOwner) props_().deleteProperty('LG'); else algClear_(a);
+  if (b.action === 'chpw') {
+    var pe = pwPolicy_(b.password, isOwner, email);
+    if (pe) return {ok: false, error: pe};
+    var v = makeVerifier_(b.password);
+    if (isOwner) { setJson_('PW', v); revokeOwnerTokens_(info.h); }
+    else { u.pw = v; saveUsers_(us); setJson_('TOKENS', getJson_('TOKENS', []).filter(function (x) { return x.u !== u.id || x.h === info.h; })); }
+    return {ok: true};
+  }
+  if (b.action === 'chemail') {
+    var ne = normEmail_(b.email);
+    if (!ne) return {ok: false, error: 'bad'};
+    if ((userBy_(us, 'email', ne) && userBy_(us, 'email', ne) !== u) || (o.email === ne && !isOwner)) return {ok: false, error: 'dup'};
+    var code = mailCode_();
+    if (!sendCode_(isOwner ? 'المدير' : u.name, ne, 'v', code)) return {ok: false, error: MAILWHY || 'mail'};
+    var h2 = isOwner ? o : u; h2.ce = newCd_('e', code, ne);
+    if (isOwner) setJson_('OWN', o); else saveUsers_(us);
+    return {ok: true};
+  }
+  return {ok: false, error: 'action'};
+}

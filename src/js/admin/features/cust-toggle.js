@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2N1c3QtdG9nZ2xlJywgZnVuY3Rpb24gKCkgewoKZnVuY3Rpb24gY3VzdFRvZ2dsZSgpe2N1c3RNb2RlKENVU1QubW9kZT09PSdsb2dpbic/J3JlZyc6J2xvZ2luJyl9CnJldHVybiBbY3VzdFRvZ2dsZV07Cn0pOwo=
+RoseApp.module('admin/cust-toggle', function () {
+
+function custToggle(){custMode(CUST.mode==='login'?'reg':'login')}
+return [custToggle];
+});

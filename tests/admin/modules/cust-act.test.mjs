@@ -1,1 +1,7 @@
-aW1wb3J0IHsgdGVzdCB9IGZyb20gJ25vZGU6dGVzdCc7CmltcG9ydCB7IGNoZWNrTW9kdWxlIH0gZnJvbSAnLi4vLi4vaGVscGVycy9tb2R1bGVzLm1qcyc7Cgp0ZXN0KCdtb2R1bGUgYWRtaW4vY3VzdC1hY3QgaXMgc2VsZi1jb250YWluZWQnLCAoKSA9PiB7CiAgY29uc3QgeyBmdW5jdGlvbnMgfSA9IGNoZWNrTW9kdWxlKCdzcmMvanMvYWRtaW4vZmVhdHVyZXMvY3VzdC1hY3QuanMnLCAnYWRtaW4vY3VzdC1hY3QnKTsKICBpZiAoIWZ1bmN0aW9ucy5sZW5ndGgpIHRocm93IG5ldyBFcnJvcignbW9kdWxlIHJlZ2lzdGVycyBubyBmdW5jdGlvbicpOwp9KTsK
+import { test } from 'node:test';
+import { checkModule } from '../../helpers/modules.mjs';
+
+test('module admin/cust-act is self-contained', () => {
+  const { functions } = checkModule('src/js/admin/features/cust-act.js', 'admin/cust-act');
+  if (!functions.length) throw new Error('module registers no function');
+});

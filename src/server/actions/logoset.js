@@ -1,1 +1,8 @@
-LyoqCiAqIEFjdGlvbiBgbG9nb3NldGAuCiAqIFJvdXRlcjogc3JjL3NlcnZlci83NS1hcGktcG9zdC5qcyAoZGlzcGF0Y2ggdGFibGUpLgogKi8KZnVuY3Rpb24gYWN0X2xvZ29zZXQoYiwgc2MsIGluZm8pIHsKaWYgKHNjICE9PSAnZnVsbCcpIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ3Njb3BlJ30pOwogICAgICByZXR1cm4ganNvbl8obG9nb1NldF8oYikpOwp9Cg==
+/**
+ * Action `logoset`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_logoset(b, sc, info) {
+if (sc !== 'full') return json_({ok: false, error: 'scope'});
+      return json_(logoSet_(b));
+}

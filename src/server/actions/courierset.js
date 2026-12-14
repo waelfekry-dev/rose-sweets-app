@@ -1,1 +1,22 @@
-LyoqCiAqIEFjdGlvbiBgY291cmllcnNldGAuCiAqIFJvdXRlcjogc3JjL3NlcnZlci83NS1hcGktcG9zdC5qcyAoZGlzcGF0Y2ggdGFibGUpLgogKi8KZnVuY3Rpb24gYWN0X2NvdXJpZXJzZXQoYiwgc2MsIGluZm8pIHsKaWYgKHNjICE9PSAnZnVsbCcpIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ3Njb3BlJ30pOwogICAgICB2YXIgZHNpZCA9IFN0cmluZyhiLmlkIHx8ICcnKSwgZGwyID0gY291cmllcnNfKCksIGRmID0gZmFsc2UsIGRyZXMgPSBudWxsOwogICAgICBkbDIuZm9yRWFjaChmdW5jdGlvbiAoYykgewogICAgICAgIGlmIChTdHJpbmcoYy5pZCkgIT09IGRzaWQpIHJldHVybjsKICAgICAgICBkZiA9IHRydWU7CiAgICAgICAgaWYgKGIub24gPT09IGZhbHNlKSBjLm9uID0gZmFsc2U7IGVsc2UgaWYgKGIub24gPT09IHRydWUpIGMub24gPSB0cnVlOwogICAgICAgIGlmICh0eXBlb2YgYi5uYW1lID09PSAnc3RyaW5nJyAmJiBiLm5hbWUucmVwbGFjZSgvXHMrL2csICcgJykudHJpbSgpLmxlbmd0aCA+PSAyKSBjLm5hbWUgPSBiLm5hbWUucmVwbGFjZSgvXHMrL2csICcgJykudHJpbSgpLnNsaWNlKDAsIDMwKTsKICAgICAgICBpZiAodHlwZW9mIGIucGhvbmUgPT09ICdzdHJpbmcnKSBjLnBob25lID0gbm9ybVBob25lXyhiLnBob25lKTsKICAgICAgICB2YXIgbmMgPSBTdHJpbmcoYi5jb2RlIHx8ICcnKS5yZXBsYWNlKC9bXjAtOV0vZywgJycpOwogICAgICAgIGlmIChuYyAmJiBuYy5sZW5ndGggPj0gNCAmJiBuYy5sZW5ndGggPD0gOCAmJiBjb3VyaWVyQ29kZUZyZWVfKGRsMiwgbmMsIGRzaWQpKSBjLmNvZGUgPSBuYzsKICAgICAgICBkcmVzID0ge2lkOiBjLmlkLCBuYW1lOiBjLm5hbWUsIHBob25lOiBjLnBob25lIHx8ICcnLCBjb2RlOiBTdHJpbmcoYy5jb2RlKSwgb246IGMub24gIT09IGZhbHNlfTsKICAgICAgfSk7CiAgICAgIGlmICghZGYpIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ21pc3NpbmcnfSk7CiAgICAgIHNhdmVDb3VyaWVyc18oZGwyKTsKICAgICAgaWYgKGIub24gPT09IGZhbHNlKSBzZXRKc29uXygnVE9LRU5TJywgZ2V0SnNvbl8oJ1RPS0VOUycsIFtdKS5maWx0ZXIoZnVuY3Rpb24gKHgpIHsgcmV0dXJuICEoeC5rID09PSAnZCcgJiYgU3RyaW5nKHgudSkgPT09IGRzaWQpOyB9KSk7CiAgICAgIHJldHVybiBqc29uXyh7b2s6IHRydWUsIGNvdXJpZXI6IGRyZXN9KTsKfQo=
+/**
+ * Action `courierset`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_courierset(b, sc, info) {
+if (sc !== 'full') return json_({ok: false, error: 'scope'});
+      var dsid = String(b.id || ''), dl2 = couriers_(), df = false, dres = null;
+      dl2.forEach(function (c) {
+        if (String(c.id) !== dsid) return;
+        df = true;
+        if (b.on === false) c.on = false; else if (b.on === true) c.on = true;
+        if (typeof b.name === 'string' && b.name.replace(/\s+/g, ' ').trim().length >= 2) c.name = b.name.replace(/\s+/g, ' ').trim().slice(0, 30);
+        if (typeof b.phone === 'string') c.phone = normPhone_(b.phone);
+        var nc = String(b.code || '').replace(/[^0-9]/g, '');
+        if (nc && nc.length >= 4 && nc.length <= 8 && courierCodeFree_(dl2, nc, dsid)) c.code = nc;
+        dres = {id: c.id, name: c.name, phone: c.phone || '', code: String(c.code), on: c.on !== false};
+      });
+      if (!df) return json_({ok: false, error: 'missing'});
+      saveCouriers_(dl2);
+      if (b.on === false) setJson_('TOKENS', getJson_('TOKENS', []).filter(function (x) { return !(x.k === 'd' && String(x.u) === dsid); }));
+      return json_({ok: true, courier: dres});
+}

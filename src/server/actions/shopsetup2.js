@@ -1,1 +1,19 @@
-LyoqCiAqIEFjdGlvbiBgc2hvcHNldHVwMmAuCiAqIFJvdXRlcjogc3JjL3NlcnZlci83NS1hcGktcG9zdC5qcyAoZGlzcGF0Y2ggdGFibGUpLgogKi8KZnVuY3Rpb24gYWN0X3Nob3BzZXR1cDIoYiwgc2MsIGluZm8pIHsKaWYgKGdldEpzb25fKCdTSE9QU0VUVVAnLCBudWxsKSkgcmV0dXJuIGpzb25fKHtvazogZmFsc2UsIGVycm9yOiAnZG9uZSd9KTsKICAgICAgdmFyIHNwMCA9IGdldEpzb25fKCdTRVRVUFBFTkQnLCBudWxsKTsKICAgICAgaWYgKCFzcDApIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ2NvZGUnfSk7CiAgICAgIHZhciBnZDEgPSBjZE9rXyhzcDAsICd2JywgYi5jb2RlKTsKICAgICAgaWYgKCFnZDEpIHsgc2V0SnNvbl8oJ1NFVFVQUEVORCcsIHNwMCk7IHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ2NvZGUnfSk7IH0KICAgICAgc2V0SnNvbl8oJ1BXJywgc3AwLnB3KTsgcHJvcHNfKCkuZGVsZXRlUHJvcGVydHkoJ0xHJyk7CiAgICAgIHNldEpzb25fKCdPV04nLCB7ZW1haWw6IHNwMC5lbWFpbCwgZW06IHRydWV9KTsKICAgICAgc2V0SnNvbl8oJ1NIT1BJTkZPJywge25hbWU6IHNwMC5uYW1lLCB3aGF0c2FwcDogc3AwLndoYXRzYXBwfSk7CiAgICAgIHNldEpzb25fKCdQQVknLCB7dmY6IHNwMC52ZiwgbGluazogc3AwLmxpbmssIHFyOiAnJywgcG5vdzogc3AwLnBub3csIHBjb2Q6IHNwMC5wY29kfSk7CiAgICAgIHNldEpzb25fKCdTSE9QU0VUVVAnLCB7dDogbm93XygpLCBlbWFpbDogc3AwLmVtYWlsfSk7CiAgICAgIHByb3BzXygpLmRlbGV0ZVByb3BlcnR5KCdTRVRVUFBFTkQnKTsKICAgICAgcmV2b2tlT3duZXJUb2tlbnNfKCk7IHByb3BzXygpLmRlbGV0ZVByb3BlcnR5KCdQQUlSJyk7CiAgICAgIHJldHVybiBqc29uXyhpc3N1ZVRva2VuXygneCcpKTsKfQo=
+/**
+ * Action `shopsetup2`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_shopsetup2(b, sc, info) {
+if (getJson_('SHOPSETUP', null)) return json_({ok: false, error: 'done'});
+      var sp0 = getJson_('SETUPPEND', null);
+      if (!sp0) return json_({ok: false, error: 'code'});
+      var gd1 = cdOk_(sp0, 'v', b.code);
+      if (!gd1) { setJson_('SETUPPEND', sp0); return json_({ok: false, error: 'code'}); }
+      setJson_('PW', sp0.pw); props_().deleteProperty('LG');
+      setJson_('OWN', {email: sp0.email, em: true});
+      setJson_('SHOPINFO', {name: sp0.name, whatsapp: sp0.whatsapp});
+      setJson_('PAY', {vf: sp0.vf, link: sp0.link, qr: '', pnow: sp0.pnow, pcod: sp0.pcod});
+      setJson_('SHOPSETUP', {t: now_(), email: sp0.email});
+      props_().deleteProperty('SETUPPEND');
+      revokeOwnerTokens_(); props_().deleteProperty('PAIR');
+      return json_(issueToken_('x'));
+}

@@ -1,1 +1,7 @@
-LyoqCiAqIEFjdGlvbiBgbG9nb2dldGAuCiAqIFJvdXRlcjogc3JjL3NlcnZlci83NS1hcGktcG9zdC5qcyAoZGlzcGF0Y2ggdGFibGUpLgogKi8KZnVuY3Rpb24gYWN0X2xvZ29nZXQoYiwgc2MsIGluZm8pIHsKcmV0dXJuIGpzb25fKGxvZ29HZXRfKGIpKTsKfQo=
+/**
+ * Action `logoget`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_logoget(b, sc, info) {
+return json_(logoGet_(b));
+}

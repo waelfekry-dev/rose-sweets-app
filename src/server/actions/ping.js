@@ -1,1 +1,7 @@
-LyoqCiAqIEFjdGlvbiBgcGluZ2AuCiAqIFJvdXRlcjogc3JjL3NlcnZlci83NS1hcGktcG9zdC5qcyAoZGlzcGF0Y2ggdGFibGUpLgogKi8KZnVuY3Rpb24gYWN0X3BpbmcoYiwgc2MsIGluZm8pIHsKdHJ5IHsgY250UGluZ18oeyBhcHA6ICdzd2VldHMnLCBkOiBiLmQsIGlwOiBiLmlwIH0pOyB9IGNhdGNoIChlMCkge30gcmV0dXJuIGpzb25fKHBpbmdfKGIpKTsKfQo=
+/**
+ * Action `ping`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_ping(b, sc, info) {
+try { cntPing_({ app: 'sweets', d: b.d, ip: b.ip }); } catch (e0) {} return json_(ping_(b));
+}

@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvbGduLW91dCcsIGZ1bmN0aW9uICgpIHsKCmZ1bmN0aW9uIGxnbk91dCgpe2lmKCFjb25maXJtKCfZhdiq2KPZg9ivINil2YbZgyDYudin2YrYsiDYqtiz2KzZkdmEINin2YTYrtix2YjYrNifJykpcmV0dXJuO0FVVEguY2xlYXIoKTt0cnl7bW51KGZhbHNlKX1jYXRjaChlKXt9aWYoIUdVRVNUKWxnblNob3coJ3Bob25lJyl9CnJldHVybiBbbGduT3V0XTsKfSk7Cg==
+RoseApp.module('shop/lgn-out', function () {
+
+function lgnOut(){if(!confirm('متأكد إنك عايز تسجّل الخروج؟'))return;AUTH.clear();try{mnu(false)}catch(e){}if(!GUEST)lgnShow('phone')}
+return [lgnOut];
+});

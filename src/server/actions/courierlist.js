@@ -1,1 +1,8 @@
-LyoqCiAqIEFjdGlvbiBgY291cmllcmxpc3RgLgogKiBSb3V0ZXI6IHNyYy9zZXJ2ZXIvNzUtYXBpLXBvc3QuanMgKGRpc3BhdGNoIHRhYmxlKS4KICovCmZ1bmN0aW9uIGFjdF9jb3VyaWVybGlzdChiLCBzYywgaW5mbykgewppZiAoc2MgIT09ICdmdWxsJykgcmV0dXJuIGpzb25fKHtvazogZmFsc2UsIGVycm9yOiAnc2NvcGUnfSk7CiAgICAgIHJldHVybiBqc29uXyh7b2s6IHRydWUsIGxpc3Q6IGNvdXJpZXJzXygpLm1hcChmdW5jdGlvbiAoYykgeyByZXR1cm4ge2lkOiBjLmlkLCBuYW1lOiBjLm5hbWUsIHBob25lOiBjLnBob25lIHx8ICcnLCBjb2RlOiBTdHJpbmcoYy5jb2RlKSwgb246IGMub24gIT09IGZhbHNlLCB0OiBjLnQgfHwgMH07IH0pfSk7Cn0K
+/**
+ * Action `courierlist`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_courierlist(b, sc, info) {
+if (sc !== 'full') return json_({ok: false, error: 'scope'});
+      return json_({ok: true, list: couriers_().map(function (c) { return {id: c.id, name: c.name, phone: c.phone || '', code: String(c.code), on: c.on !== false, t: c.t || 0}; })});
+}

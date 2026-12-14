@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvcmNwdC1vcGVuJywgZnVuY3Rpb24gKCkgewoKZnVuY3Rpb24gcmNwdE9wZW4oaWQpe3JjcHRTaG93KG1pbmVEYXRhW2lkXSl9CnJldHVybiBbcmNwdE9wZW5dOwp9KTsK
+RoseApp.module('shop/rcpt-open', function () {
+
+function rcptOpen(id){rcptShow(mineData[id])}
+return [rcptOpen];
+});

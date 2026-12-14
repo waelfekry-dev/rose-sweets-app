@@ -1,1 +1,10 @@
-LyoqCiAqIEFjdGlvbiBgZHJhZnRpbmZvYC4KICogUm91dGVyOiBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzIChkaXNwYXRjaCB0YWJsZSkuCiAqLwpmdW5jdGlvbiBhY3RfZHJhZnRpbmZvKGIsIHNjLCBpbmZvKSB7CnZhciBkciA9IHJlYWREcmFmdF8oKSwgZG4gPSAwLCBkbCA9IDA7CiAgICAgIHRyeSB7IGRuID0gKEpTT04ucGFyc2UoZHIpLml0ZW1zIHx8IFtdKS5sZW5ndGg7IH0gY2F0Y2ggKGUpIHt9CiAgICAgIHRyeSB7IGRsID0gKEpTT04ucGFyc2UocmVhZENhdGFsb2dfKCkpLml0ZW1zIHx8IFtdKS5sZW5ndGg7IH0gY2F0Y2ggKGUpIHt9CiAgICAgIHJldHVybiBqc29uXyh7b2s6IHRydWUsIGhhczogISFkciwgbjogZG4sIGxpdmU6IGRsLCBhdDogU3RyaW5nKHByb3BzXygpLmdldFByb3BlcnR5KCdEUkFGVF9BVCcpIHx8ICcnKSwgdjogc2l0ZVZlcl8oKX0pOwp9Cg==
+/**
+ * Action `draftinfo`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_draftinfo(b, sc, info) {
+var dr = readDraft_(), dn = 0, dl = 0;
+      try { dn = (JSON.parse(dr).items || []).length; } catch (e) {}
+      try { dl = (JSON.parse(readCatalog_()).items || []).length; } catch (e) {}
+      return json_({ok: true, has: !!dr, n: dn, live: dl, at: String(props_().getProperty('DRAFT_AT') || ''), v: siteVer_()});
+}

@@ -1,1 +1,13 @@
-LyoqCiAqIEFjdGlvbiBgbWdybG9naW5gLgogKiBSb3V0ZXI6IHNyYy9zZXJ2ZXIvNzUtYXBpLXBvc3QuanMgKGRpc3BhdGNoIHRhYmxlKS4KICovCmZ1bmN0aW9uIGFjdF9tZ3Jsb2dpbihiLCBzYywgaW5mbykgewp2YXIgZW0xID0gbm9ybUVtYWlsXyhiLmVtYWlsKSwgYTEgPSBhbGdfKGVtMSB8fCAnbm9uZScpOwogICAgICBpZiAoYWxnV2FpdF8oYTEpKSByZXR1cm4ganNvbl8oe29rOiBmYWxzZSwgZXJyb3I6ICd3YWl0JywgcmV0cnk6IGFsZ1dhaXRfKGExKX0pOwogICAgICB2YXIgbzEgPSBnZXRKc29uXygnT1dOJywge30pLCBwdzEgPSBnZXRKc29uXygnUFcnLCBudWxsKTsKICAgICAgdmFyIG9rMSA9IGVtMSAmJiBvMS5lbWFpbCA9PT0gZW0xICYmIHB3MSAmJiB0eXBlb2YgYi5wYXNzd29yZCA9PT0gJ3N0cmluZycgJiYgcHdPa18oYi5wYXNzd29yZCwgcHcxKTsKICAgICAgaWYgKCFvazEpIHsgYWxnRmFpbF8oYTEpOyByZXR1cm4ganNvbl8oe29rOiBmYWxzZSwgZXJyb3I6ICdwdyd9KTsgfQogICAgICBhbGdDbGVhcl8oYTEpOwogICAgICByZXR1cm4ganNvbl8oaXNzdWVUb2tlbl8oJ3gnKSk7Cn0K
+/**
+ * Action `mgrlogin`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_mgrlogin(b, sc, info) {
+var em1 = normEmail_(b.email), a1 = alg_(em1 || 'none');
+      if (algWait_(a1)) return json_({ok: false, error: 'wait', retry: algWait_(a1)});
+      var o1 = getJson_('OWN', {}), pw1 = getJson_('PW', null);
+      var ok1 = em1 && o1.email === em1 && pw1 && typeof b.password === 'string' && pwOk_(b.password, pw1);
+      if (!ok1) { algFail_(a1); return json_({ok: false, error: 'pw'}); }
+      algClear_(a1);
+      return json_(issueToken_('x'));
+}

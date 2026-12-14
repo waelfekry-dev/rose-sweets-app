@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL29yZC1wYXktYXJtJywgZnVuY3Rpb24gKCkgewoKZnVuY3Rpb24gb3JkUGF5QXJtKGlkLGJ0bil7Y29uc3QgZD1kb2N1bWVudC5jcmVhdGVFbGVtZW50KCdzcGFuJyk7ZC5pbm5lckhUTUw9YDxpbnB1dCB0eXBlPSJudW1iZXIiIG1pbj0iMCIgc3RlcD0iYW55IiBpZD0icGFfJHtlc2MoaWQpfSIgcGxhY2Vob2xkZXI9Itin2YTZhdio2YTYuiIgc3R5bGU9IndpZHRoOjkwcHg7ZGlzcGxheTppbmxpbmUtYmxvY2s7bWFyZ2luOjAgNHB4O3BhZGRpbmc6NnB4Ij4gPGJ1dHRvbiBvbmNsaWNrPSJvcmRQYXlQYXJ0KCcke2VzYyhpZCl9JykiPtiq2KPZg9mK2K88L2J1dHRvbj5gO2J0bi5yZXBsYWNlV2l0aChkKX0KcmV0dXJuIFtvcmRQYXlBcm1dOwp9KTsK
+RoseApp.module('admin/ord-pay-arm', function () {
+
+function ordPayArm(id,btn){const d=document.createElement('span');d.innerHTML=`<input type="number" min="0" step="any" id="pa_${esc(id)}" placeholder="المبلغ" style="width:90px;display:inline-block;margin:0 4px;padding:6px"> <button onclick="ordPayPart('${esc(id)}')">تأكيد</button>`;btn.replaceWith(d)}
+return [ordPayArm];
+});

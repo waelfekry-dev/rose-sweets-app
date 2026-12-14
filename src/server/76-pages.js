@@ -1,1 +1,7 @@
-LyoqCiAqIFRoZSB0d28gYnVpbHQgcGFnZXMuIGJ1aWxkLm1qcyByZXBsYWNlcyB0aGUgZW1wdHkgbGl0ZXJhbHMgYmVsb3cgd2l0aCB0aGUgYXNzZW1ibGVkCiAqIG1hcmt1cCBmcm9tIHNyYy9odG1sLyouaHRtbCAoZXNjYXBlZCBmb3IgdGhlIEFwcHMgU2NyaXB0IHNvdXJjZSksIHNvIHRoZSBwYWdlIG1hcmt1cAogKiBsaXZlcyBpbiBvbmUgcGxhY2Ugb25seS4KICovCnZhciBQQUdFX1NIT1BfID0gLypAUEFHRV9TSE9QQCovJyc7CnZhciBQQUdFX0FETUlOXyA9IC8qQFBBR0VfQURNSU5AKi8nJzsK
+/**
+ * The two built pages. build.mjs replaces the empty literals below with the assembled
+ * markup from src/html/*.html (escaped for the Apps Script source), so the page markup
+ * lives in one place only.
+ */
+var PAGE_SHOP_ = /*@PAGE_SHOP@*/'';
+var PAGE_ADMIN_ = /*@PAGE_ADMIN@*/'';

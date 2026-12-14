@@ -1,1 +1,10 @@
-LyoqCiAqIEFjdGlvbiBgcHZsaW5rYC4KICogUm91dGVyOiBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzIChkaXNwYXRjaCB0YWJsZSkuCiAqLwpmdW5jdGlvbiBhY3RfcHZsaW5rKGIsIHNjLCBpbmZvKSB7CnZhciB0ayA9IFN0cmluZyhwcm9wc18oKS5nZXRQcm9wZXJ0eShQVl9UT0tfKSB8fCAnJyk7CiAgICAgIGlmICghdGspIHsgdGsgPSBVdGlsaXRpZXMuZ2V0VXVpZCgpLnJlcGxhY2UoLy0vZywgJycpICsgVXRpbGl0aWVzLmdldFV1aWQoKS5yZXBsYWNlKC8tL2csICcnKS5zbGljZSgwLCA4KTsgcHJvcHNfKCkuc2V0UHJvcGVydHkoUFZfVE9LXywgdGspOyB9CiAgICAgIHZhciBiYXNlID0gJyc7IHRyeSB7IGJhc2UgPSBTY3JpcHRBcHAuZ2V0U2VydmljZSgpLmdldFVybCgpIHx8ICcnOyB9IGNhdGNoIChlKSB7fQogICAgICByZXR1cm4ganNvbl8oe29rOiB0cnVlLCB1cmw6IGJhc2UgPyBiYXNlICsgJz9wYWdlPXNob3AmcHY9JyArIHRrIDogJycsIHRvazogdGt9KTsKfQo=
+/**
+ * Action `pvlink`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_pvlink(b, sc, info) {
+var tk = String(props_().getProperty(PV_TOK_) || '');
+      if (!tk) { tk = Utilities.getUuid().replace(/-/g, '') + Utilities.getUuid().replace(/-/g, '').slice(0, 8); props_().setProperty(PV_TOK_, tk); }
+      var base = ''; try { base = ScriptApp.getService().getUrl() || ''; } catch (e) {}
+      return json_({ok: true, url: base ? base + '?page=shop&pv=' + tk : '', tok: tk});
+}

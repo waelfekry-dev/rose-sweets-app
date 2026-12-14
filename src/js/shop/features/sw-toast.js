@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3Avc3ctdG9hc3QnLCBmdW5jdGlvbiAoKSB7CgpmdW5jdGlvbiBzd1RvYXN0KG0pe3ZhciBkPWRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdzd3QnKTtpZighZCl7ZD1kb2N1bWVudC5jcmVhdGVFbGVtZW50KCdkaXYnKTtkLmlkPSdzd3QnO2Quc3R5bGUuY3NzVGV4dD0ncG9zaXRpb246Zml4ZWQ7bGVmdDo1MCU7Ym90dG9tOjkwcHg7dHJhbnNmb3JtOnRyYW5zbGF0ZVgoLTUwJSk7YmFja2dyb3VuZDojM2ExMDIwO2NvbG9yOiNmZmY7cGFkZGluZzoxMnB4IDIwcHg7Ym9yZGVyLXJhZGl1czoxNHB4O3otaW5kZXg6OTk5OTk7Zm9udC1zaXplOjE1cHg7bWF4LXdpZHRoOjg2JTt0ZXh0LWFsaWduOmNlbnRlcjtib3gtc2hhZG93OjAgNHB4IDE2cHggcmdiYSgwLDAsMCwuMyknO2RvY3VtZW50LmJvZHkuYXBwZW5kQ2hpbGQoZCl9ZC50ZXh0Q29udGVudD1tO2Quc3R5bGUuZGlzcGxheT0nYmxvY2snO2NsZWFyVGltZW91dChkLl90KTtkLl90PXNldFRpbWVvdXQoZnVuY3Rpb24oKXtkLnN0eWxlLmRpc3BsYXk9J25vbmUnfSwzNTAwKX0KcmV0dXJuIFtzd1RvYXN0XTsKfSk7Cg==
+RoseApp.module('shop/sw-toast', function () {
+
+function swToast(m){var d=document.getElementById('swt');if(!d){d=document.createElement('div');d.id='swt';d.style.cssText='position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#3a1020;color:#fff;padding:12px 20px;border-radius:14px;z-index:99999;font-size:15px;max-width:86%;text-align:center;box-shadow:0 4px 16px rgba(0,0,0,.3)';document.body.appendChild(d)}d.textContent=m;d.style.display='block';clearTimeout(d._t);d._t=setTimeout(function(){d.style.display='none'},3500)}
+return [swToast];
+});

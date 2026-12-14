@@ -1,1 +1,20 @@
-ewogICJ0aW1lWm9uZSI6ICJBZnJpY2EvQ2Fpcm8iLAogICJkZXBlbmRlbmNpZXMiOiB7CiAgICAiZW5hYmxlZEFkdmFuY2VkU2VydmljZXMiOiBbCiAgICAgIHsgInVzZXJTeW1ib2wiOiAiRHJpdmUiLCAidmVyc2lvbiI6ICJ2MyIsICJzZXJ2aWNlSWQiOiAiZHJpdmUiIH0KICAgIF0KICB9LAogICJleGNlcHRpb25Mb2dnaW5nIjogIlNUQUNLRFJJVkVSIiwKICAicnVudGltZVZlcnNpb24iOiAiVjgiLAogICJ3ZWJhcHAiOiB7CiAgICAiZXhlY3V0ZUFzIjogIlVTRVJfREVQTE9ZSU5HIiwKICAgICJhY2Nlc3MiOiAiQU5ZT05FX0FOT05ZTU9VUyIKICB9LAogICJvYXV0aFNjb3BlcyI6IFsKICAgICJodHRwczovL3d3dy5nb29nbGVhcGlzLmNvbS9hdXRoL2RyaXZlLmZpbGUiLAogICAgImh0dHBzOi8vd3d3Lmdvb2dsZWFwaXMuY29tL2F1dGgvc2NyaXB0LmV4dGVybmFsX3JlcXVlc3QiLAogICAgImh0dHBzOi8vd3d3Lmdvb2dsZWFwaXMuY29tL2F1dGgvc2NyaXB0LnNlbmRfbWFpbCIsCiAgICAiaHR0cHM6Ly93d3cuZ29vZ2xlYXBpcy5jb20vYXV0aC91c2VyaW5mby5lbWFpbCIKICBdCn0K
+{
+  "timeZone": "Africa/Cairo",
+  "dependencies": {
+    "enabledAdvancedServices": [
+      { "userSymbol": "Drive", "version": "v3", "serviceId": "drive" }
+    ]
+  },
+  "exceptionLogging": "STACKDRIVER",
+  "runtimeVersion": "V8",
+  "webapp": {
+    "executeAs": "USER_DEPLOYING",
+    "access": "ANYONE_ANONYMOUS"
+  },
+  "oauthScopes": [
+    "https://www.googleapis.com/auth/drive.file",
+    "https://www.googleapis.com/auth/script.external_request",
+    "https://www.googleapis.com/auth/script.send_mail",
+    "https://www.googleapis.com/auth/userinfo.email"
+  ]
+}

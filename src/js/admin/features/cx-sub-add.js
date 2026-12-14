@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2N4LXN1Yi1hZGQnLCBmdW5jdGlvbiAoKSB7Cgphc3luYyBmdW5jdGlvbiBjeFN1YkFkZCgpe2NvbnN0IG09JCgnY3hfc20yJyk7bS50ZXh0Q29udGVudD0nLi4uJztjb25zdCByPWF3YWl0IGFwaVBvc3Qoe2FjdGlvbjonc3ViYWRkJyx0b2tlbjp0b2soKSxwaG9uZTokKCdjeF9zcCcpLnZhbHVlLG5hbWU6JCgnY3hfc24nKS52YWx1ZSxtb250aHM6TnVtYmVyKCQoJ2N4X3NtJykudmFsdWUpfSk7aWYociYmci5vayl7Q1hELnN1YnM9ci5zdWJzO2N4RHJhdygpO20udGV4dENvbnRlbnQ9J9in2KrYs9is2YQg4pyFJzskKCdjeF9zcCcpLnZhbHVlPScnOyQoJ2N4X3NuJykudmFsdWU9Jyd9ZWxzZSBtLnRleHRDb250ZW50PSFyPyfZhdin2YjYtdmE2LQuINis2LHZkdioINiq2KfZhtmKJzpyLmVycm9yPT09J3Bob25lJz8n2LHZgtmFINin2YTZhdmI2KjYp9mK2YQg2YXYtCDYtdit2YrYrSc6ci5lcnJvcj09PSdmdWxsJz8n2YjYtdmE2Kog2YTZhNit2K8g2KfZhNij2YLYtdmJICg2MCDZhdi02KrYsdmDKS4g2KfZhNi62Yog2KfZhNmC2K/ZitmFINin2YTYo9mI2YQnOifZhdin2K3YtdmE2LQnfQpyZXR1cm4gW2N4U3ViQWRkXTsKfSk7Cg==
+RoseApp.module('admin/cx-sub-add', function () {
+
+async function cxSubAdd(){const m=$('cx_sm2');m.textContent='...';const r=await apiPost({action:'subadd',token:tok(),phone:$('cx_sp').value,name:$('cx_sn').value,months:Number($('cx_sm').value)});if(r&&r.ok){CXD.subs=r.subs;cxDraw();m.textContent='اتسجل ✅';$('cx_sp').value='';$('cx_sn').value=''}else m.textContent=!r?'ماوصلش. جرّب تاني':r.error==='phone'?'رقم الموبايل مش صحيح':r.error==='full'?'وصلت للحد الأقصى (60 مشترك). الغي القديم الأول':'ماحصلش'}
+return [cxSubAdd];
+});

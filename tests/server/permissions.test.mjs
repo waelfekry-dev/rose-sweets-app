@@ -1,1 +1,47 @@
-aW1wb3J0IHsgdGVzdCB9IGZyb20gJ25vZGU6dGVzdCc7CmltcG9ydCBhc3NlcnQgZnJvbSAnbm9kZTphc3NlcnQvc3RyaWN0JzsKaW1wb3J0IHsgbG9hZEFwcCB9IGZyb20gJy4uL2hlbHBlcnMvZ2FzLm1qcyc7Cgpjb25zdCBhcHAgPSBsb2FkQXBwKCk7Cgp0ZXN0KCdhbiBvd25lciB0b2tlbiBoYXMgZnVsbCBhdXRob3JpdHknLCAoKSA9PiB7CiAgYXBwLl9fcmVzZXQoKTsKICBjb25zdCB7IHRva2VuIH0gPSBhcHAuaXNzdWVUb2tlbl8oJycpOwogIGFzc2VydC5lcXVhbChhcHAudG9rZW5TY29wZV8odG9rZW4pLCAnZnVsbCcpOwogIGFzc2VydC5lcXVhbChhcHAudG9rZW5Pa18odG9rZW4pLCB0cnVlKTsKfSk7Cgp0ZXN0KCdhIHN0YWZmIHRva2VuIGNhbiByZWFkIG9yZGVycyBidXQgbmV2ZXIgd3JpdGUnLCAoKSA9PiB7CiAgYXBwLl9fcmVzZXQoKTsKICBjb25zdCB7IHRva2VuIH0gPSBhcHAuaXNzdWVUb2tlbl8oJ28nKTsKICBhc3NlcnQuZXF1YWwoYXBwLnRva2VuU2NvcGVfKHRva2VuKSwgJ29yZGVycycpOwogIGFzc2VydC5lcXVhbChhcHAudG9rZW5Pa18odG9rZW4pLCBmYWxzZSk7Cn0pOwoKdGVzdCgndW5rbm93biBhbmQgcmV2b2tlZCB0b2tlbnMgY2Fycnkgbm8gc2NvcGUnLCAoKSA9PiB7CiAgYXBwLl9fcmVzZXQoKTsKICBjb25zdCB7IHRva2VuIH0gPSBhcHAuaXNzdWVUb2tlbl8oJycpOwogIGFzc2VydC5lcXVhbChhcHAudG9rZW5JbmZvXygneCcucmVwZWF0KDY0KSksIG51bGwpOwogIGFzc2VydC5lcXVhbChhcHAudG9rZW5JbmZvXygndG9vLXNob3J0JyksIG51bGwpOwogIGFwcC5yZXZva2VBbGwoKTsKICBhc3NlcnQuZXF1YWwoYXBwLnRva2VuSW5mb18odG9rZW4pLCBudWxsKTsKICBhc3NlcnQuZXF1YWwoYXBwLnRva2VuT2tfKHRva2VuKSwgZmFsc2UpOwp9KTsKCnRlc3QoJ3B3T2tfIG1hdGNoZXMgdGhlIHN0b3JlZCBzY3J5cHQgdmVyaWZpZXIgYW5kIG5vdGhpbmcgZWxzZScsICgpID0+IHsKICBhcHAuX19yZXNldCgpOwogIGNvbnN0IHNhbHQgPSAnYWInLnJlcGVhdCgxNik7CiAgY29uc3QgaCA9IGFwcC5fX3J1bihgaGV4XyhOb2JsZUtkZi5zY3J5cHQodXRmOF8oJ2NvcnJlY3QgaG9yc2UgYmF0dGVyeScpLCB1bmhleF8oJyR7c2FsdH0nKSwgeyBOOiAyLCByOiAxLCBwOiAxLCBka0xlbjogMzIgfSkpYCk7CiAgY29uc3QgcmVjID0geyBzOiBzYWx0LCBoLCBOOiAyLCByOiAxLCBwOiAxIH07CiAgYXNzZXJ0LmVxdWFsKGFwcC5wd09rXygnY29ycmVjdCBob3JzZSBiYXR0ZXJ5JywgcmVjKSwgdHJ1ZSk7CiAgYXNzZXJ0LmVxdWFsKGFwcC5wd09rXygnd3JvbmcgaG9yc2UgYmF0dGVyeScsIHJlYyksIGZhbHNlKTsKfSk7Cgp0ZXN0KCdjdXN0b21lciB0b2tlbnMgZGllIHdpdGggdGhlIGFjY291bnQnLCAoKSA9PiB7CiAgYXBwLl9fcmVzZXQoKTsKICBhcHAuc2F2ZUN1c3RzXyhbeyBpZDogJzAxMDEyMzQ1Njc4Jywgc3Q6ICdhY3RpdmUnLCBwdzogJ3gnIH1dKTsKICBjb25zdCB7IHRva2VuIH0gPSBhcHAuaXNzdWVUb2tlbl8oJ2MnLCAnMDEwMTIzNDU2NzgnKTsKICBhc3NlcnQuZXF1YWwoYXBwLnRva2VuU2NvcGVfKHRva2VuKSwgJ2N1c3RvbWVyJyk7CiAgYXBwLnNhdmVDdXN0c18oW3sgaWQ6ICcwMTAxMjM0NTY3OCcsIHN0OiAnYmxvY2tlZCcsIHB3OiAneCcgfV0pOwogIGFzc2VydC5lcXVhbChhcHAudG9rZW5JbmZvXyh0b2tlbiksIG51bGwpOwp9KTsK
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { loadApp } from '../helpers/gas.mjs';
+
+const app = loadApp();
+
+test('an owner token has full authority', () => {
+  app.__reset();
+  const { token } = app.issueToken_('');
+  assert.equal(app.tokenScope_(token), 'full');
+  assert.equal(app.tokenOk_(token), true);
+});
+
+test('a staff token can read orders but never write', () => {
+  app.__reset();
+  const { token } = app.issueToken_('o');
+  assert.equal(app.tokenScope_(token), 'orders');
+  assert.equal(app.tokenOk_(token), false);
+});
+
+test('unknown and revoked tokens carry no scope', () => {
+  app.__reset();
+  const { token } = app.issueToken_('');
+  assert.equal(app.tokenInfo_('x'.repeat(64)), null);
+  assert.equal(app.tokenInfo_('too-short'), null);
+  app.revokeAll();
+  assert.equal(app.tokenInfo_(token), null);
+  assert.equal(app.tokenOk_(token), false);
+});
+
+test('pwOk_ matches the stored scrypt verifier and nothing else', () => {
+  app.__reset();
+  const salt = 'ab'.repeat(16);
+  const h = app.__run(`hex_(NobleKdf.scrypt(utf8_('correct horse battery'), unhex_('${salt}'), { N: 2, r: 1, p: 1, dkLen: 32 }))`);
+  const rec = { s: salt, h, N: 2, r: 1, p: 1 };
+  assert.equal(app.pwOk_('correct horse battery', rec), true);
+  assert.equal(app.pwOk_('wrong horse battery', rec), false);
+});
+
+test('customer tokens die with the account', () => {
+  app.__reset();
+  app.saveCusts_([{ id: '01012345678', st: 'active', pw: 'x' }]);
+  const { token } = app.issueToken_('c', '01012345678');
+  assert.equal(app.tokenScope_(token), 'customer');
+  app.saveCusts_([{ id: '01012345678', st: 'blocked', pw: 'x' }]);
+  assert.equal(app.tokenInfo_(token), null);
+});

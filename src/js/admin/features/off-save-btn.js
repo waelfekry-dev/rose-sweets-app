@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL29mZi1zYXZlLWJ0bicsIGZ1bmN0aW9uICgpIHsKCmFzeW5jIGZ1bmN0aW9uIG9mZlNhdmVCdG4oYil7dmFyIHI9YXdhaXQgb2ZmU2F2ZSgpO2lmKHIpb2tCdG4oYiwn2KfYqtit2YHYuNiqJyl9CnJldHVybiBbb2ZmU2F2ZUJ0bl07Cn0pOwo=
+RoseApp.module('admin/off-save-btn', function () {
+
+async function offSaveBtn(b){var r=await offSave();if(r)okBtn(b,'اتحفظت')}
+return [offSaveBtn];
+});

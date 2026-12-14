@@ -1,1 +1,7 @@
-aW1wb3J0IHsgdGVzdCB9IGZyb20gJ25vZGU6dGVzdCc7CmltcG9ydCB7IGNoZWNrTW9kdWxlIH0gZnJvbSAnLi4vLi4vaGVscGVycy9tb2R1bGVzLm1qcyc7Cgp0ZXN0KCdtb2R1bGUgc2hvcC9zb2Mtb3BlbjIgaXMgc2VsZi1jb250YWluZWQnLCAoKSA9PiB7CiAgY29uc3QgeyBmdW5jdGlvbnMgfSA9IGNoZWNrTW9kdWxlKCdzcmMvanMvc2hvcC9mZWF0dXJlcy9zb2Mtb3BlbjIuanMnLCAnc2hvcC9zb2Mtb3BlbjInKTsKICBpZiAoIWZ1bmN0aW9ucy5sZW5ndGgpIHRocm93IG5ldyBFcnJvcignbW9kdWxlIHJlZ2lzdGVycyBubyBmdW5jdGlvbicpOwp9KTsK
+import { test } from 'node:test';
+import { checkModule } from '../../helpers/modules.mjs';
+
+test('module shop/soc-open2 is self-contained', () => {
+  const { functions } = checkModule('src/js/shop/features/soc-open2.js', 'shop/soc-open2');
+  if (!functions.length) throw new Error('module registers no function');
+});

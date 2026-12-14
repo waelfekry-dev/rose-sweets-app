@@ -1,1 +1,39 @@
-aW1wb3J0IHsgdGVzdCB9IGZyb20gJ25vZGU6dGVzdCc7CmltcG9ydCBhc3NlcnQgZnJvbSAnbm9kZTphc3NlcnQvc3RyaWN0JzsKaW1wb3J0IGZzIGZyb20gJ25vZGU6ZnMnOwppbXBvcnQgcGF0aCBmcm9tICdub2RlOnBhdGgnOwppbXBvcnQgeyBsb2FkQXBwLCBwb3N0LCBib2R5LCBST09UIH0gZnJvbSAnLi4vaGVscGVycy9nYXMubWpzJzsKCmNvbnN0IGFwcCA9IGxvYWRBcHAoKTsKCnRlc3QoJ2FuIHVua25vd24gYWN0aW9uIGlzIHJlZnVzZWQgd2l0aG91dCB0b3VjaGluZyBhbnl0aGluZycsICgpID0+IHsKICBhcHAuX19yZXNldCgpOwogIGFzc2VydC5kZWVwRXF1YWwoYm9keShwb3N0KGFwcCwgeyBhY3Rpb246ICdub3QtYS1yZWFsLWFjdGlvbicgfSkpLCB7IG9rOiBmYWxzZSwgZXJyb3I6ICdhdXRoJyB9KTsKICBjb25zdCB7IHRva2VuIH0gPSBhcHAuaXNzdWVUb2tlbl8oJycpOwogIGFzc2VydC5kZWVwRXF1YWwoYm9keShwb3N0KGFwcCwgeyBhY3Rpb246ICdub3QtYS1yZWFsLWFjdGlvbicsIHRva2VuIH0pKSwgeyBvazogZmFsc2UsIGVycm9yOiAnYWN0aW9uJyB9KTsKfSk7Cgp0ZXN0KCdwdWJsaWMgYWN0aW9ucyBhbnN3ZXIgd2l0aG91dCBhIHRva2VuJywgKCkgPT4gewogIGFwcC5fX3Jlc2V0KCk7CiAgY29uc3QgcHViID0gYm9keShwb3N0KGFwcCwgeyBhY3Rpb246ICdwdWJzZXQnIH0pKTsKICBhc3NlcnQuZXF1YWwocHViLm9rLCB0cnVlKTsKICBhc3NlcnQuZXF1YWwodHlwZW9mIHB1Yi5ndWVzdCwgJ2Jvb2xlYW4nKTsKfSk7Cgp0ZXN0KCdhIHdyaXRlIGFjdGlvbiB3aXRob3V0IGEgdG9rZW4gaXMgcmVmdXNlZCcsICgpID0+IHsKICBhcHAuX19yZXNldCgpOwogIGFzc2VydC5kZWVwRXF1YWwoYm9keShwb3N0KGFwcCwgeyBhY3Rpb246ICdzYXZlJywgaXRlbXM6IFtdIH0pKSwgeyBvazogZmFsc2UsIGVycm9yOiAnYXV0aCcgfSk7Cn0pOwoKdGVzdCgnYSBtYWxmb3JtZWQgYm9keSBpcyByZWZ1c2VkJywgKCkgPT4gewogIGFwcC5fX3Jlc2V0KCk7CiAgYXNzZXJ0LmRlZXBFcXVhbChib2R5KGFwcC5kb1Bvc3QoeyBwb3N0RGF0YTogeyBjb250ZW50czogJ3tub3QganNvbicsIGxlbmd0aDogOCB9LCBwYXJhbWV0ZXI6IHt9IH0pKSwgeyBvazogZmFsc2UsIGVycm9yOiAnanNvbicgfSk7CiAgYXNzZXJ0LmRlZXBFcXVhbChib2R5KGFwcC5kb1Bvc3QoeyBwb3N0RGF0YTogeyBjb250ZW50czogJ1tdJywgbGVuZ3RoOiAyIH0sIHBhcmFtZXRlcjoge30gfSkpLCB7IG9rOiBmYWxzZSwgZXJyb3I6ICdhY3Rpb24nIH0pOwp9KTsKCnRlc3QoJ2V2ZXJ5IGFjdGlvbiBmaWxlIGlzIGRpc3BhdGNoZWQgYW5kIGV2ZXJ5IGRpc3BhdGNoIGhhcyBhIGZpbGUnLCAoKSA9PiB7CiAgY29uc3Qgcm91dGVyID0gZnMucmVhZEZpbGVTeW5jKHBhdGguam9pbihST09ULCAnc3JjL3NlcnZlci83NS1hcGktcG9zdC5qcycpLCAndXRmOCcpOwogIGNvbnN0IGRpc3BhdGNoZWQgPSBuZXcgU2V0KFsuLi5yb3V0ZXIubWF0Y2hBbGwoL2lmIFwoYlwuYWN0aW9uID09PSAnKFthLXowLTlfXSspJ1wpIHJldHVybiBhY3RfL2cpXS5tYXAobSA9PiBtWzFdKSk7CiAgY29uc3QgZmlsZXMgPSBmcy5yZWFkZGlyU3luYyhwYXRoLmpvaW4oUk9PVCwgJ3NyYy9zZXJ2ZXIvYWN0aW9ucycpKS5maWx0ZXIoZiA9PiBmLmVuZHNXaXRoKCcuanMnKSkubWFwKGYgPT4gZi5yZXBsYWNlKC9cLmpzJC8sICcnKSk7CiAgYXNzZXJ0LmRlZXBFcXVhbChbLi4uZmlsZXNdLnNvcnQoKSwgWy4uLmRpc3BhdGNoZWRdLnNvcnQoKSwgJ3NyYy9zZXJ2ZXIvYWN0aW9ucyBtdXN0IG1hdGNoIHRoZSByb3V0ZXIgZGlzcGF0Y2ggdGFibGUnKTsKfSk7Cg==
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { loadApp, post, body, ROOT } from '../helpers/gas.mjs';
+
+const app = loadApp();
+
+test('an unknown action is refused without touching anything', () => {
+  app.__reset();
+  assert.deepEqual(body(post(app, { action: 'not-a-real-action' })), { ok: false, error: 'auth' });
+  const { token } = app.issueToken_('');
+  assert.deepEqual(body(post(app, { action: 'not-a-real-action', token })), { ok: false, error: 'action' });
+});
+
+test('public actions answer without a token', () => {
+  app.__reset();
+  const pub = body(post(app, { action: 'pubset' }));
+  assert.equal(pub.ok, true);
+  assert.equal(typeof pub.guest, 'boolean');
+});
+
+test('a write action without a token is refused', () => {
+  app.__reset();
+  assert.deepEqual(body(post(app, { action: 'save', items: [] })), { ok: false, error: 'auth' });
+});
+
+test('a malformed body is refused', () => {
+  app.__reset();
+  assert.deepEqual(body(app.doPost({ postData: { contents: '{not json', length: 8 }, parameter: {} })), { ok: false, error: 'json' });
+  assert.deepEqual(body(app.doPost({ postData: { contents: '[]', length: 2 }, parameter: {} })), { ok: false, error: 'action' });
+});
+
+test('every action file is dispatched and every dispatch has a file', () => {
+  const router = fs.readFileSync(path.join(ROOT, 'src/server/75-api-post.js'), 'utf8');
+  const dispatched = new Set([...router.matchAll(/if \(b\.action === '([a-z0-9_]+)'\) return act_/g)].map(m => m[1]));
+  const files = fs.readdirSync(path.join(ROOT, 'src/server/actions')).filter(f => f.endsWith('.js')).map(f => f.replace(/\.js$/, ''));
+  assert.deepEqual([...files].sort(), [...dispatched].sort(), 'src/server/actions must match the router dispatch table');
+});

@@ -1,1 +1,10 @@
-LyoqCiAqIEFjdGlvbiBgYXVkY2xlYXJgLgogKiBSb3V0ZXI6IHNyYy9zZXJ2ZXIvNzUtYXBpLXBvc3QuanMgKGRpc3BhdGNoIHRhYmxlKS4KICovCmZ1bmN0aW9uIGFjdF9hdWRjbGVhcihiLCBzYywgaW5mbykgewp2YXIgYWMyID0gZ2V0SnNvbl8oJ0FVRCcsIHt9KTsKICAgICAgc2V0SnNvbl8oJ0FVRCcsIHt9KTsKICAgICAgaWYgKGFjMiAmJiBhYzIuZmlkKSB7IHRyeSB7IERyaXZlLkZpbGVzLnVwZGF0ZSh7dHJhc2hlZDogdHJ1ZX0sIGFjMi5maWQpOyB9IGNhdGNoIChlOSkge30gfQogICAgICByZXR1cm4ganNvbl8oe29rOiB0cnVlfSk7Cn0K
+/**
+ * Action `audclear`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_audclear(b, sc, info) {
+var ac2 = getJson_('AUD', {});
+      setJson_('AUD', {});
+      if (ac2 && ac2.fid) { try { Drive.Files.update({trashed: true}, ac2.fid); } catch (e9) {} }
+      return json_({ok: true});
+}

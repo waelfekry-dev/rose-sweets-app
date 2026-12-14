@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL3NvYy1hZGQnLCBmdW5jdGlvbiAoKSB7CgpmdW5jdGlvbiBzb2NBZGQoKXtpZihTT0NMLmxlbmd0aD49MTIpcmV0dXJuO1NPQ0wucHVzaCh7cDonZmFjZWJvb2snLHU6Jyd9KTtzb2NEcmF3MigpfQpyZXR1cm4gW3NvY0FkZF07Cn0pOwo=
+RoseApp.module('admin/soc-add', function () {
+
+function socAdd(){if(SOCL.length>=12)return;SOCL.push({p:'facebook',u:''});socDraw2()}
+return [socAdd];
+});

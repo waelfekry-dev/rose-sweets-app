@@ -1,1 +1,99 @@
-LyoqCiAqIFBhaXJpbmcgY29kZXMsIGRldmljZXMsIHRva2VucywgbG95YWx0eSBhbmQgc3Vic2NyaXB0aW9ucy4KICogR2VuZXJhdGVkIGZyb20gdGhlIHNpbmdsZS1maWxlIEFwcHMgU2NyaXB0IHNvdXJjZTsgZWFjaCBmaWxlIGlzIGEgc2xpY2Ugb2YgdGhlIHNhbWUgcHJvamVjdC4KICovCgoKLyoqIFJ1biBmcm9tIHRoZSBlZGl0b3IgKG93bmVyIHNpZ25lZCBpbiB0byBHb29nbGUpLiBSZXR1cm5zIGEgb25lLXRpbWUgY29kZSB2YWxpZCAxMCBtaW51dGVzLiAqLwpmdW5jdGlvbiBjcmVhdGVQYWlyaW5nQ29kZSgpIHsKICB2YXIgY29kZSA9ICcnOwogIHZhciB1ID0gVXRpbGl0aWVzLmdldFV1aWQoKS5yZXBsYWNlKC8tL2csICcnKSArIFV0aWxpdGllcy5nZXRVdWlkKCkucmVwbGFjZSgvLS9nLCAnJyk7CiAgZm9yICh2YXIgaSA9IDA7IGkgPCA4OyBpKyspIGNvZGUgKz0gQUxQSEFCRVQuY2hhckF0KHBhcnNlSW50KHUuc3Vic3RyKGkgKiAyLCAyKSwgMTYpICUgQUxQSEFCRVQubGVuZ3RoKTsKICBzZXRKc29uXygnUEFJUicsIHtoOiBoYXNoXyhjb2RlKSwgZXhwOiBub3dfKCkgKyBDT0RFX01JTlVURVMgKiA2MDAwMCwgdHJpZXM6IDB9KTsKICBMb2dnZXIubG9nKCdQYWlyaW5nIGNvZGUgKDEwIG1pbnV0ZXMsIHNpbmdsZSB1c2UpOiAnICsgY29kZSk7CiAgcmV0dXJuIGNvZGU7Cn0KCmZ1bmN0aW9uIGxraF8oaykgeyByZXR1cm4gaGFzaF8oJ0xLJyArIFN0cmluZyhrKSkuc2xpY2UoMCwgOCk7IH0KCmZ1bmN0aW9uIGxveUNmZ18oKSB7CiAgdmFyIGMgPSBnZXRKc29uXygnTE9ZJywge30pOwogIHJldHVybiB7b246IGMub24gPT09IHRydWUsIHBwbzogTWF0aC5tYXgoMCwgTWF0aC5taW4oMTAwMCwgTWF0aC5mbG9vcihOdW1iZXIoYy5wcG8pKSB8fCAwKSksIHJ4OiBNYXRoLm1heCgwLCBNYXRoLm1pbigxMDAwMDAsIE1hdGguZmxvb3IoTnVtYmVyKGMucngpKSB8fCAwKSksIHJ5OiBNYXRoLm1heCgwLCBNYXRoLm1pbigxMDAwMDAsIE1hdGguZmxvb3IoTnVtYmVyKGMucnkpKSB8fCAwKSl9Owp9CgpmdW5jdGlvbiBsb3lLZXlfKHBob25lKSB7IHJldHVybiBoYXNoXygnTFAnICsgcGhvbmUpLnNsaWNlKDAsIDgpOyB9CgpmdW5jdGlvbiBsb3lHZXRfKHBob25lKSB7IHZhciBtID0gZ2V0SnNvbl8oJ0xQVCcsIHt9KSwgZSA9IG1bbG95S2V5XyhwaG9uZSldOyByZXR1cm4gZSAmJiB0eXBlb2YgZSA9PT0gJ29iamVjdCcgPyBlIDoge3A6IDAsIGg6ICcnfTsgfQoKZnVuY3Rpb24gbG95UHV0XyhwaG9uZSwgZSkgewogIHZhciBtID0gZ2V0SnNvbl8oJ0xQVCcsIHt9KSwgayA9IGxveUtleV8ocGhvbmUpOwogIGlmICghKGsgaW4gbSkpIHsgdmFyIGtzID0gT2JqZWN0LmtleXMobSk7IHdoaWxlIChrcy5sZW5ndGggPj0gMTIwKSB7IGRlbGV0ZSBtW2tzLnNoaWZ0KCldOyB9IH0KICBtW2tdID0gZTsgc2V0SnNvbl8oJ0xQVCcsIG0pOwp9CgpmdW5jdGlvbiBsb3lBZGRfKHBob25lLCBuKSB7IHZhciBlID0gbG95R2V0XyhwaG9uZSk7IGUucCA9IE1hdGgubWF4KDAsIChOdW1iZXIoZS5wKSB8fCAwKSArIG4pOyBsb3lQdXRfKHBob25lLCBlKTsgfQoKZnVuY3Rpb24gbG95RWFybl8oeCkgewogIHRyeSB7CiAgICB2YXIgYyA9IGxveUNmZ18oKTsKICAgIGlmICghYy5vbiB8fCAhYy5wcG8gfHwgeC5wZSB8fCB0eXBlb2YgeC5jeCA9PT0gJ251bWJlcicgfHwgIXgucGhvbmUpIHJldHVybjsKICAgIHZhciBlID0gbG95R2V0Xyh4LnBob25lKTsgZS5wID0gKE51bWJlcihlLnApIHx8IDApICsgYy5wcG87IGlmICghZS5oICYmIHgubGspIGUuaCA9IHgubGs7CiAgICBsb3lQdXRfKHgucGhvbmUsIGUpOyB4LnBlID0gMTsKICB9IGNhdGNoIChlMCkge30KfQoKZnVuY3Rpb24gc3ViRGV2T2tfKHBob25lLCBsaykgewogIHZhciBsID0gZ2V0SnNvbl8oJ1NVQlMnLCBbXSksIG4gPSBub3dfKCksIHMgPSBudWxsLCBpOwogIGZvciAoaSA9IDA7IGkgPCBsLmxlbmd0aDsgaSsrKSBpZiAobFtpXS5wID09PSBwaG9uZSAmJiBsW2ldLmV4cCA+IG4pIHMgPSBsW2ldOwogIGlmICghcykgcmV0dXJuIGZhbHNlOwogIGlmICghbGspIHJldHVybiBmYWxzZTsKICBpZiAoIXMuaCkgeyBzLmggPSBsazsgc2V0SnNvbl8oJ1NVQlMnLCBsKTsgcmV0dXJuIHRydWU7IH0KICByZXR1cm4gcy5oID09PSBsazsKfQoKZnVuY3Rpb24gc3ViQWN0aXZlXyhwaG9uZSkgewogIHZhciBsID0gZ2V0SnNvbl8oJ1NVQlMnLCBbXSksIG4gPSBub3dfKCk7CiAgZm9yICh2YXIgaSA9IDA7IGkgPCBsLmxlbmd0aDsgaSsrKSBpZiAobFtpXS5wID09PSBwaG9uZSAmJiBsW2ldLmV4cCA+IG4pIHJldHVybiBsW2ldOwogIHJldHVybiBudWxsOwp9Cgp2YXIgRFRfREFZUyA9IDE4MCwgRFRfTUFYID0gNTsKCmZ1bmN0aW9uIGR0T2tfKHQpIHsKICBpZiAodHlwZW9mIHQgIT09ICdzdHJpbmcnIHx8IHQubGVuZ3RoIDwgNDAgfHwgdC5sZW5ndGggPiAxMDApIHJldHVybiBmYWxzZTsKICB2YXIgaCA9IGhhc2hfKHQpLCBuID0gbm93XygpLCBsID0gZ2V0SnNvbl8oJ0RUUicsIFtdKTsKICBmb3IgKHZhciBpID0gMDsgaSA8IGwubGVuZ3RoOyBpKyspIGlmIChsW2ldLmggPT09IGggJiYgbFtpXS5leHAgPiBuKSByZXR1cm4gdHJ1ZTsKICByZXR1cm4gZmFsc2U7Cn0KCmZ1bmN0aW9uIGR0TmV3XygpIHsKICB2YXIgdCA9IChVdGlsaXRpZXMuZ2V0VXVpZCgpICsgVXRpbGl0aWVzLmdldFV1aWQoKSkucmVwbGFjZSgvLS9nLCAnJyksIG4gPSBub3dfKCk7CiAgdmFyIGwgPSBnZXRKc29uXygnRFRSJywgW10pLmZpbHRlcihmdW5jdGlvbiAoeCkgeyByZXR1cm4geC5leHAgPiBuOyB9KTsKICBsLnB1c2goe2g6IGhhc2hfKHQpLCBleHA6IG4gKyBEVF9EQVlTICogODY0MDAwMDB9KTsKICB3aGlsZSAobC5sZW5ndGggPiBEVF9NQVgpIGwuc2hpZnQoKTsKICBzZXRKc29uXygnRFRSJywgbCk7CiAgcmV0dXJuIHQ7Cn0KCmZ1bmN0aW9uIGF1ZFN0b3JlXyhhYnl0ZXMpIHsKICBpZiAoIWFieXRlcyB8fCBhYnl0ZXMubGVuZ3RoIDwgMTAwMCB8fCBhYnl0ZXMubGVuZ3RoID4gMjIwMDAwMCkgcmV0dXJuIHtvazogZmFsc2UsIGVycm9yOiAnc2l6ZSd9OwogIHZhciBhYiA9IGZ1bmN0aW9uIChpKSB7IHJldHVybiBhYnl0ZXNbaV0gJiAyNTU7IH0sIGFtID0gJyc7CiAgaWYgKChhYigwKSA9PT0gNzMgJiYgYWIoMSkgPT09IDY4ICYmIGFiKDIpID09PSA1MSkgfHwgKGFiKDApID09PSAyNTUgJiYgKGFiKDEpICYgMjI0KSA9PT0gMjI0KSkgYW0gPSAnYXVkaW8vbXBlZyc7CiAgZWxzZSBpZiAoYWIoNCkgPT09IDEwMiAmJiBhYig1KSA9PT0gMTE2ICYmIGFiKDYpID09PSAxMjEgJiYgYWIoNykgPT09IDExMikgYW0gPSAnYXVkaW8vbXA0JzsKICBlbHNlIGlmIChhYigwKSA9PT0gNzkgJiYgYWIoMSkgPT09IDEwMyAmJiBhYigyKSA9PT0gMTAzICYmIGFiKDMpID09PSA4MykgYW0gPSAnYXVkaW8vb2dnJzsKICBlbHNlIGlmIChhYigwKSA9PT0gODIgJiYgYWIoMSkgPT09IDczICYmIGFiKDIpID09PSA3MCAmJiBhYigzKSA9PT0gNzApIGFtID0gJ2F1ZGlvL3dhdic7CiAgaWYgKCFhbSkgcmV0dXJuIHtvazogZmFsc2UsIGVycm9yOiAndHlwZSd9OwogIHRyeSB7CiAgICB2YXIgYWZpZCA9IHByb3BzXygpLmdldFByb3BlcnR5KCdQUk9PRl9GT0xERVInKSwgYWZvayA9IGZhbHNlOwogICAgaWYgKGFmaWQpIHsgdHJ5IHsgRHJpdmUuRmlsZXMuZ2V0KGFmaWQpOyBhZm9rID0gdHJ1ZTsgfSBjYXRjaCAoZTYpIHt9IH0KICAgIGlmICghYWZvaykgeyB2YXIgYWZvID0gRHJpdmUuRmlsZXMuY3JlYXRlKHtuYW1lOiAnc3dlZXRzLXByb29mcycsIG1pbWVUeXBlOiAnYXBwbGljYXRpb24vdm5kLmdvb2dsZS1hcHBzLmZvbGRlcid9LCBudWxsKTsgYWZpZCA9IGFmby5pZDsgcHJvcHNfKCkuc2V0UHJvcGVydHkoJ1BST09GX0ZPTERFUicsIGFmaWQpOyB9CiAgICB2YXIgYW5tID0gJ2FwcC1hdWRpby0nICsgbm93XygpICsgKGFtID09PSAnYXVkaW8vbXBlZycgPyAnLm1wMycgOiBhbSA9PT0gJ2F1ZGlvL21wNCcgPyAnLm00YScgOiBhbSA9PT0gJ2F1ZGlvL29nZycgPyAnLm9nZycgOiAnLndhdicpOwogICAgdmFyIGFmaWxlID0gRHJpdmUuRmlsZXMuY3JlYXRlKHtuYW1lOiBhbm0sIG1pbWVUeXBlOiBhbSwgcGFyZW50czogW2FmaWRdfSwgVXRpbGl0aWVzLm5ld0Jsb2IoYWJ5dGVzLCBhbSwgYW5tKSk7CiAgICB2YXIgYW9sZCA9IGdldEpzb25fKCdBVUQnLCB7fSk7CiAgICBzZXRKc29uXygnQVVEJywge2ZpZDogYWZpbGUuaWQsIG06IGFtLCB2OiBub3dfKCl9KTsKICAgIGlmIChhb2xkICYmIGFvbGQuZmlkKSB7IHRyeSB7IERyaXZlLkZpbGVzLnVwZGF0ZSh7dHJhc2hlZDogdHJ1ZX0sIGFvbGQuZmlkKTsgfSBjYXRjaCAoZTcpIHt9IH0KICAgIHJldHVybiB7b2s6IHRydWUsIG06IGFtfTsKICB9IGNhdGNoIChlOCkgeyByZXR1cm4ge29rOiBmYWxzZSwgZXJyb3I6ICdzYXZlJ307IH0KfQoKZnVuY3Rpb24gcmV2b2tlQWxsKCkgeyBwcm9wc18oKS5kZWxldGVQcm9wZXJ0eSgnRFRSJyk7IHByb3BzXygpLmRlbGV0ZVByb3BlcnR5KCdUT0tFTlMnKTsgcHJvcHNfKCkuZGVsZXRlUHJvcGVydHkoJ1BBSVInKTsgfQo=
+/**
+ * Pairing codes, devices, tokens, loyalty and subscriptions.
+ * Generated from the single-file Apps Script source; each file is a slice of the same project.
+ */
+
+
+/** Run from the editor (owner signed in to Google). Returns a one-time code valid 10 minutes. */
+function createPairingCode() {
+  var code = '';
+  var u = Utilities.getUuid().replace(/-/g, '') + Utilities.getUuid().replace(/-/g, '');
+  for (var i = 0; i < 8; i++) code += ALPHABET.charAt(parseInt(u.substr(i * 2, 2), 16) % ALPHABET.length);
+  setJson_('PAIR', {h: hash_(code), exp: now_() + CODE_MINUTES * 60000, tries: 0});
+  Logger.log('Pairing code (10 minutes, single use): ' + code);
+  return code;
+}
+
+function lkh_(k) { return hash_('LK' + String(k)).slice(0, 8); }
+
+function loyCfg_() {
+  var c = getJson_('LOY', {});
+  return {on: c.on === true, ppo: Math.max(0, Math.min(1000, Math.floor(Number(c.ppo)) || 0)), rx: Math.max(0, Math.min(100000, Math.floor(Number(c.rx)) || 0)), ry: Math.max(0, Math.min(100000, Math.floor(Number(c.ry)) || 0))};
+}
+
+function loyKey_(phone) { return hash_('LP' + phone).slice(0, 8); }
+
+function loyGet_(phone) { var m = getJson_('LPT', {}), e = m[loyKey_(phone)]; return e && typeof e === 'object' ? e : {p: 0, h: ''}; }
+
+function loyPut_(phone, e) {
+  var m = getJson_('LPT', {}), k = loyKey_(phone);
+  if (!(k in m)) { var ks = Object.keys(m); while (ks.length >= 120) { delete m[ks.shift()]; } }
+  m[k] = e; setJson_('LPT', m);
+}
+
+function loyAdd_(phone, n) { var e = loyGet_(phone); e.p = Math.max(0, (Number(e.p) || 0) + n); loyPut_(phone, e); }
+
+function loyEarn_(x) {
+  try {
+    var c = loyCfg_();
+    if (!c.on || !c.ppo || x.pe || typeof x.cx === 'number' || !x.phone) return;
+    var e = loyGet_(x.phone); e.p = (Number(e.p) || 0) + c.ppo; if (!e.h && x.lk) e.h = x.lk;
+    loyPut_(x.phone, e); x.pe = 1;
+  } catch (e0) {}
+}
+
+function subDevOk_(phone, lk) {
+  var l = getJson_('SUBS', []), n = now_(), s = null, i;
+  for (i = 0; i < l.length; i++) if (l[i].p === phone && l[i].exp > n) s = l[i];
+  if (!s) return false;
+  if (!lk) return false;
+  if (!s.h) { s.h = lk; setJson_('SUBS', l); return true; }
+  return s.h === lk;
+}
+
+function subActive_(phone) {
+  var l = getJson_('SUBS', []), n = now_();
+  for (var i = 0; i < l.length; i++) if (l[i].p === phone && l[i].exp > n) return l[i];
+  return null;
+}
+
+var DT_DAYS = 180, DT_MAX = 5;
+
+function dtOk_(t) {
+  if (typeof t !== 'string' || t.length < 40 || t.length > 100) return false;
+  var h = hash_(t), n = now_(), l = getJson_('DTR', []);
+  for (var i = 0; i < l.length; i++) if (l[i].h === h && l[i].exp > n) return true;
+  return false;
+}
+
+function dtNew_() {
+  var t = (Utilities.getUuid() + Utilities.getUuid()).replace(/-/g, ''), n = now_();
+  var l = getJson_('DTR', []).filter(function (x) { return x.exp > n; });
+  l.push({h: hash_(t), exp: n + DT_DAYS * 86400000});
+  while (l.length > DT_MAX) l.shift();
+  setJson_('DTR', l);
+  return t;
+}
+
+function audStore_(abytes) {
+  if (!abytes || abytes.length < 1000 || abytes.length > 2200000) return {ok: false, error: 'size'};
+  var ab = function (i) { return abytes[i] & 255; }, am = '';
+  if ((ab(0) === 73 && ab(1) === 68 && ab(2) === 51) || (ab(0) === 255 && (ab(1) & 224) === 224)) am = 'audio/mpeg';
+  else if (ab(4) === 102 && ab(5) === 116 && ab(6) === 121 && ab(7) === 112) am = 'audio/mp4';
+  else if (ab(0) === 79 && ab(1) === 103 && ab(2) === 103 && ab(3) === 83) am = 'audio/ogg';
+  else if (ab(0) === 82 && ab(1) === 73 && ab(2) === 70 && ab(3) === 70) am = 'audio/wav';
+  if (!am) return {ok: false, error: 'type'};
+  try {
+    var afid = props_().getProperty('PROOF_FOLDER'), afok = false;
+    if (afid) { try { Drive.Files.get(afid); afok = true; } catch (e6) {} }
+    if (!afok) { var afo = Drive.Files.create({name: 'sweets-proofs', mimeType: 'application/vnd.google-apps.folder'}, null); afid = afo.id; props_().setProperty('PROOF_FOLDER', afid); }
+    var anm = 'app-audio-' + now_() + (am === 'audio/mpeg' ? '.mp3' : am === 'audio/mp4' ? '.m4a' : am === 'audio/ogg' ? '.ogg' : '.wav');
+    var afile = Drive.Files.create({name: anm, mimeType: am, parents: [afid]}, Utilities.newBlob(abytes, am, anm));
+    var aold = getJson_('AUD', {});
+    setJson_('AUD', {fid: afile.id, m: am, v: now_()});
+    if (aold && aold.fid) { try { Drive.Files.update({trashed: true}, aold.fid); } catch (e7) {} }
+    return {ok: true, m: am};
+  } catch (e8) { return {ok: false, error: 'save'}; }
+}
+
+function revokeAll() { props_().deleteProperty('DTR'); props_().deleteProperty('TOKENS'); props_().deleteProperty('PAIR'); }

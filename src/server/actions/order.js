@@ -1,1 +1,7 @@
-LyoqCiAqIEFjdGlvbiBgb3JkZXJgLgogKiBSb3V0ZXI6IHNyYy9zZXJ2ZXIvNzUtYXBpLXBvc3QuanMgKGRpc3BhdGNoIHRhYmxlKS4KICovCmZ1bmN0aW9uIGFjdF9vcmRlcihiLCBzYywgaW5mbykgewppZiAoIXRva2VuSW5mb18oU3RyaW5nKGIudG9rZW4gfHwgYi50b2sgfHwgJycpKSAmJiAhYXBwR3Vlc3RPbl8oKSkgcmV0dXJuIGpzb25fKHtvazogZmFsc2UsIGVycm9yOiAnbG9naW4nfSk7IHZhciBwcjAgPSBwbGFjZU9yZGVyXyhiKTsgaWYgKHByMCAmJiBwcjAub2sgJiYgIXByMC5kdXApIHsgdHJ5IHsgcHVzaE5vdGlmeV8oZmFsc2UsIChiLnNyYyA9PT0gJ3dhJyA/ICfYt9mE2Kgg2KzYr9mK2K8g2YXZhiDYp9mE2YjYp9iq2LPYp9ioOiAnIDogJycpICsgKHByMC5wbSA9PT0gJ25vdycgPyAn2LfZhNioINis2K/ZitivOiDYqtit2YjZitmEINmF2LPYrNmE2Iwg2YHZiiDYp9mG2KrYuNin2LEg2KrYo9mD2YrYr9mDJyA6IHByMC5wbSA9PT0gJ2NvZCcgPyAn2LfZhNioINis2K/ZitivICjYudmG2K8g2KfZhNin2LPYqtmE2KfZhSknIDogJ9i32YTYqCDYrNiv2YrYrycpKTsgfSBjYXRjaCAoZTMpIHt9IH0gcmV0dXJuIGpzb25fKHByMCk7Cn0K
+/**
+ * Action `order`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_order(b, sc, info) {
+if (!tokenInfo_(String(b.token || b.tok || '')) && !appGuestOn_()) return json_({ok: false, error: 'login'}); var pr0 = placeOrder_(b); if (pr0 && pr0.ok && !pr0.dup) { try { pushNotify_(false, (b.src === 'wa' ? 'طلب جديد من الواتساب: ' : '') + (pr0.pm === 'now' ? 'طلب جديد: تحويل مسجل، في انتظار تأكيدك' : pr0.pm === 'cod' ? 'طلب جديد (عند الاستلام)' : 'طلب جديد')); } catch (e3) {} } return json_(pr0);
+}

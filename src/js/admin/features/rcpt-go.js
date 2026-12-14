@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL3JjcHQtZ28nLCBmdW5jdGlvbiAoKSB7CgpmdW5jdGlvbiByY3B0R28oaWQpe2NvbnN0IHN0PXNldHRHZXQoKTtpZihzdC5wcmV2PT09ZmFsc2Upe3JjcHRPcGVuKGlkKTtzZXRUaW1lb3V0KCgpPT57cmNQcmludCgpfSw0MDApfWVsc2UgcmNwdE9wZW4oaWQpfQpyZXR1cm4gW3JjcHRHb107Cn0pOwo=
+RoseApp.module('admin/rcpt-go', function () {
+
+function rcptGo(id){const st=settGet();if(st.prev===false){rcptOpen(id);setTimeout(()=>{rcPrint()},400)}else rcptOpen(id)}
+return [rcptGo];
+});

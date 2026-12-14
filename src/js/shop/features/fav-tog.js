@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvZmF2LXRvZycsIGZ1bmN0aW9uICgpIHsKCmZ1bmN0aW9uIGZhdlRvZyhpZCl7Y29uc3QgaT1GQVZTLmluZGV4T2YoaWQpO2lmKGk+PTApRkFWUy5zcGxpY2UoaSwxKTtlbHNlIEZBVlMucHVzaChpZCk7TFMuc2V0KCdzd2VldHNfZmF2JyxKU09OLnN0cmluZ2lmeShGQVZTKSk7bGlzdCgpO3JlbmRlckNhdExpc3QoKX0KcmV0dXJuIFtmYXZUb2ddOwp9KTsK
+RoseApp.module('shop/fav-tog', function () {
+
+function favTog(id){const i=FAVS.indexOf(id);if(i>=0)FAVS.splice(i,1);else FAVS.push(id);LS.set('sweets_fav',JSON.stringify(FAVS));list();renderCatList()}
+return [favTog];
+});

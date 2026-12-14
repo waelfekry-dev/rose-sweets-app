@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3Avc2VjLXBpY2snLCBmdW5jdGlvbiAoKSB7CgpmdW5jdGlvbiBzZWNQaWNrKGkpe2NhdE9wZW4oaSl9CnJldHVybiBbc2VjUGlja107Cn0pOwo=
+RoseApp.module('shop/sec-pick', function () {
+
+function secPick(i){catOpen(i)}
+return [secPick];
+});

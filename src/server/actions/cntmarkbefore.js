@@ -1,1 +1,7 @@
-LyoqCiAqIEFjdGlvbiBgY250bWFya2JlZm9yZWAuCiAqIFJvdXRlcjogc3JjL3NlcnZlci83NS1hcGktcG9zdC5qcyAoZGlzcGF0Y2ggdGFibGUpLgogKi8KZnVuY3Rpb24gYWN0X2NudG1hcmtiZWZvcmUoYiwgc2MsIGluZm8pIHsKaWYgKHNjICE9PSAnZnVsbCcpIHJldHVybiBqc29uXyh7IG9rOiBmYWxzZSwgZXJyb3I6ICdzY29wZScgfSk7IHJldHVybiBqc29uXyhjbnRNYXJrQmVmb3JlXyhiKSk7Cn0K
+/**
+ * Action `cntmarkbefore`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_cntmarkbefore(b, sc, info) {
+if (sc !== 'full') return json_({ ok: false, error: 'scope' }); return json_(cntMarkBefore_(b));
+}

@@ -1,1 +1,6 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2EtcmVkZWVtJywgZnVuY3Rpb24gKCkgewoKYXN5bmMgZnVuY3Rpb24gYVJlZGVlbSgpe2NvbnN0IGU9JCgncl9lbScpLnZhbHVlLnRyaW0oKTtjb25zdCByPWF3YWl0IGFwaVBvc3Qoe2FjdGlvbjonYWNjdHJlZGVlbScsZW1haWw6ZSxjb2RlOiQoJ3JfY29kZScpLnZhbHVlLnRyaW0oKSxwYXNzd29yZDokKCdyX3B3JykudmFsdWV9KTsKaWYociYmci5vayl7JCgncl9zMScpLnN0eWxlLmRpc3BsYXk9J25vbmUnOyQoJ3JfczInKS5zdHlsZS5kaXNwbGF5PSdibG9jayc7JCgncl9lcnInKS50ZXh0Q29udGVudD0nJ31lbHNlICQoJ3JfZXJyJykudGV4dENvbnRlbnQ9YWVycihyKX0KcmV0dXJuIFthUmVkZWVtXTsKfSk7Cg==
+RoseApp.module('admin/a-redeem', function () {
+
+async function aRedeem(){const e=$('r_em').value.trim();const r=await apiPost({action:'acctredeem',email:e,code:$('r_code').value.trim(),password:$('r_pw').value});
+if(r&&r.ok){$('r_s1').style.display='none';$('r_s2').style.display='block';$('r_err').textContent=''}else $('r_err').textContent=aerr(r)}
+return [aRedeem];
+});

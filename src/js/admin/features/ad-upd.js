@@ -1,1 +1,8 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2FkLXVwZCcsIGZ1bmN0aW9uICgpIHsKCmZ1bmN0aW9uIGFkVXBkKCl7QUQudD0kKCdhZF90Jyk/JCgnYWRfdCcpLnZhbHVlOkFELnQ7QUQuc3ViPSQoJ2FkX3N1YicpPyQoJ2FkX3N1YicpLnZhbHVlOkFELnN1YjtBRC5rPSQoJ2FkX2snKT8kKCdhZF9rJykudmFsdWU6QUQuaztBRC5wMT0oJCgnYWRfcDEnKSYmJCgnYWRfcDEnKS52YWx1ZSE9PScnKT9OdW1iZXIoJCgnYWRfcDEnKS52YWx1ZSk6bnVsbDtBRC5wMj0oJCgnYWRfcDInKSYmJCgnYWRfcDInKS52YWx1ZSE9PScnKT9OdW1iZXIoJCgnYWRfcDInKS52YWx1ZSk6bnVsbDt2YXIgcD0kKCdhZF9wdicpO2lmKCFwKXJldHVybjt2YXIgaXQ9YWRJdGVtKEFELml0ZW1JZCk7CmlmKCFBRC5pdGVtSWQmJiFTdHJpbmcoQUQudHx8JycpLnRyaW0oKSl7cC5pbm5lckhUTUw9JzxwIGNsYXNzPSJmaW5lIj7Yp9iu2KrYp9ixINi12YbZgSDYp9mE2KPZiNmEINi52LTYp9mGINiq2LTZiNmBINin2YTZhdi52KfZitmG2KkuPC9wPic7cmV0dXJufQp2YXIgaW09QUQuaW1nfHwoaXQmJml0LnBob3RvcyYmaXQucGhvdG9zWzBdKXx8Jyc7CnAuaW5uZXJIVE1MPSc8ZGl2IGNsYXNzPSJhZHAiPicrKGltPyc8aW1nIHNyYz0iJytlc2MoaW0pKyciIGFsdD0iIj4nOicnKSsnPGRpdiBjbGFzcz0iYWRwc2giPjwvZGl2PjxkaXYgY2xhc3M9ImFkcHR4Ij48Yj4nK2VzYyhBRC50fHwn2KfYs9mFINin2YTYtdmG2YEnKSsnPC9iPicrKEFELnN1Yj8nPHNtYWxsPicrZXNjKEFELnN1YikrJzwvc21hbGw+JzonJykrJzxzcGFuPtin2LfZhNio2YfYpyDYr9mE2YjZgtiq2Yo8L3NwYW4+PC9kaXY+PC9kaXY+J30KcmV0dXJuIFthZFVwZF07Cn0pOwo=
+RoseApp.module('admin/ad-upd', function () {
+
+function adUpd(){AD.t=$('ad_t')?$('ad_t').value:AD.t;AD.sub=$('ad_sub')?$('ad_sub').value:AD.sub;AD.k=$('ad_k')?$('ad_k').value:AD.k;AD.p1=($('ad_p1')&&$('ad_p1').value!=='')?Number($('ad_p1').value):null;AD.p2=($('ad_p2')&&$('ad_p2').value!=='')?Number($('ad_p2').value):null;var p=$('ad_pv');if(!p)return;var it=adItem(AD.itemId);
+if(!AD.itemId&&!String(AD.t||'').trim()){p.innerHTML='<p class="fine">اختار صنف الأول عشان تشوف المعاينة.</p>';return}
+var im=AD.img||(it&&it.photos&&it.photos[0])||'';
+p.innerHTML='<div class="adp">'+(im?'<img src="'+esc(im)+'" alt="">':'')+'<div class="adpsh"></div><div class="adptx"><b>'+esc(AD.t||'اسم الصنف')+'</b>'+(AD.sub?'<small>'+esc(AD.sub)+'</small>':'')+'<span>اطلبها دلوقتي</span></div></div>'}
+return [adUpd];
+});

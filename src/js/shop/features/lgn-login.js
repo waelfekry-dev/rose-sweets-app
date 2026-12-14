@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvbGduLWxvZ2luJywgZnVuY3Rpb24gKCkgewoKYXN5bmMgZnVuY3Rpb24gbGduTG9naW4oKXtjb25zdCBwdz0oJCgnbGdfcHcnKXx8e30pLnZhbHVlfHwnJztpZighcHcpe2xnbk1zZygnJyk7ZkVycignbGdfcHcnLCfYp9mD2KrYqCDZg9mE2YXYqSDYp9mE2LPYsScsJ256Jyk7cmV0dXJufWxnbk1zZygn2KjZitiq2K3ZgtmCLi4uJywnIzY2NicpO2NvbnN0IHI9YXdhaXQgYXBpUG9zdCh7YWN0aW9uOidjdXN0bG9naW4nLHBob25lOkxHLnBoLHBhc3N3b3JkOnB3fSk7aWYoIXJ8fCFyLm9rKXtsZ25Nc2cobGduRXJyKHIpKTtyZXR1cm59aWYoci5mcCl7TEcudG1wPXB3O2xnblNob3coJ211c3RjaHB3Jyk7cmV0dXJufWxnbkRvbmUoci50b2tlbixMRy5waCl9CnJldHVybiBbbGduTG9naW5dOwp9KTsK
+RoseApp.module('shop/lgn-login', function () {
+
+async function lgnLogin(){const pw=($('lg_pw')||{}).value||'';if(!pw){lgnMsg('');fErr('lg_pw','اكتب كلمة السر','nz');return}lgnMsg('بيتحقق...','#666');const r=await apiPost({action:'custlogin',phone:LG.ph,password:pw});if(!r||!r.ok){lgnMsg(lgnErr(r));return}if(r.fp){LG.tmp=pw;lgnShow('mustchpw');return}lgnDone(r.token,LG.ph)}
+return [lgnLogin];
+});

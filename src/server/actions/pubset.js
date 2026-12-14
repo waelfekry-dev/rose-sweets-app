@@ -1,1 +1,7 @@
-LyoqCiAqIEFjdGlvbiBgcHVic2V0YC4KICogUm91dGVyOiBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzIChkaXNwYXRjaCB0YWJsZSkuCiAqLwpmdW5jdGlvbiBhY3RfcHVic2V0KGIsIHNjLCBpbmZvKSB7CnJldHVybiBqc29uXyh7b2s6IHRydWUsIGd1ZXN0OiBhcHBHdWVzdE9uXygpLCB1bnRpbDogQVBQX0dVRVNUX1VOVElMX30pOwp9Cg==
+/**
+ * Action `pubset`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_pubset(b, sc, info) {
+return json_({ok: true, guest: appGuestOn_(), until: APP_GUEST_UNTIL_});
+}

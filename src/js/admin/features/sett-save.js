@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL3NldHQtc2F2ZScsIGZ1bmN0aW9uICgpIHsKCmZ1bmN0aW9uIHNldHRTYXZlKCl7TFMuc2V0KCdzd2VldHNfc2V0dCcsSlNPTi5zdHJpbmdpZnkoe3NvdW5kOiQoJ3N0X3NvdW5kJykuY2hlY2tlZCxwcmludDokKCdzdF9wcmludCcpLmNoZWNrZWQscHJldjokKCdzdF9wcmV2JykuY2hlY2tlZH0pKX0KcmV0dXJuIFtzZXR0U2F2ZV07Cn0pOwo=
+RoseApp.module('admin/sett-save', function () {
+
+function settSave(){LS.set('sweets_sett',JSON.stringify({sound:$('st_sound').checked,print:$('st_print').checked,prev:$('st_prev').checked}))}
+return [settSave];
+});

@@ -1,1 +1,23 @@
-LyoqCiAqIEFjdGlvbiBgc2hvcHNldHVwYC4KICogUm91dGVyOiBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzIChkaXNwYXRjaCB0YWJsZSkuCiAqLwpmdW5jdGlvbiBhY3Rfc2hvcHNldHVwKGIsIHNjLCBpbmZvKSB7CmlmIChnZXRKc29uXygnU0hPUFNFVFVQJywgbnVsbCkpIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ2RvbmUnfSk7CiAgICAgIHZhciBlbTAgPSBub3JtRW1haWxfKGIuZW1haWwpOwogICAgICBpZiAoIWVtMCkgcmV0dXJuIGpzb25fKHtvazogZmFsc2UsIGVycm9yOiAnZW1haWwnfSk7CiAgICAgIHZhciBwczAgPSBTdHJpbmcoYi5wYXNzd29yZCB8fCAnJykubm9ybWFsaXplKCdORktDJyk7CiAgICAgIGlmIChBcnJheS5mcm9tKHBzMCkubGVuZ3RoIDwgMTIgfHwgQXJyYXkuZnJvbShwczApLmxlbmd0aCA+IDIwMCB8fCAvXiguKVwxKiQvdS50ZXN0KHBzMCkgfHwgV0VBS18uaW5kZXhPZihwczAudG9Mb3dlckNhc2UoKSkgPj0gMCB8fCBwczAudG9Mb3dlckNhc2UoKSA9PT0gZW0wIHx8IHBzMC50b0xvd2VyQ2FzZSgpID09PSBlbTAuc3BsaXQoJ0AnKVswXSkgcmV0dXJuIGpzb25fKHtvazogZmFsc2UsIGVycm9yOiAnd2Vhayd9KTsKICAgICAgdmFyIHNuMCA9IFN0cmluZyhiLm5hbWUgfHwgJycpLnRyaW0oKS5zbGljZSgwLCA2MCk7CiAgICAgIGlmICghc24wKSByZXR1cm4ganNvbl8oe29rOiBmYWxzZSwgZXJyb3I6ICduYW1lJ30pOwogICAgICB2YXIgc3cwID0gU3RyaW5nKGIud2hhdHNhcHAgfHwgJycpLnJlcGxhY2UoL1tcc1wtKCldL2csICcnKTsKICAgICAgaWYgKHN3MCAmJiAhL15cKz9cZHs4LDE1fSQvLnRlc3Qoc3cwKSkgcmV0dXJuIGpzb25fKHtvazogZmFsc2UsIGVycm9yOiAnd2hhdHNhcHAnfSk7CiAgICAgIHZhciBwdjAgPSBTdHJpbmcoYi52ZiB8fCAnJykucmVwbGFjZSgvW1xzXC0oKV0vZywgJycpOwogICAgICBpZiAocHYwICYmICEvXlwrP1xkezgsMTV9JC8udGVzdChwdjApKSByZXR1cm4ganNvbl8oe29rOiBmYWxzZSwgZXJyb3I6ICd2Zid9KTsKICAgICAgdmFyIHBsMCA9IFN0cmluZyhiLmxpbmsgfHwgJycpLnRyaW0oKS5zbGljZSgwLCAyMDApOwogICAgICBpZiAocGwwICYmICEvXmh0dHBzOlwvXC8vaS50ZXN0KHBsMCkpIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ2xpbmsnfSk7CiAgICAgIHZhciBzYzAgPSBtYWlsQ29kZV8oKTsKICAgICAgaWYgKCFzZW5kQ29kZV8oc24wLCBlbTAsICd2Jywgc2MwKSkgcmV0dXJuIGpzb25fKHtvazogZmFsc2UsIGVycm9yOiBNQUlMV0hZIHx8ICdtYWlsJ30pOwogICAgICBzZXRKc29uXygnU0VUVVBQRU5EJywge2VtYWlsOiBlbTAsIHB3OiBtYWtlVmVyaWZpZXJfKHBzMCksIG5hbWU6IHNuMCwgd2hhdHNhcHA6IHN3MCwgdmY6IHB2MCwgbGluazogcGwwLCBwbm93OiBiLnBub3cgIT09IGZhbHNlLCBwY29kOiBiLnBjb2QgIT09IGZhbHNlLCBjdjogbmV3Q2RfKCd2Jywgc2MwLCBlbTApfSk7CiAgICAgIHJldHVybiBqc29uXyh7b2s6IHRydWUsIHBlbmRpbmc6IHRydWV9KTsKfQo=
+/**
+ * Action `shopsetup`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_shopsetup(b, sc, info) {
+if (getJson_('SHOPSETUP', null)) return json_({ok: false, error: 'done'});
+      var em0 = normEmail_(b.email);
+      if (!em0) return json_({ok: false, error: 'email'});
+      var ps0 = String(b.password || '').normalize('NFKC');
+      if (Array.from(ps0).length < 12 || Array.from(ps0).length > 200 || /^(.)\1*$/u.test(ps0) || WEAK_.indexOf(ps0.toLowerCase()) >= 0 || ps0.toLowerCase() === em0 || ps0.toLowerCase() === em0.split('@')[0]) return json_({ok: false, error: 'weak'});
+      var sn0 = String(b.name || '').trim().slice(0, 60);
+      if (!sn0) return json_({ok: false, error: 'name'});
+      var sw0 = String(b.whatsapp || '').replace(/[\s\-()]/g, '');
+      if (sw0 && !/^\+?\d{8,15}$/.test(sw0)) return json_({ok: false, error: 'whatsapp'});
+      var pv0 = String(b.vf || '').replace(/[\s\-()]/g, '');
+      if (pv0 && !/^\+?\d{8,15}$/.test(pv0)) return json_({ok: false, error: 'vf'});
+      var pl0 = String(b.link || '').trim().slice(0, 200);
+      if (pl0 && !/^https:\/\//i.test(pl0)) return json_({ok: false, error: 'link'});
+      var sc0 = mailCode_();
+      if (!sendCode_(sn0, em0, 'v', sc0)) return json_({ok: false, error: MAILWHY || 'mail'});
+      setJson_('SETUPPEND', {email: em0, pw: makeVerifier_(ps0), name: sn0, whatsapp: sw0, vf: pv0, link: pl0, pnow: b.pnow !== false, pcod: b.pcod !== false, cv: newCd_('v', sc0, em0)});
+      return json_({ok: true, pending: true});
+}

@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL3VuYXYtb3BlbicsIGZ1bmN0aW9uICgpIHsKCmZ1bmN0aW9uIHVuYXZPcGVuKCl7dHJ5e3BhZ2UoJ3VuYXYnKX1jYXRjaChlKXt9dW5hdlJlbmRlcigpfQpyZXR1cm4gW3VuYXZPcGVuXTsKfSk7Cg==
+RoseApp.module('admin/unav-open', function () {
+
+function unavOpen(){try{page('unav')}catch(e){}unavRender()}
+return [unavOpen];
+});

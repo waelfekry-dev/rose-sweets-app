@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2ZwLXRhcCcsIGZ1bmN0aW9uICgpIHsKCmZ1bmN0aW9uIGZwVGFwKCl7Y29uc3Qgc3Q9YmlvU3RhdGUoKSxlPSQoJ3BpbmVycicpO2lmKHN0PT09J29uJyl7YmlvTG9naW4oKTtyZXR1cm59ZS5zdHlsZS5jb2xvcj0nI2EwMCc7ZS50ZXh0Q29udGVudD1zdD09PSdub25lJz8n2KfZhNmF2YjYqNin2YrZhCDYr9mHINmF2YHZitmH2YjYtCDZiNi0INij2Ygg2KjYtdmF2Kkg2YXYqtiz2KzZhNipLiDYs9is2ZHZhNmH2Kcg2YXZhiDYpdi52K/Yp9iv2KfYqiDYp9mE2YXZiNio2KfZitmELic6J9in2K/YrtmEINmF2LHYqSDZiNin2K3Yr9ipINio2YPZhNmF2Kkg2KfZhNiz2LEg2YjZg9mI2K8g2KfZhNil2YrZhdmK2YTYjCDZiNio2LnYr9mH2Kcg2YHYudmR2YQg2KfZhNmI2KzZhy/Yp9mE2KjYtdmF2Kkg2YXZhiDYp9mE2LXZgdit2Kkg2KfZhNmE2Yog2KjYqtmB2KrYrS4nfQpyZXR1cm4gW2ZwVGFwXTsKfSk7Cg==
+RoseApp.module('admin/fp-tap', function () {
+
+function fpTap(){const st=bioState(),e=$('pinerr');if(st==='on'){bioLogin();return}e.style.color='#a00';e.textContent=st==='none'?'الموبايل ده مفيهوش وش أو بصمة متسجلة. سجّلها من إعدادات الموبايل.':'ادخل مرة واحدة بكلمة السر وكود الإيميل، وبعدها فعّل الوجه/البصمة من الصفحة اللي بتفتح.'}
+return [fpTap];
+});

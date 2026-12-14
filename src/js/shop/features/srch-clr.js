@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3Avc3JjaC1jbHInLCBmdW5jdGlvbiAoKSB7CgpmdW5jdGlvbiBzcmNoQ2xyKCl7Y29uc3QgZT0kKCdzcmNoaW4nKTtpZihlKWUudmFsdWU9Jyc7c3JjaCgnJyk7aWYoZSllLmZvY3VzKCl9CnJldHVybiBbc3JjaENscl07Cn0pOwo=
+RoseApp.module('shop/srch-clr', function () {
+
+function srchClr(){const e=$('srchin');if(e)e.value='';srch('');if(e)e.focus()}
+return [srchClr];
+});

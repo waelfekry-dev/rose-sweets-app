@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2N4LXN1Yi1kZWwnLCBmdW5jdGlvbiAoKSB7Cgphc3luYyBmdW5jdGlvbiBjeFN1YkRlbChwKXtpZighY29uZmlybSgn2KXZhNi62KfYoSDYp9i02KrYsdin2YMgJytwKyfYnycpKXJldHVybjtjb25zdCByPWF3YWl0IGFwaVBvc3Qoe2FjdGlvbjonc3ViZGVsJyx0b2tlbjp0b2soKSxwaG9uZTpwfSk7aWYociYmci5vayl7Q1hELnN1YnM9ci5zdWJzO2N4RHJhdygpfX0KcmV0dXJuIFtjeFN1YkRlbF07Cn0pOwo=
+RoseApp.module('admin/cx-sub-del', function () {
+
+async function cxSubDel(p){if(!confirm('إلغاء اشتراك '+p+'؟'))return;const r=await apiPost({action:'subdel',token:tok(),phone:p});if(r&&r.ok){CXD.subs=r.subs;cxDraw()}}
+return [cxSubDel];
+});

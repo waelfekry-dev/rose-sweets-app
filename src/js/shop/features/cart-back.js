@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvY2FydC1iYWNrJywgZnVuY3Rpb24gKCkgewoKZnVuY3Rpb24gY2FydEJhY2soKXtpZihjZWQpe2V4aXRFZGl0KCk7bWluZU9wZW4oKTtyZXR1cm59bmF2UmVzZXQoJ2hvbWUnKX0KcmV0dXJuIFtjYXJ0QmFja107Cn0pOwo=
+RoseApp.module('shop/cart-back', function () {
+
+function cartBack(){if(ced){exitEdit();mineOpen();return}navReset('home')}
+return [cartBack];
+});

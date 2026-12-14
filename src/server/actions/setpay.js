@@ -1,1 +1,14 @@
-LyoqCiAqIEFjdGlvbiBgc2V0cGF5YC4KICogUm91dGVyOiBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzIChkaXNwYXRjaCB0YWJsZSkuCiAqLwpmdW5jdGlvbiBhY3Rfc2V0cGF5KGIsIHNjLCBpbmZvKSB7CnZhciBwdiA9IFN0cmluZyhiLnZmIHx8ICcnKS5yZXBsYWNlKC9bXHNcLSgpXS9nLCAnJyk7CiAgICAgIGlmIChwdiAmJiAhL15cKz9cZHs4LDE1fSQvLnRlc3QocHYpKSByZXR1cm4ganNvbl8oe29rOiBmYWxzZSwgZXJyb3I6ICd2Zid9KTsKICAgICAgdmFyIHBsID0gU3RyaW5nKGIubGluayB8fCAnJykudHJpbSgpLnNsaWNlKDAsIDIwMCk7CiAgICAgIGlmIChwbCAmJiAhL15odHRwczpcL1wvL2kudGVzdChwbCkpIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ2xpbmsnfSk7CiAgICAgIHZhciBwcSA9IFN0cmluZyhiLnFyIHx8ICcnKTsKICAgICAgaWYgKHBxICYmICEvXmh0dHBzOlwvXC9kcml2ZVwuZ29vZ2xlXC5jb21cL3RodW1ibmFpbFw/aWQ9W1x3LV0rJnN6PXdcZCskLy50ZXN0KHBxKSkgcmV0dXJuIGpzb25fKHtvazogZmFsc2UsIGVycm9yOiAncXInfSk7CiAgICAgIHNldEpzb25fKCdQQVknLCB7dmY6IHB2LCBsaW5rOiBwbCwgcXI6IHBxLCBwbm93OiBiLnBub3cgIT09IGZhbHNlLCBwY29kOiBiLnBjb2QgIT09IGZhbHNlfSk7CiAgICAgIHJldHVybiBqc29uXyh7b2s6IHRydWV9KTsKfQo=
+/**
+ * Action `setpay`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_setpay(b, sc, info) {
+var pv = String(b.vf || '').replace(/[\s\-()]/g, '');
+      if (pv && !/^\+?\d{8,15}$/.test(pv)) return json_({ok: false, error: 'vf'});
+      var pl = String(b.link || '').trim().slice(0, 200);
+      if (pl && !/^https:\/\//i.test(pl)) return json_({ok: false, error: 'link'});
+      var pq = String(b.qr || '');
+      if (pq && !/^https:\/\/drive\.google\.com\/thumbnail\?id=[\w-]+&sz=w\d+$/.test(pq)) return json_({ok: false, error: 'qr'});
+      setJson_('PAY', {vf: pv, link: pl, qr: pq, pnow: b.pnow !== false, pcod: b.pcod !== false});
+      return json_({ok: true});
+}

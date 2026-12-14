@@ -1,1 +1,7 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL3VuYXYtc2F2ZScsIGZ1bmN0aW9uICgpIHsKCmFzeW5jIGZ1bmN0aW9uIHVuYXZTYXZlKCl7dmFyIGlkcz11bmF2VGlja2VkKCksbT0kKCd1bmF2bXNnJyksYj0kKCd1bmF2c2F2ZScpO2lmKCFpZHMubGVuZ3RoKXtpZihtKW0udGV4dENvbnRlbnQ9J9i52YTZkdmFINi52YTZiSDYtdmG2YEg2KfZhNij2YjZhC4nO3JldHVybn0KaWYoYiliLmRpc2FibGVkPXRydWU7aWYobSltLnRleHRDb250ZW50PSfYqNmK2KrYrdmB2LguLi4nO3ZhciBpdGVtcz1JVEVNUy5tYXAoZnVuY3Rpb24oaSl7aWYoaWRzLmluZGV4T2YoaS5pZCk+PTApe3ZhciBjPUpTT04ucGFyc2UoSlNPTi5zdHJpbmdpZnkoaSkpO2MuYXZhaWxhYmxlPXRydWU7cmV0dXJuIGN9cmV0dXJuIGl9KTsKdmFyIGVycj1hd2FpdCBwZXJzaXN0KGl0ZW1zKTtpZihiKWIuZGlzYWJsZWQ9ZmFsc2U7aWYoZXJyKXtpZihtKW0udGV4dENvbnRlbnQ9ZXJyO3JldHVybn1vd25SZW5kZXIoKTt0cnl7dW5hdlJlbmRlcigpfWNhdGNoKGUpe31pZihtKW0udGV4dENvbnRlbnQ9J9in2KrYuNio2Lc6ICcraWRzLmxlbmd0aCsnINi12YbZgSDYqNmC2Ykg2YXYqtin2K0g2YTZhNi32YTYqCDinJMnfQpyZXR1cm4gW3VuYXZTYXZlXTsKfSk7Cg==
+RoseApp.module('admin/unav-save', function () {
+
+async function unavSave(){var ids=unavTicked(),m=$('unavmsg'),b=$('unavsave');if(!ids.length){if(m)m.textContent='علّم على صنف الأول.';return}
+if(b)b.disabled=true;if(m)m.textContent='بيتحفظ...';var items=ITEMS.map(function(i){if(ids.indexOf(i.id)>=0){var c=JSON.parse(JSON.stringify(i));c.available=true;return c}return i});
+var err=await persist(items);if(b)b.disabled=false;if(err){if(m)m.textContent=err;return}ownRender();try{unavRender()}catch(e){}if(m)m.textContent='اتظبط: '+ids.length+' صنف بقى متاح للطلب ✓'}
+return [unavSave];
+});

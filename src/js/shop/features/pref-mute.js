@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvcHJlZi1tdXRlJywgZnVuY3Rpb24gKCkgewoKZnVuY3Rpb24gcHJlZk11dGUoKXt0cnl7dmFyIGI9JCgnbXVzYicpO2lmKGIpYi5jbGljaygpO3ZhciBtPSQoJ3ByZWZtJyk7aWYobSl7dmFyIG9uPXRydWU7dHJ5e29uPWxvY2FsU3RvcmFnZS5nZXRJdGVtKCdzd19tdXRlJyk9PT0nMSd9Y2F0Y2goZSl7fW0udGV4dENvbnRlbnQ9b24/J9mF2YPYqtmI2YUnOifYtNi62KfZhCd9fWNhdGNoKGUpe319CnJldHVybiBbcHJlZk11dGVdOwp9KTsK
+RoseApp.module('shop/pref-mute', function () {
+
+function prefMute(){try{var b=$('musb');if(b)b.click();var m=$('prefm');if(m){var on=true;try{on=localStorage.getItem('sw_mute')==='1'}catch(e){}m.textContent=on?'مكتوم':'شغال'}}catch(e){}}
+return [prefMute];
+});

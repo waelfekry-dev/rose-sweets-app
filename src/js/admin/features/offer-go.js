@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL29mZmVyLWdvJywgZnVuY3Rpb24gKCkgewoKYXN5bmMgZnVuY3Rpb24gb2ZmZXJHbygpe2F3YWl0IGJpb0VuYWJsZSgpO2NvbnN0IG89JCgnYmlvT2ZmZXInKTtpZihiaW9TdGF0ZSgpPT09J29uJyYmbylvLnJlbW92ZSgpfQpyZXR1cm4gW29mZmVyR29dOwp9KTsK
+RoseApp.module('admin/offer-go', function () {
+
+async function offerGo(){await bioEnable();const o=$('bioOffer');if(bioState()==='on'&&o)o.remove()}
+return [offerGo];
+});

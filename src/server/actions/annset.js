@@ -1,1 +1,9 @@
-LyoqCiAqIEFjdGlvbiBgYW5uc2V0YC4KICogUm91dGVyOiBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzIChkaXNwYXRjaCB0YWJsZSkuCiAqLwpmdW5jdGlvbiBhY3RfYW5uc2V0KGIsIHNjLCBpbmZvKSB7CnZhciBhdCA9IFN0cmluZyhiLnRleHQgfHwgJycpLnRyaW0oKS5zbGljZSgwLCAzMDApOwogICAgICBpZiAoYXQpIHNldEpzb25fKCdBTk4nLCB7dGV4dDogYXQsIHQ6IG5vd18oKX0pOyBlbHNlIHByb3BzXygpLmRlbGV0ZVByb3BlcnR5KCdBTk4nKTsgc2V0SnNvbl8oJ0FOTlMnLCBhdCA/IFthdF0gOiBbXSk7CiAgICAgIHJldHVybiBqc29uXyh7b2s6IHRydWV9KTsKfQo=
+/**
+ * Action `annset`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_annset(b, sc, info) {
+var at = String(b.text || '').trim().slice(0, 300);
+      if (at) setJson_('ANN', {text: at, t: now_()}); else props_().deleteProperty('ANN'); setJson_('ANNS', at ? [at] : []);
+      return json_({ok: true});
+}

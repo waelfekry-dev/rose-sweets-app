@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL3JtLXBoJywgZnVuY3Rpb24gKCkgewoKZnVuY3Rpb24gcm1QaChrKXtkcmFmdC5waG90b3Muc3BsaWNlKGssMSk7dGh1bWJzKCl9CnJldHVybiBbcm1QaF07Cn0pOwo=
+RoseApp.module('admin/rm-ph', function () {
+
+function rmPh(k){draft.photos.splice(k,1);thumbs()}
+return [rmPh];
+});

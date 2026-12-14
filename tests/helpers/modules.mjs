@@ -1,1 +1,83 @@
-LyoqIFN0YXRpYyBjaGVja3MgZm9yIG9uZSBwYWdlIG1vZHVsZTogc3RydWN0dXJlLCBpc29sYXRpb24gYW5kIHJlZ2lzdHJhdGlvbiBsaXN0LiAqLwppbXBvcnQgZnMgZnJvbSAnbm9kZTpmcyc7CmltcG9ydCB2bSBmcm9tICdub2RlOnZtJzsKaW1wb3J0IHBhdGggZnJvbSAnbm9kZTpwYXRoJzsKaW1wb3J0ICogYXMgYWNvcm4gZnJvbSAnYWNvcm4nOwppbXBvcnQgeyBST09UIH0gZnJvbSAnLi9nYXMubWpzJzsKCmV4cG9ydCBmdW5jdGlvbiBjaGVja01vZHVsZShyZWxGaWxlLCBtb2R1bGVJZCkgewogIGNvbnN0IHNyYyA9IGZzLnJlYWRGaWxlU3luYyhwYXRoLmpvaW4oUk9PVCwgcmVsRmlsZSksICd1dGY4Jyk7CiAgY29uc3QgYXN0ID0gYWNvcm4ucGFyc2Uoc3JjLCB7IGVjbWFWZXJzaW9uOiAyMDIyLCBzb3VyY2VUeXBlOiAnc2NyaXB0JyB9KTsKICBpZiAoYXN0LmJvZHkubGVuZ3RoICE9PSAxKSB0aHJvdyBuZXcgRXJyb3IoYCR7cmVsRmlsZX06IGV4cGVjdGVkIGV4YWN0bHkgb25lIHRvcC1sZXZlbCBzdGF0ZW1lbnQsIGZvdW5kICR7YXN0LmJvZHkubGVuZ3RofWApOwogIGNvbnN0IHN0bXQgPSBhc3QuYm9keVswXTsKICBpZiAoc3RtdC50eXBlICE9PSAnRXhwcmVzc2lvblN0YXRlbWVudCcgfHwgc3RtdC5leHByZXNzaW9uLnR5cGUgIT09ICdDYWxsRXhwcmVzc2lvbicpIHRocm93IG5ldyBFcnJvcihgJHtyZWxGaWxlfTogdG9wIGxldmVsIG11c3QgYmUgYSBSb3NlQXBwLm1vZHVsZSguLi4pIGNhbGxgKTsKICBjb25zdCBjYWxsID0gc3RtdC5leHByZXNzaW9uOwogIGlmIChjYWxsLmNhbGxlZS50eXBlICE9PSAnTWVtYmVyRXhwcmVzc2lvbicgfHwgY2FsbC5jYWxsZWUub2JqZWN0Lm5hbWUgIT09ICdSb3NlQXBwJyB8fCBjYWxsLmNhbGxlZS5wcm9wZXJ0eS5uYW1lICE9PSAnbW9kdWxlJykgdGhyb3cgbmV3IEVycm9yKGAke3JlbEZpbGV9OiB0b3AgbGV2ZWwgbXVzdCBjYWxsIFJvc2VBcHAubW9kdWxlYCk7CiAgaWYgKGNhbGwuYXJndW1lbnRzWzBdLnZhbHVlICE9PSBtb2R1bGVJZCkgdGhyb3cgbmV3IEVycm9yKGAke3JlbEZpbGV9OiBtb2R1bGUgaWQgaXMgJHtjYWxsLmFyZ3VtZW50c1swXS52YWx1ZX0sIGV4cGVjdGVkICR7bW9kdWxlSWR9YCk7CiAgY29uc3QgZmFjdG9yeSA9IGNhbGwuYXJndW1lbnRzWzFdOwogIGlmIChmYWN0b3J5LnR5cGUgIT09ICdGdW5jdGlvbkV4cHJlc3Npb24nKSB0aHJvdyBuZXcgRXJyb3IoYCR7cmVsRmlsZX06IHNlY29uZCBhcmd1bWVudCBtdXN0IGJlIGEgZnVuY3Rpb25gKTsKICBjb25zdCBkZWNsYXJlZCA9IFtdOwogIGNvbnN0IG90aGVycyA9IFtdOwogIGZvciAoY29uc3Qgbm9kZSBvZiBmYWN0b3J5LmJvZHkuYm9keSkgewogICAgaWYgKG5vZGUudHlwZSA9PT0gJ0Z1bmN0aW9uRGVjbGFyYXRpb24nKSBkZWNsYXJlZC5wdXNoKG5vZGUuaWQubmFtZSk7CiAgICBlbHNlIG90aGVycy5wdXNoKG5vZGUpOwogIH0KICBpZiAob3RoZXJzLmxlbmd0aCAhPT0gMSB8fCBvdGhlcnNbMF0udHlwZSAhPT0gJ1JldHVyblN0YXRlbWVudCcpIHRocm93IG5ldyBFcnJvcihgJHtyZWxGaWxlfTogdGhlIG1vZHVsZSBtYXkgb25seSBkZWNsYXJlIGZ1bmN0aW9ucyBhbmQgcmV0dXJuIHRoZW0gKGZvdW5kICR7b3RoZXJzLm1hcChvID0+IG8udHlwZSkuam9pbignLCAnKX0pYCk7CiAgY29uc3QgcmV0dXJuZWQgPSBvdGhlcnNbMF0uYXJndW1lbnQuZWxlbWVudHMubWFwKGUgPT4gZS5uYW1lKTsKICBpZiAoSlNPTi5zdHJpbmdpZnkoZGVjbGFyZWQpICE9PSBKU09OLnN0cmluZ2lmeShyZXR1cm5lZCkpIHRocm93IG5ldyBFcnJvcihgJHtyZWxGaWxlfTogcmV0dXJuZWQgWyR7cmV0dXJuZWR9XSBkb2VzIG5vdCBtYXRjaCBkZWNsYXJlZCBbJHtkZWNsYXJlZH1dYCk7CiAgcmV0dXJuIHsgbW9kdWxlSWQsIGZ1bmN0aW9uczogZGVjbGFyZWQgfTsKfQoKLyoqIExvYWQgcmVnaXN0cnkgKyBzaGFyZWQgKyBldmVyeSBmZWF0dXJlIG1vZHVsZSBvZiBhIHBhZ2UgKHN0YXRlIGlzIG5vdCBsb2FkZWQ6IGl0IG5lZWRzIGEgRE9NKS4gKi8KZXhwb3J0IGZ1bmN0aW9uIGxvYWRQYWdlTW9kdWxlcyhwYWdlKSB7CiAgY29uc3QgZGlyID0gcGF0aC5qb2luKFJPT1QsICdzcmMvanMnLCBwYWdlKTsKICBjb25zdCBtYW5pZmVzdCA9IEpTT04ucGFyc2UoZnMucmVhZEZpbGVTeW5jKHBhdGguam9pbihkaXIsICdtYW5pZmVzdC5qc29uJyksICd1dGY4JykpOwogIGNvbnN0IGZpbGVzID0gbWFuaWZlc3Quc2NyaXB0cy5maWx0ZXIoZiA9PiBmICE9PSAnOTAtc3RhdGUuanMnKTsKICBjb25zdCBzYW5kYm94ID0geyBjb25zb2xlIH07CiAgdm0uY3JlYXRlQ29udGV4dChzYW5kYm94KTsKICBzYW5kYm94LndpbmRvdyA9IHNhbmRib3g7CiAgZm9yIChjb25zdCBmIG9mIGZpbGVzKSB2bS5ydW5JbkNvbnRleHQoZnMucmVhZEZpbGVTeW5jKHBhdGguam9pbihkaXIsIGYpLCAndXRmOCcpLCBzYW5kYm94LCB7IGZpbGVuYW1lOiBmIH0pOwogIHJldHVybiB7IGFwcDogc2FuZGJveC53aW5kb3cuUm9zZUFwcCwgZmlsZXMsIG1hbmlmZXN0IH07Cn0KCi8qKiBIYW5kbGVyIG5hbWVzIHRoZSBwYWdlIG1hcmt1cCBjYWxscy4gKi8KZXhwb3J0IGZ1bmN0aW9uIG1hcmt1cEhhbmRsZXJzKHBhZ2UpIHsKICBjb25zdCBodG1sID0gZnMucmVhZEZpbGVTeW5jKHBhdGguam9pbihST09ULCBgc3JjL2h0bWwvJHtwYWdlfS5odG1sYCksICd1dGY4Jyk7CiAgY29uc3QgbmFtZXMgPSBuZXcgU2V0KCk7CiAgY29uc3QgYXR0ciA9IC9vblthLXpdK1xzKj1ccyoiKFteIl0qKSIvZzsKICBsZXQgbTsKICB3aGlsZSAoKG0gPSBhdHRyLmV4ZWMoaHRtbCkpKSB7CiAgICBjb25zdCBjYWxsID0gLyhbQS1aYS16XyRdW1x3JF0qKVxzKlwoL2c7CiAgICBsZXQgYzsKICAgIHdoaWxlICgoYyA9IGNhbGwuZXhlYyhtWzFdKSkpIG5hbWVzLmFkZChjWzFdKTsKICB9CiAgcmV0dXJuIG5hbWVzOwp9CgovKiogRXZlcnkgZnVuY3Rpb24gbmFtZSB0aGUgcGFnZSBkZWZpbmVzIGFueXdoZXJlIChtb2R1bGVzLCBzdGF0ZSwgd2luZG93IGFzc2lnbm1lbnRzLCBuZXN0ZWQpLiAqLwpleHBvcnQgZnVuY3Rpb24gZGVmaW5lZEZ1bmN0aW9ucyhwYWdlKSB7CiAgY29uc3QgZGlyID0gcGF0aC5qb2luKFJPT1QsIGBzcmMvanMvJHtwYWdlfWApOwogIGNvbnN0IG1hbmlmZXN0ID0gSlNPTi5wYXJzZShmcy5yZWFkRmlsZVN5bmMocGF0aC5qb2luKGRpciwgJ21hbmlmZXN0Lmpzb24nKSwgJ3V0ZjgnKSk7CiAgY29uc3Qgb3V0ID0gbmV3IFNldCgpOwogIGZvciAoY29uc3QgZiBvZiBtYW5pZmVzdC5zY3JpcHRzKSB7CiAgICBjb25zdCBzcmMgPSBmcy5yZWFkRmlsZVN5bmMocGF0aC5qb2luKGRpciwgZiksICd1dGY4Jyk7CiAgICBmb3IgKGNvbnN0IG0gb2Ygc3JjLm1hdGNoQWxsKC9mdW5jdGlvblxzKyhbQS1aYS16XyRdW1x3JF0qKVxzKlwoL2cpKSBvdXQuYWRkKG1bMV0pOwogICAgZm9yIChjb25zdCBtIG9mIHNyYy5tYXRjaEFsbCgvd2luZG93XC4oW0EtWmEtel8kXVtcdyRdKilccyo9L2cpKSBvdXQuYWRkKG1bMV0pOwogIH0KICByZXR1cm4gb3V0Owp9CgovKiogSmF2YVNjcmlwdCBzeW50YXggYW5kIERPTSBuYW1lcyB0aGF0IGNhbiBhcHBlYXIgaW5zaWRlIGFuIGlubGluZSBoYW5kbGVyIGJ1dCBhcmUgbm90IGFwcCBhY3Rpb25zLiAqLwpleHBvcnQgY29uc3QgTk9UX0FDVElPTlMgPSBuZXcgU2V0KFsKICAnaWYnLCAnZWxzZScsICdmb3InLCAnd2hpbGUnLCAncmV0dXJuJywgJ2Z1bmN0aW9uJywgJ3R5cGVvZicsICduZXcnLCAndm9pZCcsICdkZWxldGUnLCAnaW4nLCAnb2YnLCAndGhpcycsCiAgJ2V2ZW50JywgJ2RvY3VtZW50JywgJ3dpbmRvdycsICdjb25zb2xlJywgJ1N0cmluZycsICdOdW1iZXInLCAnQm9vbGVhbicsICdPYmplY3QnLCAnQXJyYXknLCAnSlNPTicsICdNYXRoJywKICAnRGF0ZScsICdQcm9taXNlJywgJ1JlZ0V4cCcsICdFcnJvcicsICdwYXJzZUludCcsICdwYXJzZUZsb2F0JywgJ2lzTmFOJywgJ2lzRmluaXRlJywgJ2VuY29kZVVSSUNvbXBvbmVudCcsCiAgJ2RlY29kZVVSSUNvbXBvbmVudCcsICdzZXRUaW1lb3V0JywgJ3NldEludGVydmFsJywgJ2NsZWFyVGltZW91dCcsICdjbGVhckludGVydmFsJywgJ2xvY2FsU3RvcmFnZScsCiAgJ3Nlc3Npb25TdG9yYWdlJywgJ25hdmlnYXRvcicsICdsb2NhdGlvbicsICdoaXN0b3J5JywgJ2ZldGNoJywgJ2FsZXJ0JywgJ2NvbmZpcm0nLCAncHJvbXB0JywKICAnZ2V0RWxlbWVudEJ5SWQnLCAncXVlcnlTZWxlY3RvcicsICdjbGljaycsICdmb2N1cycsICdibHVyJywgJ3N1Ym1pdCcsICdwcmV2ZW50RGVmYXVsdCcsCiAgJ3N0b3BQcm9wYWdhdGlvbicsICdzdG9wSW1tZWRpYXRlUHJvcGFnYXRpb24nLCAncmVxdWVzdEFuaW1hdGlvbkZyYW1lJywgJ3N0cnVjdHVyZWRDbG9uZScsICdVaW50OEFycmF5JywKICAnQmxvYicsICdGaWxlJywgJ0ZpbGVSZWFkZXInLCAnVVJMJywgJ0ltYWdlJywgJ0F1ZGlvJywgJ05vdGlmaWNhdGlvbicsICdOYXRpdmUnLCAnSW50bCcsICdCaWdJbnQnLAogICdTeW1ib2wnLCAnTWFwJywgJ1NldCcsICdldmFsJywgJ2VzY2FwZScsICd1bmVzY2FwZScsICdkZWNvZGVVUkknLCAnZW5jb2RlVVJJJywgJ29wZW4nLCAnY2xvc2UnLCAncHJpbnQnLAogICdwb3N0TWVzc2FnZScsICdzY3JvbGxUbycsICdzY3JvbGxJbnRvVmlldycsICdleGVjQ29tbWFuZCcsICdjcmVhdGVFbGVtZW50JywgJ2FwcGVuZENoaWxkJywgJ2NsYXNzTGlzdCcsCiAgJ3RhcmdldCcsICd2YWx1ZScsICdjaGVja2VkJywgJ3N0eWxlJywgJ2RhdGFzZXQnLCAnaW5uZXJIVE1MJywgJ3RleHRDb250ZW50JywgJ3JlbW92ZScsICdhZGQnLCAnaGFzJywKXSk7Cg==
+/** Static checks for one page module: structure, isolation and registration list. */
+import fs from 'node:fs';
+import vm from 'node:vm';
+import path from 'node:path';
+import * as acorn from 'acorn';
+import { ROOT } from './gas.mjs';
+
+export function checkModule(relFile, moduleId) {
+  const src = fs.readFileSync(path.join(ROOT, relFile), 'utf8');
+  const ast = acorn.parse(src, { ecmaVersion: 2022, sourceType: 'script' });
+  if (ast.body.length !== 1) throw new Error(`${relFile}: expected exactly one top-level statement, found ${ast.body.length}`);
+  const stmt = ast.body[0];
+  if (stmt.type !== 'ExpressionStatement' || stmt.expression.type !== 'CallExpression') throw new Error(`${relFile}: top level must be a RoseApp.module(...) call`);
+  const call = stmt.expression;
+  if (call.callee.type !== 'MemberExpression' || call.callee.object.name !== 'RoseApp' || call.callee.property.name !== 'module') throw new Error(`${relFile}: top level must call RoseApp.module`);
+  if (call.arguments[0].value !== moduleId) throw new Error(`${relFile}: module id is ${call.arguments[0].value}, expected ${moduleId}`);
+  const factory = call.arguments[1];
+  if (factory.type !== 'FunctionExpression') throw new Error(`${relFile}: second argument must be a function`);
+  const declared = [];
+  const others = [];
+  for (const node of factory.body.body) {
+    if (node.type === 'FunctionDeclaration') declared.push(node.id.name);
+    else others.push(node);
+  }
+  if (others.length !== 1 || others[0].type !== 'ReturnStatement') throw new Error(`${relFile}: the module may only declare functions and return them (found ${others.map(o => o.type).join(', ')})`);
+  const returned = others[0].argument.elements.map(e => e.name);
+  if (JSON.stringify(declared) !== JSON.stringify(returned)) throw new Error(`${relFile}: returned [${returned}] does not match declared [${declared}]`);
+  return { moduleId, functions: declared };
+}
+
+/** Load registry + shared + every feature module of a page (state is not loaded: it needs a DOM). */
+export function loadPageModules(page) {
+  const dir = path.join(ROOT, 'src/js', page);
+  const manifest = JSON.parse(fs.readFileSync(path.join(dir, 'manifest.json'), 'utf8'));
+  const files = manifest.scripts.filter(f => f !== '90-state.js');
+  const sandbox = { console };
+  vm.createContext(sandbox);
+  sandbox.window = sandbox;
+  for (const f of files) vm.runInContext(fs.readFileSync(path.join(dir, f), 'utf8'), sandbox, { filename: f });
+  return { app: sandbox.window.RoseApp, files, manifest };
+}
+
+/** Handler names the page markup calls. */
+export function markupHandlers(page) {
+  const html = fs.readFileSync(path.join(ROOT, `src/html/${page}.html`), 'utf8');
+  const names = new Set();
+  const attr = /on[a-z]+\s*=\s*"([^"]*)"/g;
+  let m;
+  while ((m = attr.exec(html))) {
+    const call = /([A-Za-z_$][\w$]*)\s*\(/g;
+    let c;
+    while ((c = call.exec(m[1]))) names.add(c[1]);
+  }
+  return names;
+}
+
+/** Every function name the page defines anywhere (modules, state, window assignments, nested). */
+export function definedFunctions(page) {
+  const dir = path.join(ROOT, `src/js/${page}`);
+  const manifest = JSON.parse(fs.readFileSync(path.join(dir, 'manifest.json'), 'utf8'));
+  const out = new Set();
+  for (const f of manifest.scripts) {
+    const src = fs.readFileSync(path.join(dir, f), 'utf8');
+    for (const m of src.matchAll(/function\s+([A-Za-z_$][\w$]*)\s*\(/g)) out.add(m[1]);
+    for (const m of src.matchAll(/window\.([A-Za-z_$][\w$]*)\s*=/g)) out.add(m[1]);
+  }
+  return out;
+}
+
+/** JavaScript syntax and DOM names that can appear inside an inline handler but are not app actions. */
+export const NOT_ACTIONS = new Set([
+  'if', 'else', 'for', 'while', 'return', 'function', 'typeof', 'new', 'void', 'delete', 'in', 'of', 'this',
+  'event', 'document', 'window', 'console', 'String', 'Number', 'Boolean', 'Object', 'Array', 'JSON', 'Math',
+  'Date', 'Promise', 'RegExp', 'Error', 'parseInt', 'parseFloat', 'isNaN', 'isFinite', 'encodeURIComponent',
+  'decodeURIComponent', 'setTimeout', 'setInterval', 'clearTimeout', 'clearInterval', 'localStorage',
+  'sessionStorage', 'navigator', 'location', 'history', 'fetch', 'alert', 'confirm', 'prompt',
+  'getElementById', 'querySelector', 'click', 'focus', 'blur', 'submit', 'preventDefault',
+  'stopPropagation', 'stopImmediatePropagation', 'requestAnimationFrame', 'structuredClone', 'Uint8Array',
+  'Blob', 'File', 'FileReader', 'URL', 'Image', 'Audio', 'Notification', 'Native', 'Intl', 'BigInt',
+  'Symbol', 'Map', 'Set', 'eval', 'escape', 'unescape', 'decodeURI', 'encodeURI', 'open', 'close', 'print',
+  'postMessage', 'scrollTo', 'scrollIntoView', 'execCommand', 'createElement', 'appendChild', 'classList',
+  'target', 'value', 'checked', 'style', 'dataset', 'innerHTML', 'textContent', 'remove', 'add', 'has',
+]);

@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2EtZGV2JywgZnVuY3Rpb24gKCkgewoKYXN5bmMgZnVuY3Rpb24gYURldigpe2NvbnN0IGU9JCgnYV9lbScpLnZhbHVlLnRyaW0oKSxwdz0kKCdhX3B3JykudmFsdWUsY2Q9JCgnYV9jb2RlJykudmFsdWUudHJpbSgpO2lmKCFjZCl7JCgnYV9lcnInKS50ZXh0Q29udGVudD0n2KfZg9iq2Kgg2KfZhNmD2YjYryDYp9mE2YTZiiDZiNi12YTZgyDYudmE2Ykg2KfZhNil2YrZhdmK2YQnO3JldHVybn1jb25zdCByPWF3YWl0IGFwaVBvc3Qoe2FjdGlvbjonYWNjdGRldicsZW1haWw6ZSxwYXNzd29yZDpwdyxjb2RlOmNkLGRrOmRrR2V0KCl9KTtpZihyJiZyLm9rJiZyLnRva2VuKWFMb2dpbk9rKHIpO2Vsc2V7JCgnYV9lcnInKS5zdHlsZS5jb2xvcj0nI2EwMCc7JCgnYV9lcnInKS50ZXh0Q29udGVudD1hZXJyKHIsJ2xvZ2luJyl9fQpyZXR1cm4gW2FEZXZdOwp9KTsK
+RoseApp.module('admin/a-dev', function () {
+
+async function aDev(){const e=$('a_em').value.trim(),pw=$('a_pw').value,cd=$('a_code').value.trim();if(!cd){$('a_err').textContent='اكتب الكود اللي وصلك على الإيميل';return}const r=await apiPost({action:'acctdev',email:e,password:pw,code:cd,dk:dkGet()});if(r&&r.ok&&r.token)aLoginOk(r);else{$('a_err').style.color='#a00';$('a_err').textContent=aerr(r,'login')}}
+return [aDev];
+});

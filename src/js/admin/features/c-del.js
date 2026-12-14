@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2MtZGVsJywgZnVuY3Rpb24gKCkgewoKYXN5bmMgZnVuY3Rpb24gY0RlbChpZCl7aWYoIWNvbmZpcm0oJ9iq2YXYs9itINin2YTYtNiu2LUg2K/Zh9ifINmH2YrYrtix2Kwg2YXZhiDYo9is2YfYstiq2Ycg2YHZiNix2YvYpy4nKSlyZXR1cm47Y29uc3Qgcj1hd2FpdCBhcGlQb3N0KHthY3Rpb246J2FjY3RkZWwnLHRva2VuOnRvaygpLGlkfSk7aWYociYmci5vaylhY21PcGVuKCk7ZWxzZSAkKCdjX2VycicpLnRleHRDb250ZW50PWFlcnIocil9CnJldHVybiBbY0RlbF07Cn0pOwo=
+RoseApp.module('admin/c-del', function () {
+
+async function cDel(id){if(!confirm('تمسح الشخص ده؟ هيخرج من أجهزته فورًا.'))return;const r=await apiPost({action:'acctdel',token:tok(),id});if(r&&r.ok)acmOpen();else $('c_err').textContent=aerr(r)}
+return [cDel];
+});

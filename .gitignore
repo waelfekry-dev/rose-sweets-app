@@ -1,1 +1,6 @@
-bm9kZV9tb2R1bGVzLwpkaXN0LwouY2xhc3AuanNvbgouY2xhc3ByYy5qc29uCioubG9nCi5EU19TdG9yZQo=
+node_modules/
+dist/
+.clasp.json
+.clasprc.json
+*.log
+.DS_Store

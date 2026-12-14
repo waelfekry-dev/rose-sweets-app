@@ -1,1 +1,12 @@
-LyoqCiAqIEFjdGlvbiBgZmJsaXN0YC4KICogUm91dGVyOiBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzIChkaXNwYXRjaCB0YWJsZSkuCiAqLwpmdW5jdGlvbiBhY3RfZmJsaXN0KGIsIHNjLCBpbmZvKSB7CmlmICh0eXBlb2Ygc2MgIT09ICd1bmRlZmluZWQnICYmIHNjICE9PSAnZnVsbCcpIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ3Njb3BlJ30pOwogICAgICB2YXIgZmwxID0gZ2V0SnNvbl8oJ0ZFRURCQUNLJywgW10pOwogICAgICBpZiAoIUFycmF5LmlzQXJyYXkoZmwxKSkgZmwxID0gW107CiAgICAgIHZhciB1bjEgPSAwOwogICAgICBmb3IgKHZhciBmaTEgPSAwOyBmaTEgPCBmbDEubGVuZ3RoOyBmaTErKykgaWYgKCFmbDFbZmkxXS5yKSB1bjErKzsKICAgICAgcmV0dXJuIGpzb25fKHtvazogdHJ1ZSwgaXRlbXM6IGZsMSwgdW5yZWFkOiB1bjF9KTsKfQo=
+/**
+ * Action `fblist`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_fblist(b, sc, info) {
+if (typeof sc !== 'undefined' && sc !== 'full') return json_({ok: false, error: 'scope'});
+      var fl1 = getJson_('FEEDBACK', []);
+      if (!Array.isArray(fl1)) fl1 = [];
+      var un1 = 0;
+      for (var fi1 = 0; fi1 < fl1.length; fi1++) if (!fl1[fi1].r) un1++;
+      return json_({ok: true, items: fl1, unread: un1});
+}

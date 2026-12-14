@@ -1,1 +1,7 @@
-LyoqCiAqIEFjdGlvbiBgcHVzaHJlZ2AuCiAqIFJvdXRlcjogc3JjL3NlcnZlci83NS1hcGktcG9zdC5qcyAoZGlzcGF0Y2ggdGFibGUpLgogKi8KZnVuY3Rpb24gYWN0X3B1c2hyZWcoYiwgc2MsIGluZm8pIHsKcmV0dXJuIGpzb25fKHB1c2hSZWdfKGIsIGluZm8pKTsKfQo=
+/**
+ * Action `pushreg`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_pushreg(b, sc, info) {
+return json_(pushReg_(b, info));
+}

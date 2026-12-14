@@ -1,1 +1,8 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL25vdC1vcGVuLWEnLCBmdW5jdGlvbiAoKSB7Cgphc3luYyBmdW5jdGlvbiBub3RPcGVuQSgpe3BhZ2UoJ25vdG0nKTt2YXIgYm94PSQoJ2Fubl9saXN0Jyk7aWYoYm94KWJveC5pbm5lckhUTUw9JzxwIGNsYXNzPSJmaW5lIj7YqNmK2K3ZhdmR2YQuLi48L3A+JzsKIHZhciB0PW51bGw7dHJ5e3Q9U0hPUC5hcGlVcmw/YXdhaXQgYXBpR2V0KCk6bnVsbH1jYXRjaChlKXt9CiBBTk5MPVtdO3RyeXt2YXIgaj10JiZKU09OLnBhcnNlKHQpLGFuPWomJmouYW5uO2lmKGFuJiZBcnJheS5pc0FycmF5KGFuLmxpc3QpKUFOTkw9YW4ubGlzdC5zbGljZSgpO2Vsc2UgaWYoYW4mJmFuLnRleHQpQU5OTD1bYW4udGV4dF19Y2F0Y2goZSl7fQogdHJ5e2FubkRyYXcoKX1jYXRjaChlKXt9fQpyZXR1cm4gW25vdE9wZW5BXTsKfSk7Cg==
+RoseApp.module('admin/not-open-a', function () {
+
+async function notOpenA(){page('notm');var box=$('ann_list');if(box)box.innerHTML='<p class="fine">بيحمّل...</p>';
+ var t=null;try{t=SHOP.apiUrl?await apiGet():null}catch(e){}
+ ANNL=[];try{var j=t&&JSON.parse(t),an=j&&j.ann;if(an&&Array.isArray(an.list))ANNL=an.list.slice();else if(an&&an.text)ANNL=[an.text]}catch(e){}
+ try{annDraw()}catch(e){}}
+return [notOpenA];
+});

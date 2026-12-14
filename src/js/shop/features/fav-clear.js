@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvZmF2LWNsZWFyJywgZnVuY3Rpb24gKCkgewoKZnVuY3Rpb24gZmF2Q2xlYXIoKXtGQVZTLmxlbmd0aD0wO0xTLnNldCgnc3dlZXRzX2ZhdicsJ1tdJyk7bGlzdCgpO3JlbmRlckNhdExpc3QoKTskKCdzZ2ZtJykudGV4dENvbnRlbnQ9J9in2KrZhdiz2K3YqiDYp9mE2YXZgdi22YTYqS4nfQpyZXR1cm4gW2ZhdkNsZWFyXTsKfSk7Cg==
+RoseApp.module('shop/fav-clear', function () {
+
+function favClear(){FAVS.length=0;LS.set('sweets_fav','[]');list();renderCatList();$('sgfm').textContent='اتمسحت المفضلة.'}
+return [favClear];
+});

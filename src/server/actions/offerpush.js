@@ -1,1 +1,14 @@
-LyoqCiAqIEFjdGlvbiBgb2ZmZXJwdXNoYC4KICogUm91dGVyOiBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzIChkaXNwYXRjaCB0YWJsZSkuCiAqLwpmdW5jdGlvbiBhY3Rfb2ZmZXJwdXNoKGIsIHNjLCBpbmZvKSB7CnZhciBvcGlkID0gU3RyaW5nKGIuaWQgfHwgJycpLCBvcGwgPSBnZXRKc29uXygnT0ZGRVJTJywgW10pLCBvcG8gPSBudWxsOwogICAgICBvcGwuZm9yRWFjaChmdW5jdGlvbiAoeCkgeyBpZiAoeC5pZCA9PT0gb3BpZCkgb3BvID0geDsgfSk7CiAgICAgIGlmICghb3BvKSByZXR1cm4ganNvbl8oe29rOiBmYWxzZSwgZXJyb3I6ICdtaXNzaW5nJ30pOwogICAgICB2YXIgb3BjID0gQ2FjaGVTZXJ2aWNlLmdldFNjcmlwdENhY2hlKCk7CiAgICAgIGlmIChvcGMuZ2V0KCdPRlAnKSkgcmV0dXJuIGpzb25fKHtvazogZmFsc2UsIGVycm9yOiAnd2FpdCd9KTsKICAgICAgdmFyIG9wciA9IHRvcGljUHVzaF8oJ29mZmVycycsIG9wby50LCBvcG8ueCk7CiAgICAgIGlmIChvcHIub2spIG9wYy5wdXQoJ09GUCcsICcxJywgODY0MDApOwogICAgICByZXR1cm4ganNvbl8oe29rOiAhIW9wci5vaywgZXJyb3I6IG9wci5vayA/IHVuZGVmaW5lZCA6ICdwdXNoJ30pOwp9Cg==
+/**
+ * Action `offerpush`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_offerpush(b, sc, info) {
+var opid = String(b.id || ''), opl = getJson_('OFFERS', []), opo = null;
+      opl.forEach(function (x) { if (x.id === opid) opo = x; });
+      if (!opo) return json_({ok: false, error: 'missing'});
+      var opc = CacheService.getScriptCache();
+      if (opc.get('OFP')) return json_({ok: false, error: 'wait'});
+      var opr = topicPush_('offers', opo.t, opo.x);
+      if (opr.ok) opc.put('OFP', '1', 86400);
+      return json_({ok: !!opr.ok, error: opr.ok ? undefined : 'push'});
+}

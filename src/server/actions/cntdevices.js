@@ -1,1 +1,7 @@
-LyoqCiAqIEFjdGlvbiBgY250ZGV2aWNlc2AuCiAqIFJvdXRlcjogc3JjL3NlcnZlci83NS1hcGktcG9zdC5qcyAoZGlzcGF0Y2ggdGFibGUpLgogKi8KZnVuY3Rpb24gYWN0X2NudGRldmljZXMoYiwgc2MsIGluZm8pIHsKaWYgKHNjICE9PSAnZnVsbCcpIHJldHVybiBqc29uXyh7IG9rOiBmYWxzZSwgZXJyb3I6ICdzY29wZScgfSk7IHJldHVybiBqc29uXyhjbnRTdGF0c18oKSk7Cn0K
+/**
+ * Action `cntdevices`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_cntdevices(b, sc, info) {
+if (sc !== 'full') return json_({ ok: false, error: 'scope' }); return json_(cntStats_());
+}

@@ -1,1 +1,10 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvbnQtc3RhdHVzJywgZnVuY3Rpb24gKCkgewoKLyogbm90aWZpY2F0aW9ucyAqLwpmdW5jdGlvbiBmdGsoKXtyZXR1cm4gTFMuZ2V0KCdzd2VldHNfZnQnKXx8Jyd9Cgphc3luYyBmdW5jdGlvbiBudFN0YXR1cygpe2lmKCEod2luZG93Lk5hdGl2ZSYmTmF0aXZlLmN1c3RQdXNoKSl7bnRNc2coJ9in2YTYpdi02LnYp9ix2KfYqiDYtNi62KfZhNipINmB2Yog2KrYt9io2YrZgiDYp9mE2KPZhtiv2LHZiNmK2K8g2KjYsy4nLDEpO3JldHVybn1pZihmdGsoKSl7TFMuc2V0KCdzd2VldHNfZnQnLCcnKTtudFJlbmRlcigpO250TXNnKCfYpdi02LnYp9ix2KfYqiDYrdin2YTYqSDYp9mE2LfZhNioINin2KrZgtmB2YTYqi4g2KfZhNi32YTYqNin2Kog2KfZhNis2KfZitipINmF2LQg2YfYqtio2LnYqtmE2YMg2KXYtNi52KfYsdin2KouJyk7cmV0dXJufQpudE1zZygn2KzYp9ix2Yog2KfZhNiq2YHYudmK2YQuLi4g2YjYp9mB2YIg2LnZhNmJINin2YTYpdi02LnYp9ix2KfYqiDZhNmIINin2YTZhdmI2KjYp9mK2YQg2LPYo9mELicpO3ZhciByPWF3YWl0IG5ldyBQcm9taXNlKGZ1bmN0aW9uKHJlcyl7dmFyIGlkPSdyJysoKytzZXEpO3BlbmRbaWRdPWZ1bmN0aW9uKHgpe3RyeXtyZXMoSlNPTi5wYXJzZSh4KSl9Y2F0Y2goZSl7cmVzKHt9KX19O05hdGl2ZS5jdXN0UHVzaChpZCk7c2V0VGltZW91dChmdW5jdGlvbigpe2lmKHBlbmRbaWRdKXtkZWxldGUgcGVuZFtpZF07cmVzKHt9KX19LDI1MDAwKX0pOwppZihyJiZyLnQmJi9eW0EtWmEtejAtOV86XC1dezUwLDQwMH0kLy50ZXN0KHIudCkpe0xTLnNldCgnc3dlZXRzX2Z0JyxyLnQpO250UmVuZGVyKCk7bnRNc2coJ9iq2YXYp9mFLiDZh9mK2KzZitmE2YMg2KXYtNi52KfYsSDZhNmF2Kcg2K3Yp9mE2Kkg2LfZhNio2YMg2KfZhNis2KfZiiDYqtiq2LrZitixLicpfWVsc2UgbnRNc2coJ9mF2KfZgtiv2LHZhtin2LQg2YbZgdi52ZHZhCDYp9mE2KXYtNi52KfYsdin2KouINin2KrYo9mD2K8g2KXZhtmDINiz2YXYrdiqINio2KfZhNil2LTYudin2LHYp9iqINmI2KXZhiDYp9mE2YbYqiDYtNi62KfZhC4nLDEpfQpyZXR1cm4gW2Z0aywgbnRTdGF0dXNdOwp9KTsK
+RoseApp.module('shop/nt-status', function () {
+
+/* notifications */
+function ftk(){return LS.get('sweets_ft')||''}
+
+async function ntStatus(){if(!(window.Native&&Native.custPush)){ntMsg('الإشعارات شغالة في تطبيق الأندرويد بس.',1);return}if(ftk()){LS.set('sweets_ft','');ntRender();ntMsg('إشعارات حالة الطلب اتقفلت. الطلبات الجاية مش هتبعتلك إشعارات.');return}
+ntMsg('جاري التفعيل... وافق على الإشعارات لو الموبايل سأل.');var r=await new Promise(function(res){var id='r'+(++seq);pend[id]=function(x){try{res(JSON.parse(x))}catch(e){res({})}};Native.custPush(id);setTimeout(function(){if(pend[id]){delete pend[id];res({})}},25000)});
+if(r&&r.t&&/^[A-Za-z0-9_:\-]{50,400}$/.test(r.t)){LS.set('sweets_ft',r.t);ntRender();ntMsg('تمام. هيجيلك إشعار لما حالة طلبك الجاي تتغير.')}else ntMsg('ماقدرناش نفعّل الإشعارات. اتأكد إنك سمحت بالإشعارات وإن النت شغال.',1)}
+return [ftk, ntStatus];
+});

@@ -1,1 +1,6 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2EtY2gtZW0nLCBmdW5jdGlvbiAoKSB7Cgphc3luYyBmdW5jdGlvbiBhQ2hFbSgpe2NvbnN0IHI9YXdhaXQgYXBpUG9zdCh7YWN0aW9uOidjaGVtYWlsJyx0b2tlbjpteVRvaygpLHBhc3N3b3JkOiQoJ21fcHcyJykudmFsdWUsZW1haWw6JCgnbV9uZW0nKS52YWx1ZS50cmltKCl9KTskKCdtX2VycicpLnN0eWxlLmNvbG9yPXImJnIub2s/JyMwNzAnOicjYTAwJzsKaWYociYmci5vayl7JCgnbV9zMicpLnN0eWxlLmRpc3BsYXk9J2Jsb2NrJzskKCdtX2VycicpLnRleHRDb250ZW50PSfYqNi52KrZhtinINmD2YjYryDYudmE2Ykg2KfZhNil2YrZhdmK2YQg2KfZhNis2K/ZitivLiDYp9mD2KrYqNmHINiq2K3Yqi4nfWVsc2UgJCgnbV9lcnInKS50ZXh0Q29udGVudD1hZXJyKHIpfQpyZXR1cm4gW2FDaEVtXTsKfSk7Cg==
+RoseApp.module('admin/a-ch-em', function () {
+
+async function aChEm(){const r=await apiPost({action:'chemail',token:myTok(),password:$('m_pw2').value,email:$('m_nem').value.trim()});$('m_err').style.color=r&&r.ok?'#070':'#a00';
+if(r&&r.ok){$('m_s2').style.display='block';$('m_err').textContent='بعتنا كود على الإيميل الجديد. اكتبه تحت.'}else $('m_err').textContent=aerr(r)}
+return [aChEm];
+});

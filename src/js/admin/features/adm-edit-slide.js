@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2FkbS1lZGl0LXNsaWRlJywgZnVuY3Rpb24gKCkgewoKZnVuY3Rpb24gYWRtRWRpdFNsaWRlKGkpe2FkRWRpdChpKTtwYWdlKCdhZG0nKTt0cnl7d2luZG93LnNjcm9sbFRvKDAsMCl9Y2F0Y2goZSl7fX0KcmV0dXJuIFthZG1FZGl0U2xpZGVdOwp9KTsK
+RoseApp.module('admin/adm-edit-slide', function () {
+
+function admEditSlide(i){adEdit(i);page('adm');try{window.scrollTo(0,0)}catch(e){}}
+return [admEditSlide];
+});

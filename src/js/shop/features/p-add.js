@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvcC1hZGQnLCBmdW5jdGlvbiAoKSB7CgpmdW5jdGlvbiBwQWRkKCl7dmFyIGk9YnlJZFtQU0lEXTtpZighaSlyZXR1cm47aWYoIShxW1BTSURdPjApKXFbUFNJRF09c3RlcE9mKFBTSUQpO3RyeXtsaXN0KCl9Y2F0Y2goZSl7fXRyeXtyZW5kZXJDYXRMaXN0KCl9Y2F0Y2goZSl7fXRyeXt1cGQoKX1jYXRjaChlKXt9c3dUb2FzdChQU0woJ9in2KrYttin2YEg2YTZhNiz2YTYqScsJ0FkZGVkIHRvIGNhcnQnKSk7cENsb3NlKCl9CnJldHVybiBbcEFkZF07Cn0pOwo=
+RoseApp.module('shop/p-add', function () {
+
+function pAdd(){var i=byId[PSID];if(!i)return;if(!(q[PSID]>0))q[PSID]=stepOf(PSID);try{list()}catch(e){}try{renderCatList()}catch(e){}try{upd()}catch(e){}swToast(PSL('اتضاف للسلة','Added to cart'));pClose()}
+return [pAdd];
+});

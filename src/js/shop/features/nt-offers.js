@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvbnQtb2ZmZXJzJywgZnVuY3Rpb24gKCkgewoKZnVuY3Rpb24gbnRPZmZlcnMoKXtpZighKHdpbmRvdy5OYXRpdmUmJk5hdGl2ZS50b3BpYykpe250TXNnKCfYp9mE2KXYtNi52KfYsdin2Kog2LTYutin2YTYqSDZgdmKINiq2LfYqNmK2YIg2KfZhNij2YbYr9ix2YjZitivINio2LMuJywxKTtyZXR1cm59dmFyIG9uPUxTLmdldCgnc3dlZXRzX250b2ZmJykhPT0nMSc7aWYob24pe05hdGl2ZS50b3BpYygnb2ZmZXJzJyx0cnVlKTtMUy5zZXQoJ3N3ZWV0c19udG9mZicsJzEnKTtudE1zZygn2YfYqtmI2LXZhNmDINil2LTYudin2LHYp9iqINin2YTYudix2YjYti4nKX1lbHNle05hdGl2ZS50b3BpYygnb2ZmZXJzJyxmYWxzZSk7TFMuc2V0KCdzd2VldHNfbnRvZmYnLCcwJyk7bnRNc2coJ9il2LTYudin2LHYp9iqINin2YTYudix2YjYtiDYp9iq2YLZgdmE2KouJyl9bnRSZW5kZXIoKX0KcmV0dXJuIFtudE9mZmVyc107Cn0pOwo=
+RoseApp.module('shop/nt-offers', function () {
+
+function ntOffers(){if(!(window.Native&&Native.topic)){ntMsg('الإشعارات شغالة في تطبيق الأندرويد بس.',1);return}var on=LS.get('sweets_ntoff')!=='1';if(on){Native.topic('offers',true);LS.set('sweets_ntoff','1');ntMsg('هتوصلك إشعارات العروض.')}else{Native.topic('offers',false);LS.set('sweets_ntoff','0');ntMsg('إشعارات العروض اتقفلت.')}ntRender()}
+return [ntOffers];
+});

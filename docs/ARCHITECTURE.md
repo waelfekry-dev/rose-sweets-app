@@ -1,1 +1,27 @@
-IyDZg9mK2YEg2KjZiti02KrYutmEINin2YTYqti32KjZitmCCgojIyDYp9mE2LPZitix2YHYsSAoQXBwcyBTY3JpcHQpCgpgZG9HZXRgINio2YrYsdis2ZHYuSDYtdmB2K3YqSDYp9mE2YXYqtis2LEg2KPZiCDYtdmB2K3YqSDYp9mE2KPYr9mF2YYgKNin2YTZhdin2LHZg9ioINmB2YogYHNyYy9zZXJ2ZXIvNzYtcGFnZXMuanNgINmI2YLYqiDYp9mE2KjZhtin2KEpLiBgZG9Qb3N0YCDYqNmK2YLYsdijIEpTT04g2YHZitmHIGBhY3Rpb25gINmI2KjZitmI2LLZkdi5INi52YTZiSDZhdmE2YEg2KfZhNij2YPYtNmGINin2YTZhdmG2KfYs9ioOgoKYGBgCmlmIChiLmFjdGlvbiA9PT0gJ29yZGVyJykgcmV0dXJuIGFjdF9vcmRlcihiLCBzYywgaW5mbyk7CmBgYAoKLSBgc2NgID0g2LXZhNin2K3ZitipINin2YTYqtmI2YPZhiAoYGZ1bGxgINmE2LXYp9it2Kgg2KfZhNmF2K3ZhNiMIGBvcmRlcnNgINmE2YTZhdiz2KrYrtiv2YXYjCBgY3VzdG9tZXJgINmE2YTYudmF2YrZhNiMIGBjb3VyaWVyYCDZhNmE2YXZhtiv2YjYqCkuCi0gYGluZm9gID0g2KrZgdin2LXZitmEINin2YTYqtmI2YPZhi4KLSDYp9mE2KPZg9i02YbYp9iqINin2YTZhNmKINio2KrYutmK2ZHYsSDYrdin2KzYqSDYqNiq2LTYqtix2LcgYHNjID09PSAnZnVsbCdg2Jsg2KfZhNiq2YjZg9mGINiv2Ycg2KjZitiq2KjYudiqINmB2Yog2YPZhCDZg9iq2KfYqNip2Iwg2YHYqtmI2YPZhiDYp9mE2YLYsdin2KHYqSDZhdin2YrZgtiv2LHYtCDZiti62YrZkdixINit2KfYrNipLgoK2KfZhNiq2K7YstmK2YY6IFNjcmlwdCBQcm9wZXJ0aWVzICjZg9iq2KfZhNmI2Kwg2YXZgtiz2ZHZhSDYudmE2Ykg2KPYrNiy2KfYodiMINi32YTYqNin2KrYjCDYqtmI2YPZhtin2KrYjCDYpdi52K/Yp9iv2KfYqikgKyBEcml2ZSAo2LXZiNixINin2YTZhdmG2KrYrNin2Kog2YjYpdmK2LXYp9mE2KfYqiDYp9mE2KrYrdmI2YrZhNiMINmF2YTZgdin2Kog2KfZhNiq2LfYqNmK2YIg2YbZgdiz2Ycg2KjZiti52YXZhNmH2KcpLgoKIyMg2KfZhNmI2KfYrNmH2KkKCti12YHYrdipINmI2KfYrdiv2Kkg2YTZg9mEINiv2YjYsdiMINmD2YTZh9inIEhUTUwg2YjYp9it2K8gKyDYqNmE2YjZg9in2KogQ1NTICsg2LPZg9ix2KjYqiDZiNin2K3YryDZhdiq2KzZhdmR2Lk6CgotIGAwMC1yZWdpc3RyeS5qc2Ag2KjZiti52LHZkdmBIGBSb3NlQXBwYCDigJQgYFJvc2VBcHAubW9kdWxlKGlkLCBmYWN0b3J5KWAg2KjZitiz2KzZkdmEINiv2YjYp9mEINin2YTZhdmI2K/ZitmI2YQg2LnZhNmJIGB3aW5kb3dgINio2KfYs9mF2YfYp9iMINmB2KfZhNmAYG9uY2xpY2tgINmB2Yog2KfZhNi12YHYrdipINio2YrZhNin2YLZitmH2KcuCi0gYDEwLXNoYXJlZC5qc2AgKyBgZmVhdHVyZXMvKi5qc2AgPSDYp9mE2YPZiNiv2Iwg2K/Yp9mE2Kkg2YTZg9mEINiy2LEuCi0gYDkwLXN0YXRlLmpzYCA9INin2YTYrdin2YTYqSDYp9mE2YXYtNiq2LHZg9ipICjZg9iq2KfZhNmI2KzYjCDYs9mE2KnYjCDYqtmI2YPZhtiMIOKApikg2YHZiiDZhdmD2KfZhiDZiNin2K3Yry4KCiMjINin2YTYqNmG2KfYoQoKYGJ1aWxkLm1qc2Ag2KjZiti52YXZhCDYrdin2KzYqtmK2YY6INmK2LHZg9mR2Kgg2KfZhNi12YHYrdipIChDU1MgKyDYp9mE2LPZg9ix2KjYqtin2KopINmF2YYg2KfZhNio2YTZiNmD2KfYqtiMINmI2YrYrdmI2ZHZhNmH2Kcg2YTYs9iq2LHZitmG2Kwg2YjYp9it2K8g2KzZiNmHIGBkaXN0L0NvZGUuZ3NgIOKAlCDZiti52YbZiiDYp9mE2YTZiiDYqNmK2KrZhti02LEg2YXZhNmBINmI2KfYrdivLgo=
+# كيف بيشتغل التطبيق
+
+## السيرفر (Apps Script)
+
+`doGet` بيرجّع صفحة المتجر أو صفحة الأدمن (الماركب في `src/server/76-pages.js` وقت البناء). `doPost` بيقرأ JSON فيه `action` وبيوزّع على ملف الأكشن المناسب:
+
+```
+if (b.action === 'order') return act_order(b, sc, info);
+```
+
+- `sc` = صلاحية التوكن (`full` لصاحب المحل، `orders` للمستخدم، `customer` للعميل، `courier` للمندوب).
+- `info` = تفاصيل التوكن.
+- الأكشنات اللي بتغيّر حاجة بتشترط `sc === 'full'`؛ التوكن ده بيتبعت في كل كتابة، فتوكن القراءة مايقدرش يغيّر حاجة.
+
+التخزين: Script Properties (كتالوج مقسّم على أجزاء، طلبات، توكنات، إعدادات) + Drive (صور المنتجات وإيصالات التحويل، ملفات التطبيق نفسه بيعملها).
+
+## الواجهة
+
+صفحة واحدة لكل دور، كلها HTML واحد + بلوكات CSS + سكربت واحد متجمّع:
+
+- `00-registry.js` بيعرّف `RoseApp` — `RoseApp.module(id, factory)` بيسجّل دوال الموديول على `window` باسمها، فالـ`onclick` في الصفحة بيلاقيها.
+- `10-shared.js` + `features/*.js` = الكود، دالة لكل زر.
+- `90-state.js` = الحالة المشتركة (كتالوج، سلة، توكن، …) في مكان واحد.
+
+## البناء
+
+`build.mjs` بيعمل حاجتين: يركّب الصفحة (CSS + السكربتات) من البلوكات، ويحوّلها لسترينج واحد جوه `dist/Code.gs` — يعني اللي بيتنشر ملف واحد.

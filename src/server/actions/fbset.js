@@ -1,1 +1,19 @@
-LyoqCiAqIEFjdGlvbiBgZmJzZXRgLgogKiBSb3V0ZXI6IHNyYy9zZXJ2ZXIvNzUtYXBpLXBvc3QuanMgKGRpc3BhdGNoIHRhYmxlKS4KICovCmZ1bmN0aW9uIGFjdF9mYnNldChiLCBzYywgaW5mbykgewppZiAodHlwZW9mIHNjICE9PSAndW5kZWZpbmVkJyAmJiBzYyAhPT0gJ2Z1bGwnKSByZXR1cm4ganNvbl8oe29rOiBmYWxzZSwgZXJyb3I6ICdzY29wZSd9KTsKICAgICAgdmFyIG9wMSA9IFN0cmluZyhiLm9wIHx8ICcnKTsKICAgICAgdmFyIGlkczEgPSBBcnJheS5pc0FycmF5KGIuaWRzKSA/IGIuaWRzIDogW107CiAgICAgIHZhciBzZWVuMSA9IHt9OwogICAgICBmb3IgKHZhciBpaTEgPSAwOyBpaTEgPCBpZHMxLmxlbmd0aDsgaWkxKyspIHNlZW4xW1N0cmluZyhpZHMxW2lpMV0pXSA9IDE7CiAgICAgIHZhciBmbDIgPSBnZXRKc29uXygnRkVFREJBQ0snLCBbXSk7CiAgICAgIGlmICghQXJyYXkuaXNBcnJheShmbDIpKSBmbDIgPSBbXTsKICAgICAgaWYgKG9wMSA9PT0gJ2RlbCcpIHsgdmFyIG5mMiA9IFtdOyBmb3IgKHZhciBkaTEgPSAwOyBkaTEgPCBmbDIubGVuZ3RoOyBkaTErKykgaWYgKCFzZWVuMVtTdHJpbmcoZmwyW2RpMV0uaWQpXSkgbmYyLnB1c2goZmwyW2RpMV0pOyBmbDIgPSBuZjI7IH0KICAgICAgZWxzZSB7IGZvciAodmFyIG1pMSA9IDA7IG1pMSA8IGZsMi5sZW5ndGg7IG1pMSsrKSBpZiAoc2VlbjFbU3RyaW5nKGZsMlttaTFdLmlkKV0pIGZsMlttaTFdLnIgPSB0cnVlOyB9CiAgICAgIHNldEpzb25fKCdGRUVEQkFDSycsIGZsMik7CiAgICAgIHZhciB1bjIgPSAwOwogICAgICBmb3IgKHZhciBjaTEgPSAwOyBjaTEgPCBmbDIubGVuZ3RoOyBjaTErKykgaWYgKCFmbDJbY2kxXS5yKSB1bjIrKzsKICAgICAgcmV0dXJuIGpzb25fKHtvazogdHJ1ZSwgaXRlbXM6IGZsMiwgdW5yZWFkOiB1bjJ9KTsKfQo=
+/**
+ * Action `fbset`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_fbset(b, sc, info) {
+if (typeof sc !== 'undefined' && sc !== 'full') return json_({ok: false, error: 'scope'});
+      var op1 = String(b.op || '');
+      var ids1 = Array.isArray(b.ids) ? b.ids : [];
+      var seen1 = {};
+      for (var ii1 = 0; ii1 < ids1.length; ii1++) seen1[String(ids1[ii1])] = 1;
+      var fl2 = getJson_('FEEDBACK', []);
+      if (!Array.isArray(fl2)) fl2 = [];
+      if (op1 === 'del') { var nf2 = []; for (var di1 = 0; di1 < fl2.length; di1++) if (!seen1[String(fl2[di1].id)]) nf2.push(fl2[di1]); fl2 = nf2; }
+      else { for (var mi1 = 0; mi1 < fl2.length; mi1++) if (seen1[String(fl2[mi1].id)]) fl2[mi1].r = true; }
+      setJson_('FEEDBACK', fl2);
+      var un2 = 0;
+      for (var ci1 = 0; ci1 < fl2.length; ci1++) if (!fl2[ci1].r) un2++;
+      return json_({ok: true, items: fl2, unread: un2});
+}

@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AvcGItZ28nLCBmdW5jdGlvbiAoKSB7CgpmdW5jdGlvbiBwYkdvKCl7dHJ5e3ZhciBuPWRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdvX25hbWUnKSxwPWRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdvX3Bob25lJyk7aWYobiYmIVN0cmluZyhuLnZhbHVlfHwnJykudHJpbSgpKW4udmFsdWU9TFMuZ2V0KCdzd2VldHNfbm0nKXx8Jyc7aWYocCYmIVN0cmluZyhwLnZhbHVlfHwnJykudHJpbSgpKXAudmFsdWU9TFMuZ2V0KCdzd2VldHNfcGgnKXx8TFMuZ2V0KCdzd19hcGgnKXx8Jyc7dmFyIF9oPWRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdpb3NoaW50Jyk7aWYoX2gpX2guc3R5bGUuZGlzcGxheT0nbm9uZSd9Y2F0Y2goZSl7fXZhciBiPWRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdvX2dvJyk7aWYoYil7dHJ5e2Iuc2Nyb2xsSW50b1ZpZXcoe2Jsb2NrOidjZW50ZXInfSl9Y2F0Y2goZSl7fWIuY2xpY2soKX1lbHNle3Nob3codHJ1ZSl9fQpyZXR1cm4gW3BiR29dOwp9KTsK
+RoseApp.module('shop/pb-go', function () {
+
+function pbGo(){try{var n=document.getElementById('o_name'),p=document.getElementById('o_phone');if(n&&!String(n.value||'').trim())n.value=LS.get('sweets_nm')||'';if(p&&!String(p.value||'').trim())p.value=LS.get('sweets_ph')||LS.get('sw_aph')||'';var _h=document.getElementById('ioshint');if(_h)_h.style.display='none'}catch(e){}var b=document.getElementById('o_go');if(b){try{b.scrollIntoView({block:'center'})}catch(e){}b.click()}else{show(true)}}
+return [pbGo];
+});

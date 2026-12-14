@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2Fubi1hZGQnLCBmdW5jdGlvbiAoKSB7CgpmdW5jdGlvbiBhbm5BZGQoKXtpZihBTk5MLmxlbmd0aD49MTApe2FubkRyYXcoKTtyZXR1cm59QU5OTC5wdXNoKCcnKTthbm5EcmF3KCk7Y29uc3QgdD0kKCdhbm5fbGlzdCcpLnF1ZXJ5U2VsZWN0b3JBbGwoJ3RleHRhcmVhJyk7aWYodC5sZW5ndGgpdFt0Lmxlbmd0aC0xXS5mb2N1cygpfQpyZXR1cm4gW2FubkFkZF07Cn0pOwo=
+RoseApp.module('admin/ann-add', function () {
+
+function annAdd(){if(ANNL.length>=10){annDraw();return}ANNL.push('');annDraw();const t=$('ann_list').querySelectorAll('textarea');if(t.length)t[t.length-1].focus()}
+return [annAdd];
+});

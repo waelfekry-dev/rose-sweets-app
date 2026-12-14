@@ -1,1 +1,7 @@
-LyoqCiAqIEFjdGlvbiBgb2ZmZXJsaXN0YC4KICogUm91dGVyOiBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzIChkaXNwYXRjaCB0YWJsZSkuCiAqLwpmdW5jdGlvbiBhY3Rfb2ZmZXJsaXN0KGIsIHNjLCBpbmZvKSB7CnJldHVybiBqc29uXyh7b2s6IHRydWUsIGxpc3Q6IGdldEpzb25fKCdPRkZFUlMnLCBbXSl9KTsKfQo=
+/**
+ * Action `offerlist`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_offerlist(b, sc, info) {
+return json_({ok: true, list: getJson_('OFFERS', [])});
+}

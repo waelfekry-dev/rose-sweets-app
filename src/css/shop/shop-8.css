@@ -1,1 +1,24 @@
-Ci8qIHIxNDM6IG5hcnJvdyBhbHdheXMtdmlzaWJsZSBzZWN0aW9ucyByYWlsIGRvd24gdGhlIGxlZnQgZWRnZSAqLwo6cm9vdHstLXJhaWw6NzJweH0KYm9keXtwYWRkaW5nLWxlZnQ6dmFyKC0tcmFpbCl9CiNzcmFpbHtwb3NpdGlvbjpmaXhlZDtsZWZ0OjA7dG9wOjA7d2lkdGg6dmFyKC0tcmFpbCk7ei1pbmRleDozMDtiYWNrZ3JvdW5kOiNmZmY7CmJvcmRlci1yaWdodDoxcHggc29saWQgI2YwZDdlMjtib3gtc2hhZG93OjJweCAwIDEwcHggcmdiYSgxOCwzMiw3NCwuMDcpOwpvdmVyZmxvdy15OmF1dG87b3ZlcmZsb3cteDpoaWRkZW47LXdlYmtpdC1vdmVyZmxvdy1zY3JvbGxpbmc6dG91Y2g7c2Nyb2xsYmFyLXdpZHRoOm5vbmU7CnBhZGRpbmc6NnB4IDAgMTBweDtkaXNwbGF5OmZsZXg7ZmxleC1kaXJlY3Rpb246Y29sdW1uO2dhcDoxcHh9CiNzcmFpbDo6LXdlYmtpdC1zY3JvbGxiYXJ7ZGlzcGxheTpub25lfQojc3JhaWwgLnNybHtkaXNwbGF5OmZsZXg7ZmxleC1kaXJlY3Rpb246Y29sdW1uO2FsaWduLWl0ZW1zOmNlbnRlcjtnYXA6NHB4O3dpZHRoOjEwMCU7YmFja2dyb3VuZDpub25lO2JvcmRlcjowOwpwYWRkaW5nOjdweCAzcHg7Y3Vyc29yOnBvaW50ZXI7Ym9yZGVyLXJhZGl1czoxMHB4O2ZvbnQtZmFtaWx5OmluaGVyaXR9CiNzcmFpbCAuc3JsLm9ue2JhY2tncm91bmQ6I2ZkZWVmNH0KI2xhbmRzcmNoe21hcmdpbjoycHggMTJweCA2cHg7cGFkZGluZzowIDEycHh9CiNsYW5kc3JjaCBpbnB1dHtwYWRkaW5nOjhweCAwO2ZvbnQtc2l6ZToxMy41cHh9CiNzcmFpbCAuc3JsaW17d2lkdGg6NTJweDtoZWlnaHQ6NTJweDtib3JkZXItcmFkaXVzOjEycHg7b3ZlcmZsb3c6aGlkZGVuO2JhY2tncm91bmQ6I2Y2ZWFmMDsKZGlzcGxheTpmbGV4O2FsaWduLWl0ZW1zOmNlbnRlcjtqdXN0aWZ5LWNvbnRlbnQ6Y2VudGVyO2JveC1zaGFkb3c6aW5zZXQgMCAwIDAgMXB4ICNlYWRiZTN9CiNzcmFpbCAuc3JsaW0gaW1ne3dpZHRoOjEwMCU7aGVpZ2h0OjEwMCU7b2JqZWN0LWZpdDpjb3ZlcjtkaXNwbGF5OmJsb2NrfQojc3JhaWwgLnNybG5te2ZvbnQtc2l6ZToxMHB4O2xpbmUtaGVpZ2h0OjEuMjU7Y29sb3I6IzViMmEzZDt0ZXh0LWFsaWduOmNlbnRlcjtmb250LXdlaWdodDo3MDA7CmRpc3BsYXk6LXdlYmtpdC1ib3g7LXdlYmtpdC1saW5lLWNsYW1wOjI7LXdlYmtpdC1ib3gtb3JpZW50OnZlcnRpY2FsO292ZXJmbG93OmhpZGRlbjsKd2lkdGg6MTAwJTttYXgtd2lkdGg6MTAwJTt3b3JkLWJyZWFrOm5vcm1hbDtvdmVyZmxvdy13cmFwOm5vcm1hbDtoeXBoZW5zOm5vbmU7cGFkZGluZzowIDJweDt0ZXh0LW92ZXJmbG93OmVsbGlwc2lzfQojc3JhaWwgLnNybC5vbiAuc3Jsbm17Y29sb3I6dmFyKC0tYnJhbmQsIzhmMWQ0OSl9Ci8qIGtlZXAgZml4ZWQgY2hyb21lIGNsZWFyIG9mIHRoZSByYWlsICovCiNtdXNie2xlZnQ6Y2FsYyh2YXIoLS1yYWlsKSArIDIwcHgpIWltcG9ydGFudH0KI3BheWJhcntsZWZ0OnZhcigtLXJhaWwpIWltcG9ydGFudH0K
+
+/* r143: narrow always-visible sections rail down the left edge */
+:root{--rail:72px}
+body{padding-left:var(--rail)}
+#srail{position:fixed;left:0;top:0;width:var(--rail);z-index:30;background:#fff;
+border-right:1px solid #f0d7e2;box-shadow:2px 0 10px rgba(18,32,74,.07);
+overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none;
+padding:6px 0 10px;display:flex;flex-direction:column;gap:1px}
+#srail::-webkit-scrollbar{display:none}
+#srail .srl{display:flex;flex-direction:column;align-items:center;gap:4px;width:100%;background:none;border:0;
+padding:7px 3px;cursor:pointer;border-radius:10px;font-family:inherit}
+#srail .srl.on{background:#fdeef4}
+#landsrch{margin:2px 12px 6px;padding:0 12px}
+#landsrch input{padding:8px 0;font-size:13.5px}
+#srail .srlim{width:52px;height:52px;border-radius:12px;overflow:hidden;background:#f6eaf0;
+display:flex;align-items:center;justify-content:center;box-shadow:inset 0 0 0 1px #eadbe3}
+#srail .srlim img{width:100%;height:100%;object-fit:cover;display:block}
+#srail .srlnm{font-size:10px;line-height:1.25;color:#5b2a3d;text-align:center;font-weight:700;
+display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+width:100%;max-width:100%;word-break:normal;overflow-wrap:normal;hyphens:none;padding:0 2px;text-overflow:ellipsis}
+#srail .srl.on .srlnm{color:var(--brand,#8f1d49)}
+/* keep fixed chrome clear of the rail */
+#musb{left:calc(var(--rail) + 20px)!important}
+#paybar{left:var(--rail)!important}

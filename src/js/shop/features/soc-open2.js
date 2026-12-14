@@ -1,1 +1,26 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3Avc29jLW9wZW4yJywgZnVuY3Rpb24gKCkgewoKZnVuY3Rpb24gc29jT3BlbjIoKXt0cnl7CiAgdmFyIGVsPSQoJ3NvY21sJyk7CiAgaWYoZWwpewogICAgZWwudGV4dENvbnRlbnQ9Jyc7CiAgICB2YXIgTD13aW5kb3cuX19TT0N8fFtdLHJvd3M9W107CiAgICBpZih0eXBlb2YgTD09PSdzdHJpbmcnKXt2YXIgcmU9LzxhW14+XSpocmVmPSIoW14iXSspIltePl0qPihbXjxdKik8XC9hPi9naSxtO3doaWxlKChtPXJlLmV4ZWMoTCkpKXJvd3MucHVzaCh7cDonJyx1Om1bMV0sdDptWzJdfSl9CiAgICBlbHNlIGlmKE9iamVjdC5wcm90b3R5cGUudG9TdHJpbmcuY2FsbChMKT09PSdbb2JqZWN0IEFycmF5XScpe0wuZm9yRWFjaChmdW5jdGlvbih4KXtpZih4JiZ0eXBlb2YgeC51PT09J3N0cmluZycmJngudS5pbmRleE9mKCdodHRwJyk9PT0wKXJvd3MucHVzaCh7cDpTdHJpbmcoeC5wfHwnJyksdTp4LnV9KX0pfQogICAgaWYoIXJvd3MubGVuZ3RoKXtlbC5pbm5lckhUTUw9JzxwIGNsYXNzPSJmaW5lIj7ZhdmB2YrYtCDYsdmI2KfYqNi3INiz2YjYtNmK2KfZhCDZhdiq2KfYrdipINiv2YTZiNmC2KrZii48L3A+J30KICAgIHJvd3MuZm9yRWFjaChmdW5jdGlvbihyKXsKICAgICAgdmFyIGE9ZG9jdW1lbnQuY3JlYXRlRWxlbWVudCgnYScpO2EuY2xhc3NOYW1lPSdtbnJvdyc7YS5ocmVmPXIudTthLnRhcmdldD0nX2JsYW5rJzthLnJlbD0nbm9vcGVuZXIgbm9yZWZlcnJlcic7CiAgICAgIGEuc3R5bGUuY3NzVGV4dD0nYmFja2dyb3VuZDojZmZmO2JvcmRlcjoxcHggc29saWQgI2VhZGJlMztjb2xvcjojMTIyMDRhO3RleHQtZGVjb3JhdGlvbjpub25lJzsKICAgICAgdmFyIGljPWRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoJ3NwYW4nKTtpYy5jbGFzc05hbWU9J3NtaWMnOwogICAgICBpZihyLnAmJnR5cGVvZiBTT0NfSUMhPT0ndW5kZWZpbmVkJyYmU09DX0lDW3IucF0pe2ljLmlubmVySFRNTD0nPHN2ZyB2aWV3Qm94PSIwIDAgMjQgMjQiIGFyaWEtaGlkZGVuPSJ0cnVlIj48cGF0aCBkPSInK1NPQ19JQ1tyLnBdKyciLz48L3N2Zz4nO2ljLnN0eWxlLmJhY2tncm91bmQ9KHR5cGVvZiBTT0NfQ08hPT0ndW5kZWZpbmVkJyYmU09DX0NPW3IucF0pfHwnIzhmMWQ0OSd9CiAgICAgIGVsc2V7aWMudGV4dENvbnRlbnQ9J1x1ZDgzZFx1ZGQxNyc7aWMuc3R5bGUuYmFja2dyb3VuZD0nIzhmMWQ0OSd9CiAgICAgIHZhciBubUVsPWRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoJ3NwYW4nKTtubUVsLmNsYXNzTmFtZT0nc21ubSc7CiAgICAgIHZhciBsYWI9ci50fHwoKHR5cGVvZiBTT0NfTEIhPT0ndW5kZWZpbmVkJyYmU09DX0xCW3IucF0pfHxyLnB8fCfYsdin2KjYtycpO25tRWwudGV4dENvbnRlbnQ9bGFiOwogICAgICB2YXIgYXI9ZG9jdW1lbnQuY3JlYXRlRWxlbWVudCgnaScpO2FyLnRleHRDb250ZW50PSdcdTIwM2EnOwogICAgICBhLmFwcGVuZENoaWxkKGljKTthLmFwcGVuZENoaWxkKG5tRWwpO2EuYXBwZW5kQ2hpbGQoYXIpOwogICAgICBlbC5hcHBlbmRDaGlsZChhKTsKICAgIH0pOwogIH0KfWNhdGNoKGUpe31uYXZPcGVuUGFnZSgnc29jbScpO3BhZ2UoJ3NvY20nKX0KcmV0dXJuIFtzb2NPcGVuMl07Cn0pOwo=
+RoseApp.module('shop/soc-open2', function () {
+
+function socOpen2(){try{
+  var el=$('socml');
+  if(el){
+    el.textContent='';
+    var L=window.__SOC||[],rows=[];
+    if(typeof L==='string'){var re=/<a[^>]*href="([^"]+)"[^>]*>([^<]*)<\/a>/gi,m;while((m=re.exec(L)))rows.push({p:'',u:m[1],t:m[2]})}
+    else if(Object.prototype.toString.call(L)==='[object Array]'){L.forEach(function(x){if(x&&typeof x.u==='string'&&x.u.indexOf('http')===0)rows.push({p:String(x.p||''),u:x.u})})}
+    if(!rows.length){el.innerHTML='<p class="fine">مفيش روابط سوشيال متاحة دلوقتي.</p>'}
+    rows.forEach(function(r){
+      var a=document.createElement('a');a.className='mnrow';a.href=r.u;a.target='_blank';a.rel='noopener noreferrer';
+      a.style.cssText='background:#fff;border:1px solid #eadbe3;color:#12204a;text-decoration:none';
+      var ic=document.createElement('span');ic.className='smic';
+      if(r.p&&typeof SOC_IC!=='undefined'&&SOC_IC[r.p]){ic.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+SOC_IC[r.p]+'"/></svg>';ic.style.background=(typeof SOC_CO!=='undefined'&&SOC_CO[r.p])||'#8f1d49'}
+      else{ic.textContent='\ud83d\udd17';ic.style.background='#8f1d49'}
+      var nmEl=document.createElement('span');nmEl.className='smnm';
+      var lab=r.t||((typeof SOC_LB!=='undefined'&&SOC_LB[r.p])||r.p||'رابط');nmEl.textContent=lab;
+      var ar=document.createElement('i');ar.textContent='\u203a';
+      a.appendChild(ic);a.appendChild(nmEl);a.appendChild(ar);
+      el.appendChild(a);
+    });
+  }
+}catch(e){}navOpenPage('socm');page('socm')}
+return [socOpen2];
+});

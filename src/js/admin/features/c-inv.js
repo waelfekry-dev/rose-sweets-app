@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2MtaW52JywgZnVuY3Rpb24gKCkgewoKYXN5bmMgZnVuY3Rpb24gY0ludihpZCl7aWYoIWNvbmZpcm0oJ9mD2YjYryDYrNiv2YrYryDYqNmK2LfZhNmR2Lkg2KfZhNi02K7YtSDYr9mHINmF2YYg2KPYrNmH2LLYqtmHLiDZhdiq2KPZg9iv2J8nKSlyZXR1cm47Y29uc3Qgcj1hd2FpdCBhcGlQb3N0KHthY3Rpb246J2FjY3RyZWludml0ZScsdG9rZW46dG9rKCksaWR9KTtpZihyJiZyLm9rKXthd2FpdCBhY21PcGVuKCk7Y1Nob3coci5wZW5kaW5nLCcnKX1lbHNlICQoJ2NfZXJyJykudGV4dENvbnRlbnQ9YWVycihyKX0KcmV0dXJuIFtjSW52XTsKfSk7Cg==
+RoseApp.module('admin/c-inv', function () {
+
+async function cInv(id){if(!confirm('كود جديد بيطلّع الشخص ده من أجهزته. متأكد؟'))return;const r=await apiPost({action:'acctreinvite',token:tok(),id});if(r&&r.ok){await acmOpen();cShow(r.pending,'')}else $('c_err').textContent=aerr(r)}
+return [cInv];
+});

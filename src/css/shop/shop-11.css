@@ -1,1 +1,12 @@
-Ci8qIHIxNTI6IHNob3AtYXBwIHN0eWxlIGRyYXdlciDigJQg2KfZhNij2YLYs9in2YUgYWNjb3JkaW9uICsg2KfZhNil2LnYr9in2K/Yp9iqL9in2YTYttio2Lcv2KfZhNiv2LnZhS/Ys9mI2LTZhCDZhdmK2K/ZitinICovCiNtbnUgLm1ucm93e2Rpc3BsYXk6ZmxleDthbGlnbi1pdGVtczpjZW50ZXI7anVzdGlmeS1jb250ZW50OnNwYWNlLWJldHdlZW47Z2FwOjEwcHg7d2lkdGg6MTAwJTtiYWNrZ3JvdW5kOiNmZmZmZmYxNDsKYm9yZGVyOjFweCBzb2xpZCAjZmZmZmZmMjI7Ym9yZGVyLXJhZGl1czoxMnB4O3BhZGRpbmc6MTFweCAxM3B4O21hcmdpbjo3cHggMDtjb2xvcjojZmZmO2ZvbnQtZmFtaWx5OmluaGVyaXQ7CmZvbnQtc2l6ZToxNC41cHg7Zm9udC13ZWlnaHQ6ODAwO2N1cnNvcjpwb2ludGVyOy13ZWJraXQtdGFwLWhpZ2hsaWdodC1jb2xvcjp0cmFuc3BhcmVudDt0ZXh0LWFsaWduOnJpZ2h0fQojbW51IC5tbnJvdyBpe2ZvbnQtc3R5bGU6bm9ybWFsO2NvbG9yOiNmZmQ5N2E7Zm9udC1zaXplOjEzcHh9CiNtbnUgLm1ucm93IHNtYWxse2NvbG9yOiNmZmUwOGE7Zm9udC13ZWlnaHQ6NzAwO2ZvbnQtc2l6ZToxMS41cHh9CiNtbnUgI21udWwgYnV0dG9ue2Rpc3BsYXk6ZmxleDthbGlnbi1pdGVtczpjZW50ZXI7anVzdGlmeS1jb250ZW50OnNwYWNlLWJldHdlZW47Z2FwOjEwcHg7d2lkdGg6MTAwJTtiYWNrZ3JvdW5kOiNmZmZmZmYxMDsKYm9yZGVyOjFweCBzb2xpZCAjZmZmZmZmMWY7Ym9yZGVyLXJhZGl1czoxMXB4O3BhZGRpbmc6OXB4IDEycHg7bWFyZ2luOjZweCAwO2NvbG9yOiNmZmY7Zm9udC1mYW1pbHk6aW5oZXJpdDtmb250LXNpemU6MTMuNXB4O2N1cnNvcjpwb2ludGVyfQojbW51ICNtbnVsIGJ1dHRvbi5vbntiYWNrZ3JvdW5kOiNmNWM1NDI7Y29sb3I6IzJhMTMzMDtib3JkZXItY29sb3I6I2Y1YzU0Mn0KI21udSAjbW51bCBidXR0b24gc21hbGx7Y29sb3I6I2ZmZTA4YTtmb250LXdlaWdodDo3MDA7Zm9udC1zaXplOjExcHh9CiNtbnUgI21udWwgYnV0dG9uLm9uIHNtYWxse2NvbG9yOiM1YTJhM2R9Cg==
+
+/* r152: shop-app style drawer — الأقسام accordion + الإعدادات/الضبط/الدعم/سوشل ميديا */
+#mnu .mnrow{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;background:#ffffff14;
+border:1px solid #ffffff22;border-radius:12px;padding:11px 13px;margin:7px 0;color:#fff;font-family:inherit;
+font-size:14.5px;font-weight:800;cursor:pointer;-webkit-tap-highlight-color:transparent;text-align:right}
+#mnu .mnrow i{font-style:normal;color:#ffd97a;font-size:13px}
+#mnu .mnrow small{color:#ffe08a;font-weight:700;font-size:11.5px}
+#mnu #mnul button{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;background:#ffffff10;
+border:1px solid #ffffff1f;border-radius:11px;padding:9px 12px;margin:6px 0;color:#fff;font-family:inherit;font-size:13.5px;cursor:pointer}
+#mnu #mnul button.on{background:#f5c542;color:#2a1330;border-color:#f5c542}
+#mnu #mnul button small{color:#ffe08a;font-weight:700;font-size:11px}
+#mnu #mnul button.on small{color:#5a2a3d}

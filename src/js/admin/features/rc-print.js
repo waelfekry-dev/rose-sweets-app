@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL3JjLXByaW50JywgZnVuY3Rpb24gKCkgewoKZnVuY3Rpb24gcmNQcmludCgpe3ZhciBtPSQoJ3JjcG0nKTttLnRleHRDb250ZW50PScnO2lmKHdpbmRvdy5OYXRpdmUmJk5hdGl2ZS5wcmludFBhZ2Upe3RyeXtOYXRpdmUucHJpbnRQYWdlKCdJbnZvaWNlJyk7cmV0dXJufWNhdGNoKGUpe319dHJ5e3dpbmRvdy5wcmludCgpfWNhdGNoKGUpe31zZXRUaW1lb3V0KGZ1bmN0aW9uKCl7bS50ZXh0Q29udGVudD0n2KfZhNi32KjYp9i52Kkg2KfZhNmF2KjYp9i02LHYqSDZhdi0INmF2K/YudmI2YXYqSDYrNmI2Ycg2KfZhNiq2LfYqNmK2YIg2LnZhNmJINio2LnYtiDYp9mE2YXZiNio2KfZitmE2KfYqi4g2KfYs9iq2K7Yr9mFIMKr2LTYp9ix2YMg2KfZhNmB2KfYqtmI2LHYqcK7Lid9LDcwMCl9CnJldHVybiBbcmNQcmludF07Cn0pOwo=
+RoseApp.module('admin/rc-print', function () {
+
+function rcPrint(){var m=$('rcpm');m.textContent='';if(window.Native&&Native.printPage){try{Native.printPage('Invoice');return}catch(e){}}try{window.print()}catch(e){}setTimeout(function(){m.textContent='الطباعة المباشرة مش مدعومة جوه التطبيق على بعض الموبايلات. استخدم «شارك الفاتورة».'},700)}
+return [rcPrint];
+});

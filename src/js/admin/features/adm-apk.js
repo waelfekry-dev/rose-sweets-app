@@ -1,1 +1,10 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2FkbS1hcGsnLCBmdW5jdGlvbiAoKSB7CgpmdW5jdGlvbiBhcHBDdXIoKXt0cnl7cmV0dXJuIHdpbmRvdy5OYXRpdmUmJk5hdGl2ZS5hcHBWZXI/TnVtYmVyKE5hdGl2ZS5hcHBWZXIoKSl8fDA6MH1jYXRjaChlKXtyZXR1cm4gMH19Cgphc3luYyBmdW5jdGlvbiBhZG1BcGsoKXtjb25zdCBiPSQoJ2F1cGInKSxtPSQoJ2F1cG0nKTtiLmRpc2FibGVkPXRydWU7bS50ZXh0Q29udGVudD0n2KjZitis2YrYqCDYqNmK2KfZhtin2Kog2KLYrtixINmG2LPYrtipLi4uJzt0cnl7YXdhaXQgcmVmcmVzaCgpfWNhdGNoKGUpe30KYi5kaXNhYmxlZD1mYWxzZTthcGtGaWxsKCk7aWYoIUFQUE1FVEEpe20udGV4dENvbnRlbnQ9J9mF2YHZiti0INin2KrYtdin2YQg2KjYp9mE2YbYqiDYr9mE2YjZgtiq2YouINis2LHZkdioINiq2KfZhtmKLic7cmV0dXJufQpjb25zdCBjdXI9YXBwQ3VyKCk7aWYoY3VyJiZBUFBNRVRBLmNvZGU8PWN1ciYmIXdpbmRvdy5fYXBrMil7d2luZG93Ll9hcGsyPTE7bS50ZXh0Q29udGVudD0n2KXZhtiqINi52YTZiSDYotiu2LEg2YbYs9iu2KkgKNmD2YjYryAnK2N1cisnKS4g2KfYtti62Lcg2KrYp9mG2Yog2YTZiCDYudin2YrYsiDYqtit2YXZkdmE2YfYpyDZhdmGINis2K/ZitivLic7cmV0dXJufQptLnRleHRDb250ZW50PSfYqNmK2KrYrdmF2ZHZhCDYp9mE2KrYt9io2YrZgi4uLiDZhNmF2Kcg2YrYrtmE2LUg2KfYtti62Lcg2KrYq9io2YrYqi4nO2lmKHdpbmRvdy5OYXRpdmUmJk5hdGl2ZS5pbnN0YWxsQXBrKXt0cnl7TmF0aXZlLmluc3RhbGxBcGsoYXBrVXJsKCkpfWNhdGNoKGUpe20udGV4dENvbnRlbnQ9J9in2YTYqtit2YXZitmEINmB2LTZhC4g2KzYsdmR2Kgg2KrYp9mG2YouJ319ZWxzZSBvcGVuVXJsKGFwa1VybCgpKX0KcmV0dXJuIFthcHBDdXIsIGFkbUFwa107Cn0pOwo=
+RoseApp.module('admin/adm-apk', function () {
+
+function appCur(){try{return window.Native&&Native.appVer?Number(Native.appVer())||0:0}catch(e){return 0}}
+
+async function admApk(){const b=$('aupb'),m=$('aupm');b.disabled=true;m.textContent='بيجيب بيانات آخر نسخة...';try{await refresh()}catch(e){}
+b.disabled=false;apkFill();if(!APPMETA){m.textContent='مفيش اتصال بالنت دلوقتي. جرّب تاني.';return}
+const cur=appCur();if(cur&&APPMETA.code<=cur&&!window._apk2){window._apk2=1;m.textContent='إنت على آخر نسخة (كود '+cur+'). اضغط تاني لو عايز تحمّلها من جديد.';return}
+m.textContent='بيتحمّل التطبيق... لما يخلص اضغط تثبيت.';if(window.Native&&Native.installApk){try{Native.installApk(apkUrl())}catch(e){m.textContent='التحميل فشل. جرّب تاني.'}}else openUrl(apkUrl())}
+return [appCur, admApk];
+});

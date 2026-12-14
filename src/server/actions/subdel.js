@@ -1,1 +1,8 @@
-LyoqCiAqIEFjdGlvbiBgc3ViZGVsYC4KICogUm91dGVyOiBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzIChkaXNwYXRjaCB0YWJsZSkuCiAqLwpmdW5jdGlvbiBhY3Rfc3ViZGVsKGIsIHNjLCBpbmZvKSB7CnZhciBkcGggPSBub3JtUGhvbmVfKGIucGhvbmUpLCBkbCA9IGdldEpzb25fKCdTVUJTJywgW10pLmZpbHRlcihmdW5jdGlvbiAoeCkgeyByZXR1cm4geC5wICE9PSBkcGg7IH0pOwogICAgICBzZXRKc29uXygnU1VCUycsIGRsKTsgcmV0dXJuIGpzb25fKHtvazogdHJ1ZSwgc3ViczogZGx9KTsKfQo=
+/**
+ * Action `subdel`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_subdel(b, sc, info) {
+var dph = normPhone_(b.phone), dl = getJson_('SUBS', []).filter(function (x) { return x.p !== dph; });
+      setJson_('SUBS', dl); return json_({ok: true, subs: dl});
+}

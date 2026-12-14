@@ -1,1 +1,7 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL3Nob3Atc2F2ZScsIGZ1bmN0aW9uICgpIHsKCmFzeW5jIGZ1bmN0aW9uIHNob3BTYXZlKGJ0bil7Y29uc3QgbT0kKCdzaG9wX21zZycpO2J0bi5kaXNhYmxlZD10cnVlO20udGV4dENvbnRlbnQ9J9io2YrYrdmB2LguLi4nO2NvbnN0IHI9YXdhaXQgYXBpUG9zdCh7YWN0aW9uOidzZXRzaG9wJyx0b2tlbjp0b2soKSxuYW1lOiQoJ3Nob3BfbmFtZScpLnZhbHVlLnRyaW0oKSx3aGF0c2FwcDokKCdzaG9wX3dhJykudmFsdWUudHJpbSgpfSk7YnRuLmRpc2FibGVkPWZhbHNlO20udGV4dENvbnRlbnQ9ciYmci5vaz8n2KfYqtit2YHYuNiqLiDYqNiq2LjZh9ixINmB2Yog2KfZhNiq2LfYqNmK2YIg2KjYudivINij2YjZhCDYqtit2K/ZitirLic6KHImJnIuZXJyb3I9PT0nd2hhdHNhcHAnPyfYsdmC2YUg2KfZhNmI2KfYqtiz2KfYqCDYutmE2LcnOifYrdi12YQg2K7Yt9ij2Iwg2KzYsdmR2Kgg2KrYp9mG2YonKTtpZihyJiZyLm9rKXtjb25zdCBzPXNob3BGcm9tMigkKCdzaG9wX25hbWUnKS52YWx1ZS50cmltKCksJCgnc2hvcF93YScpLnZhbHVlLnRyaW0oKSk7U0hPUC5uYW1lPXMubmFtZXx8U0hPUC5uYW1lOyQoJ3QnKS50ZXh0Q29udGVudD1TSE9QLm5hbWV9fQoKZnVuY3Rpb24gc2hvcEZyb20yKG4sdyl7cmV0dXJue25hbWU6bix3aGF0c2FwcDp3fX0KcmV0dXJuIFtzaG9wU2F2ZSwgc2hvcEZyb20yXTsKfSk7Cg==
+RoseApp.module('admin/shop-save', function () {
+
+async function shopSave(btn){const m=$('shop_msg');btn.disabled=true;m.textContent='بيحفظ...';const r=await apiPost({action:'setshop',token:tok(),name:$('shop_name').value.trim(),whatsapp:$('shop_wa').value.trim()});btn.disabled=false;m.textContent=r&&r.ok?'اتحفظت. بتظهر في التطبيق بعد أول تحديث.':(r&&r.error==='whatsapp'?'رقم الواتساب غلط':'حصل خطأ، جرّب تاني');if(r&&r.ok){const s=shopFrom2($('shop_name').value.trim(),$('shop_wa').value.trim());SHOP.name=s.name||SHOP.name;$('t').textContent=SHOP.name}}
+
+function shopFrom2(n,w){return{name:n,whatsapp:w}}
+return [shopSave, shopFrom2];
+});

@@ -1,1 +1,4 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2FkbWluLWVudGVyJywgZnVuY3Rpb24gKCkgewpmdW5jdGlvbiBhZG1pbkVudGVyKCl7d2luZG93Ll9fcGs9MTtwaW5PcGVuKCl9CnJldHVybiBbYWRtaW5FbnRlcl07Cn0pOwo=
+RoseApp.module('admin/admin-enter', function () {
+function adminEnter(){window.__pk=1;pinOpen()}
+return [adminEnter];
+});

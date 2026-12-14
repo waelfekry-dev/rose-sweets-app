@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2Fubi1vcGVuJywgZnVuY3Rpb24gKCkgewoKYXN5bmMgZnVuY3Rpb24gYW5uT3Blbigpe3NvY09wZW4oKTtjb25zdCB0PVNIT1AuYXBpVXJsP2F3YWl0IGFwaUdldCgpOm51bGw7QU5OTD1bXTt0cnl7Y29uc3Qgaj10JiZKU09OLnBhcnNlKHQpLGE9aiYmai5hbm47aWYoYSYmQXJyYXkuaXNBcnJheShhLmxpc3QpKUFOTkw9YS5saXN0LnNsaWNlKCk7ZWxzZSBpZihhJiZhLnRleHQpQU5OTD1bYS50ZXh0XX1jYXRjaChlKXt9YW5uRHJhdygpfQpyZXR1cm4gW2Fubk9wZW5dOwp9KTsK
+RoseApp.module('admin/ann-open', function () {
+
+async function annOpen(){socOpen();const t=SHOP.apiUrl?await apiGet():null;ANNL=[];try{const j=t&&JSON.parse(t),a=j&&j.ann;if(a&&Array.isArray(a.list))ANNL=a.list.slice();else if(a&&a.text)ANNL=[a.text]}catch(e){}annDraw()}
+return [annOpen];
+});

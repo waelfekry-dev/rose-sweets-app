@@ -1,1 +1,33 @@
-ewogInBhZ2UiOiAiYWRtaW4iLAogImNzcyI6IFsKICB7CiAgICJmaWxlIjogImFkbWluL2FkbWluLTEuY3NzIiwKICAgImF0dHJzIjogIiIKICB9LAogIHsKICAgImZpbGUiOiAiYWRtaW4vYWRtaW4tMi5jc3MiLAogICAiYXR0cnMiOiAiIgogIH0sCiAgewogICAiZmlsZSI6ICJhZG1pbi9hZG1pbi0zLmNzcyIsCiAgICJhdHRycyI6ICIiCiAgfSwKICB7CiAgICJmaWxlIjogImFkbWluL2FkbWluLTQuY3NzIiwKICAgImF0dHJzIjogIiIKICB9LAogIHsKICAgImZpbGUiOiAiYWRtaW4vYWRtaW4tNS5jc3MiLAogICAiYXR0cnMiOiAiIgogIH0sCiAgewogICAiZmlsZSI6ICJhZG1pbi9hZG1pbi02LmNzcyIsCiAgICJhdHRycyI6ICIiCiAgfSwKICB7CiAgICJmaWxlIjogImFkbWluLzk5LXRoZW1lLmNzcyIsCiAgICJhdHRycyI6ICIiCiAgfQogXQp9
+{
+ "page": "admin",
+ "css": [
+  {
+   "file": "admin/admin-1.css",
+   "attrs": ""
+  },
+  {
+   "file": "admin/admin-2.css",
+   "attrs": ""
+  },
+  {
+   "file": "admin/admin-3.css",
+   "attrs": ""
+  },
+  {
+   "file": "admin/admin-4.css",
+   "attrs": ""
+  },
+  {
+   "file": "admin/admin-5.css",
+   "attrs": ""
+  },
+  {
+   "file": "admin/admin-6.css",
+   "attrs": ""
+  },
+  {
+   "file": "admin/99-theme.css",
+   "attrs": ""
+  }
+ ]
+}

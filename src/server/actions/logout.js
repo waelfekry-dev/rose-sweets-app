@@ -1,1 +1,10 @@
-LyoqCiAqIEFjdGlvbiBgbG9nb3V0YC4KICogUm91dGVyOiBzcmMvc2VydmVyLzc1LWFwaS1wb3N0LmpzIChkaXNwYXRjaCB0YWJsZSkuCiAqLwpmdW5jdGlvbiBhY3RfbG9nb3V0KGIsIHNjLCBpbmZvKSB7CnZhciBoaCA9IGhhc2hfKGIudG9rZW4pOwogICAgICBzZXRKc29uXygnVE9LRU5TJywgZ2V0SnNvbl8oJ1RPS0VOUycsIFtdKS5maWx0ZXIoZnVuY3Rpb24gKHgpIHsgcmV0dXJuIHguaCAhPT0gaGg7IH0pKTsKICAgICAgcHVzaFVucmVnXyhoaCk7CiAgICAgIHJldHVybiBqc29uXyh7b2s6IHRydWV9KTsKfQo=
+/**
+ * Action `logout`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_logout(b, sc, info) {
+var hh = hash_(b.token);
+      setJson_('TOKENS', getJson_('TOKENS', []).filter(function (x) { return x.h !== hh; }));
+      pushUnreg_(hh);
+      return json_({ok: true});
+}

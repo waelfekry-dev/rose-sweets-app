@@ -1,1 +1,17 @@
-LyoqCiAqIEFjdGlvbiBgY291cmllcmFkZGAuCiAqIFJvdXRlcjogc3JjL3NlcnZlci83NS1hcGktcG9zdC5qcyAoZGlzcGF0Y2ggdGFibGUpLgogKi8KZnVuY3Rpb24gYWN0X2NvdXJpZXJhZGQoYiwgc2MsIGluZm8pIHsKaWYgKHNjICE9PSAnZnVsbCcpIHJldHVybiBqc29uXyh7b2s6IGZhbHNlLCBlcnJvcjogJ3Njb3BlJ30pOwogICAgICB2YXIgZG5hbWUgPSBTdHJpbmcoYi5uYW1lIHx8ICcnKS5yZXBsYWNlKC9ccysvZywgJyAnKS50cmltKCkuc2xpY2UoMCwgMzApOwogICAgICBpZiAoZG5hbWUubGVuZ3RoIDwgMikgcmV0dXJuIGpzb25fKHtvazogZmFsc2UsIGVycm9yOiAnbmFtZSd9KTsKICAgICAgdmFyIGRwaCA9IG5vcm1QaG9uZV8oU3RyaW5nKGIucGhvbmUgfHwgJycpKTsKICAgICAgdmFyIGRsID0gY291cmllcnNfKCksIGRjb2RlID0gU3RyaW5nKGIuY29kZSB8fCAnJykucmVwbGFjZSgvW14wLTldL2csICcnKTsKICAgICAgaWYgKGRjb2RlICYmIChkY29kZS5sZW5ndGggPCA0IHx8IGRjb2RlLmxlbmd0aCA+IDgpKSByZXR1cm4ganNvbl8oe29rOiBmYWxzZSwgZXJyb3I6ICdjb2RlJ30pOwogICAgICBpZiAoIWRjb2RlKSB7IGRvIHsgZGNvZGUgPSBTdHJpbmcoTWF0aC5mbG9vcigxMDAwMDAgKyBNYXRoLnJhbmRvbSgpICogOTAwMDAwKSk7IH0gd2hpbGUgKCFjb3VyaWVyQ29kZUZyZWVfKGRsLCBkY29kZSkpOyB9CiAgICAgIGlmICghY291cmllckNvZGVGcmVlXyhkbCwgZGNvZGUpKSByZXR1cm4ganNvbl8oe29rOiBmYWxzZSwgZXJyb3I6ICdjb2RldXNlZCd9KTsKICAgICAgdmFyIGRjID0ge2lkOiAnZCcgKyBub3dfKCkudG9TdHJpbmcoMzYpICsgTWF0aC5mbG9vcihNYXRoLnJhbmRvbSgpICogNDY2NTYpLnRvU3RyaW5nKDM2KSwgbmFtZTogZG5hbWUsIHBob25lOiBkcGgsIGNvZGU6IGRjb2RlLCBvbjogdHJ1ZSwgdDogbm93XygpfTsKICAgICAgZGwucHVzaChkYyk7IHNhdmVDb3VyaWVyc18oZGwpOwogICAgICByZXR1cm4ganNvbl8oe29rOiB0cnVlLCBjb3VyaWVyOiB7aWQ6IGRjLmlkLCBuYW1lOiBkYy5uYW1lLCBwaG9uZTogZGMucGhvbmUsIGNvZGU6IGRjLmNvZGUsIG9uOiB0cnVlfX0pOwp9Cg==
+/**
+ * Action `courieradd`.
+ * Router: src/server/75-api-post.js (dispatch table).
+ */
+function act_courieradd(b, sc, info) {
+if (sc !== 'full') return json_({ok: false, error: 'scope'});
+      var dname = String(b.name || '').replace(/\s+/g, ' ').trim().slice(0, 30);
+      if (dname.length < 2) return json_({ok: false, error: 'name'});
+      var dph = normPhone_(String(b.phone || ''));
+      var dl = couriers_(), dcode = String(b.code || '').replace(/[^0-9]/g, '');
+      if (dcode && (dcode.length < 4 || dcode.length > 8)) return json_({ok: false, error: 'code'});
+      if (!dcode) { do { dcode = String(Math.floor(100000 + Math.random() * 900000)); } while (!courierCodeFree_(dl, dcode)); }
+      if (!courierCodeFree_(dl, dcode)) return json_({ok: false, error: 'codeused'});
+      var dc = {id: 'd' + now_().toString(36) + Math.floor(Math.random() * 46656).toString(36), name: dname, phone: dph, code: dcode, on: true, t: now_()};
+      dl.push(dc); saveCouriers_(dl);
+      return json_({ok: true, courier: {id: dc.id, name: dc.name, phone: dc.phone, code: dc.code, on: true}});
+}

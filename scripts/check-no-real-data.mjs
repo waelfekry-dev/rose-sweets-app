@@ -1,1 +1,51 @@
-IyEvdXNyL2Jpbi9lbnYgbm9kZQovKioKICogRmFpbHMgdGhlIGJ1aWxkIGlmIHJlYWwgZGF0YSBsZWFrcyBpbnRvIHRoZSByZXBvc2l0b3J5LgogKiBUaGUgcHVibGljIGNvcHkgY2FycmllcyBjb2RlIG9ubHk6IG5vIHBob25lIG51bWJlcnMsIGN1c3RvbWVyIG5hbWVzLCBpdGVtIHByaWNlcywKICogRHJpdmUgZmlsZSBpZHMsIGRlcGxveW1lbnQgaWRzLCBrZXlzIG9yIHByaXZhdGUgbGlua3MuCiAqLwppbXBvcnQgZnMgZnJvbSAnbm9kZTpmcyc7CmltcG9ydCBwYXRoIGZyb20gJ25vZGU6cGF0aCc7CmltcG9ydCB7IGZpbGVVUkxUb1BhdGggfSBmcm9tICdub2RlOnVybCc7Cgpjb25zdCBST09UID0gcGF0aC5yZXNvbHZlKHBhdGguZGlybmFtZShmaWxlVVJMVG9QYXRoKGltcG9ydC5tZXRhLnVybCkpLCAnLi4nKTsKY29uc3QgU0tJUCA9IG5ldyBTZXQoWydub2RlX21vZHVsZXMnLCAnZGlzdCcsICcuZ2l0J10pOwpjb25zdCBTRUxGID0gJ3NjcmlwdHMvY2hlY2stbm8tcmVhbC1kYXRhLm1qcyc7CmNvbnN0IEZJTEVTID0gL1wuKGpzfG1qc3xqc29ufGh0bWx8Y3NzfG1kfHltbHx5YW1sfHR4dCkkLzsKY29uc3QgUlVMRVMgPSBbCiAgWydFZ3lwdGlhbiBtb2JpbGUgbnVtYmVyJywgLyg/PCFcZCkwMVswMTI1XVxkezh9KD8hXGQpL2csIG0gPT4gbSA9PT0gJzAxMDAwMDAwMDAwJyB8fCBtID09PSAnMDEwMTIzNDU2NzgnXSwKICBbJ2VtYWlsIGFkZHJlc3MnLCAvW1x3ListXStAW1x3LV0rXC5bYS16XXsyLH0vZ2ksIG0gPT4gL0BleGFtcGxlXC4oY29tfHRlc3QpJC9pLnRlc3QobSldLAogIFsnQXBwcyBTY3JpcHQgZGVwbG95bWVudCBpZCcsIC9cYkFLZnljYltBLVphLXowLTlfLV17MTAsfS9nLCAoKSA9PiBmYWxzZV0sCiAgWydEcml2ZSBmaWxlIGlkJywgLyg/PCFbQS1aYS16MC05Xy1dKTFbQS1aYS16MC05Xy1dezMyfSg/IVtBLVphLXowLTlfLV0pL2csICgpID0+IGZhbHNlXSwKICBbJ0dvb2dsZSBBUEkga2V5JywgL0FJemFbMC05QS1aYS16Xy1dezM1fS9nLCAoKSA9PiBmYWxzZV0sCiAgWydwcml2YXRlIGtleScsIC8tLS0tLUJFR0lOIFtBLVogXSpQUklWQVRFIEtFWS0tLS0tL2csIG0gPT4gbSA9PT0gJy0tLS0tQkVHSU4gUFJJVkFURSBLRVktLS0tLSddLAogIFsnc2hvcnQgbGluaycsIC9pc1wuZ2RcLy9nLCAoKSA9PiBmYWxzZV0sCiAgWydyZWFsIHNvY2lhbCBoYW5kbGUnLCAvcm9zZW1ldGVsZGViYXxyb3NlXC5zd2VldHM0My9naSwgKCkgPT4gZmFsc2VdLApdOwoKY29uc3QgZmluZGluZ3MgPSBbXTsKZnVuY3Rpb24gd2FsayhkaXIpIHsKICBmb3IgKGNvbnN0IGVudHJ5IG9mIGZzLnJlYWRkaXJTeW5jKGRpciwgeyB3aXRoRmlsZVR5cGVzOiB0cnVlIH0pKSB7CiAgICBpZiAoU0tJUC5oYXMoZW50cnkubmFtZSkpIGNvbnRpbnVlOwogICAgY29uc3QgZnVsbCA9IHBhdGguam9pbihkaXIsIGVudHJ5Lm5hbWUpOwogICAgaWYgKGVudHJ5LmlzRGlyZWN0b3J5KCkpIHsgd2FsayhmdWxsKTsgY29udGludWU7IH0KICAgIGlmICghRklMRVMudGVzdChlbnRyeS5uYW1lKSkgY29udGludWU7CiAgICBjb25zdCByZWwgPSBwYXRoLnJlbGF0aXZlKFJPT1QsIGZ1bGwpOwogICAgaWYgKHJlbCA9PT0gU0VMRikgY29udGludWU7CiAgICBjb25zdCB0ZXh0ID0gZnMucmVhZEZpbGVTeW5jKGZ1bGwsICd1dGY4Jyk7CiAgICB0ZXh0LnNwbGl0KCdcbicpLmZvckVhY2goKGxpbmUsIGkpID0+IHsKICAgICAgaWYgKC9eWzAxXXs0MCx9JC8udGVzdChsaW5lLnRyaW0oKSkpIHJldHVybjsKICAgICAgZm9yIChjb25zdCBbbmFtZSwgcmUsIG9rXSBvZiBSVUxFUykgewogICAgICAgIGZvciAoY29uc3QgbSBvZiBsaW5lLm1hdGNoQWxsKHJlKSkgaWYgKCFvayhtWzBdKSkgZmluZGluZ3MucHVzaChgJHtyZWx9OiR7aSArIDF9OiAke25hbWV9YCk7CiAgICAgIH0KICAgIH0pOwogIH0KfQp3YWxrKFJPT1QpOwoKaWYgKGZpbmRpbmdzLmxlbmd0aCkgewogIGNvbnNvbGUuZXJyb3IoYHJlYWwgZGF0YSBjaGVjazogJHtmaW5kaW5ncy5sZW5ndGh9IGZpbmRpbmcocylgKTsKICBmb3IgKGNvbnN0IGYgb2YgWy4uLm5ldyBTZXQoZmluZGluZ3MpXS5zbGljZSgwLCA0MCkpIGNvbnNvbGUuZXJyb3IoJyAgLSAnICsgZik7CiAgcHJvY2Vzcy5leGl0KDEpOwp9CmNvbnNvbGUubG9nKCdyZWFsIGRhdGEgY2hlY2s6IG9rIChubyBwaG9uZSBudW1iZXJzLCBpZHMsIGtleXMgb3IgcHJpdmF0ZSBsaW5rcyknKTsK
+#!/usr/bin/env node
+/**
+ * Fails the build if real data leaks into the repository.
+ * The public copy carries code only: no phone numbers, customer names, item prices,
+ * Drive file ids, deployment ids, keys or private links.
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const SKIP = new Set(['node_modules', 'dist', '.git']);
+const SELF = 'scripts/check-no-real-data.mjs';
+const FILES = /\.(js|mjs|json|html|css|md|yml|yaml|txt)$/;
+const RULES = [
+  ['Egyptian mobile number', /(?<!\d)01[0125]\d{8}(?!\d)/g, m => m === '01000000000' || m === '01012345678'],
+  ['email address', /[\w.+-]+@[\w-]+\.[a-z]{2,}/gi, m => /@example\.(com|test)$/i.test(m)],
+  ['Apps Script deployment id', /\bAKfycb[A-Za-z0-9_-]{10,}/g, () => false],
+  ['Drive file id', /(?<![A-Za-z0-9_-])1[A-Za-z0-9_-]{32}(?![A-Za-z0-9_-])/g, () => false],
+  ['Google API key', /AIza[0-9A-Za-z_-]{35}/g, () => false],
+  ['private key', /-----BEGIN [A-Z ]*PRIVATE KEY-----/g, m => m === '-----BEGIN PRIVATE KEY-----'],
+  ['short link', /is\.gd\//g, () => false],
+  ['real social handle', /rosemeteldeba|rose\.sweets43/gi, () => false],
+];
+
+const findings = [];
+function walk(dir) {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    if (SKIP.has(entry.name)) continue;
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) { walk(full); continue; }
+    if (!FILES.test(entry.name)) continue;
+    const rel = path.relative(ROOT, full);
+    if (rel === SELF) continue;
+    const text = fs.readFileSync(full, 'utf8');
+    text.split('\n').forEach((line, i) => {
+      if (/^[01]{40,}$/.test(line.trim())) return;
+      for (const [name, re, ok] of RULES) {
+        for (const m of line.matchAll(re)) if (!ok(m[0])) findings.push(`${rel}:${i + 1}: ${name}`);
+      }
+    });
+  }
+}
+walk(ROOT);
+
+if (findings.length) {
+  console.error(`real data check: ${findings.length} finding(s)`);
+  for (const f of [...new Set(findings)].slice(0, 40)) console.error('  - ' + f);
+  process.exit(1);
+}
+console.log('real data check: ok (no phone numbers, ids, keys or private links)');

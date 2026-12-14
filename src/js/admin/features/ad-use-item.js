@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2FkLXVzZS1pdGVtJywgZnVuY3Rpb24gKCkgewoKZnVuY3Rpb24gYWRVc2VJdGVtKCl7QUQuaW1nPScnO0FELmltZ0RhdGE9Jyc7dmFyIG09JCgnYWRfaW1nbXNnJyk7dmFyIGl0PWFkSXRlbShBRC5pdGVtSWQpO20uc3R5bGUuY29sb3I9Jyc7bS50ZXh0Q29udGVudD1pdCYmaXQucGhvdG9zJiZpdC5waG90b3NbMF0/J9mH2YrYs9iq2K7Yr9mFINi12YjYsdipINin2YTYtdmG2YEuJzon2KfZhNi12YbZgSDYr9mHINmF2LQg2LnZhNmK2Ycg2LXZiNix2Kkg4oCUINin2LHZgdi5INi12YjYsdipINmE2YTYpdi52YTYp9mGLic7YWRVcGQoKX0KcmV0dXJuIFthZFVzZUl0ZW1dOwp9KTsK
+RoseApp.module('admin/ad-use-item', function () {
+
+function adUseItem(){AD.img='';AD.imgData='';var m=$('ad_imgmsg');var it=adItem(AD.itemId);m.style.color='';m.textContent=it&&it.photos&&it.photos[0]?'هيستخدم صورة الصنف.':'الصنف ده مش عليه صورة — ارفع صورة للإعلان.';adUpd()}
+return [adUseItem];
+});

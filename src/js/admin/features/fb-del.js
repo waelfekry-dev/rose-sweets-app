@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ2FkbWluL2ZiLWRlbCcsIGZ1bmN0aW9uICgpIHsKCmFzeW5jIGZ1bmN0aW9uIGZiRGVsKGkpe3ZhciB4PUZCTFtpXTtpZigheClyZXR1cm47aWYoIWNvbmZpcm0oJ9iq2YXYs9itINin2YTYsdiz2KfZhNipINiv2YrYnycpKXJldHVybjt2YXIgcj1hd2FpdCBhcGlQb3N0KHthY3Rpb246J2Zic2V0Jyx0b2tlbjp0b2soKSxvcDonZGVsJyxpZHM6W3guaWRdfSk7aWYociYmci5vayl7RkJMPUFycmF5LmlzQXJyYXkoci5pdGVtcyk/ci5pdGVtczpGQkw7ZmJEcmF3KCl9ZWxzZXt2YXIgbT0kKCdmYl9tc2cnKTtpZihtKW0udGV4dENvbnRlbnQ9J9mF2YLYr9ix2YbYp9i0INmG2YXYs9it2YfYpy4nfX0KcmV0dXJuIFtmYkRlbF07Cn0pOwo=
+RoseApp.module('admin/fb-del', function () {
+
+async function fbDel(i){var x=FBL[i];if(!x)return;if(!confirm('تمسح الرسالة دي؟'))return;var r=await apiPost({action:'fbset',token:tok(),op:'del',ids:[x.id]});if(r&&r.ok){FBL=Array.isArray(r.items)?r.items:FBL;fbDraw()}else{var m=$('fb_msg');if(m)m.textContent='مقدرناش نمسحها.'}}
+return [fbDel];
+});

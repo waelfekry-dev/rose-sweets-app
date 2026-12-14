@@ -1,1 +1,5 @@
-Um9zZUFwcC5tb2R1bGUoJ3Nob3AveHQtbW9kZScsIGZ1bmN0aW9uICgpIHsKCmZ1bmN0aW9uIHh0TW9kZShlbCx2KXt2YXIgcnM9ZWwucGFyZW50Tm9kZS5xdWVyeVNlbGVjdG9yQWxsKCdpbnB1dFtuYW1lPXh0X21dJyk7dmFyIHI9cnNbdl07aWYocil7ci5jaGVja2VkPXRydWU7ci5vbmNoYW5nZSYmci5vbmNoYW5nZS5jYWxsKHIpfX0KcmV0dXJuIFt4dE1vZGVdOwp9KTsK
+RoseApp.module('shop/xt-mode', function () {
+
+function xtMode(el,v){var rs=el.parentNode.querySelectorAll('input[name=xt_m]');var r=rs[v];if(r){r.checked=true;r.onchange&&r.onchange.call(r)}}
+return [xtMode];
+});
