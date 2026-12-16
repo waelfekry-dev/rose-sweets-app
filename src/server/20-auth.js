@@ -100,3 +100,13 @@ function tokenScope_(t) { var i = tokenInfo_(t); return i ? i.scope : ''; }
 
 /** Full owner authority only. Every write action uses this, so a read-only orders token can never change anything. */
 function tokenOk_(t) { return tokenScope_(t) === 'full'; }
+
+/**
+ * Own-account data (profile, avatar): the caller's own phone only.
+ * The owner token may act for any phone; a person's token only for its own uid.
+ */
+function ownPhoneOk_(b, sc, info) {
+  if (sc === 'full') return true;
+  var p = normPhone_(b.ph) || '';
+  return !!(p && info && info.uid && String(info.uid) === p);
+}

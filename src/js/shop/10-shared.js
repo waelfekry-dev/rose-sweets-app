@@ -462,7 +462,7 @@ function profCard(rows){return '<div style="background:#fff;border-radius:16px;m
 function avaGet(){try{return String(LS.get(AVK)||'')}catch(e){return ''}}
 
 function avaSync(){if(AVS)return;AVS=1;var ph='';try{ph=String(LS.get('sweets_ph')||'')}catch(e){};if(!ph)return;
- try{apiPost({action:'avaget',ph:ph}).then(function(r){if(r&&r.ok&&r.img){try{LS.set(AVK,r.img)}catch(e){};var el=$('profav');if(el)el.innerHTML=avaInner()}}).catch(function(){})}catch(e){}}
+ try{apiPost({action:'avaget',ph:ph,tok:AUTH.tok()||undefined}).then(function(r){if(r&&r.ok&&r.img){try{LS.set(AVK,r.img)}catch(e){};var el=$('profav');if(el)el.innerHTML=avaInner()}}).catch(function(){})}catch(e){}}
 
 function avaInner(){var a=avaGet();if(a)return '<img src="'+a+'" style="width:100%;height:100%;object-fit:cover;display:block" alt="">';try{avaSync()}catch(e){}
  return '<svg width="32" height="32" viewBox="0 0 24 24" fill="#ffffff"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2c-4.4 0-8 2.6-8 5.8V22h16v-2.2C20 16.6 16.4 14 12 14Z"/></svg>'}
@@ -474,7 +474,7 @@ function avaSave(f){var fr=new FileReader();fr.onload=function(){var im=new Imag
  if(!d)return;try{LS.set(AVK,d)}catch(e){}
  var el=$('profav');if(el)el.innerHTML=avaInner();
  var ph='';try{ph=String(LS.get('sweets_ph')||'')}catch(e){}
- try{apiPost({action:'avaset',ph:ph,img:d})}catch(e){}
+ try{apiPost({action:'avaset',ph:ph,img:d,tok:AUTH.tok()||undefined})}catch(e){}
  };im.src=fr.result};fr.readAsDataURL(f)}
 
 function myinfoOpen(){if(!AUTH.tok()){try{lgnShow('phone')}catch(e){}return}
@@ -482,7 +482,7 @@ function myinfoOpen(){if(!AUTH.tok()){try{lgnShow('phone')}catch(e){}return}
  var m=$('mi_msg');if(m){m.textContent='بنجيب بياناتك...';m.style.color=''}
  var ph='';try{ph=String(LS.get('sweets_ph')||'')}catch(e){}
  if($('mi_p'))$('mi_p').value=ph;
- try{apiPost({action:'custget',ph:ph}).then(function(r){
+ try{apiPost({action:'custget',ph:ph,tok:AUTH.tok()||undefined}).then(function(r){
    if(r&&r.ok){if($('mi_n'))$('mi_n').value=String(r.name||'');if($('mi_a'))$('mi_a').value=String(r.addr||'');if(m){m.textContent=''}}
    else if(m){m.style.color='#a00';m.textContent='مقدرناش نجيب البيانات، جرّب تاني.'}
  }).catch(function(){if(m)m.textContent='مفيش اتصال.'})}catch(e){}}

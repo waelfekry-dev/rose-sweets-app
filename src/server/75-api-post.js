@@ -87,12 +87,12 @@ if (b.action === 'rdping' || b.action === 'rdend') {
     if (b.action === 'logoget') return act_logoget(b, sc, info);
     var info = tokenInfo_(b.token), sc = info ? info.scope : '';
     if (b.action === 'fbadd') return act_fbadd(b, sc, info);
-    if (b.action === 'avaset') return act_avaset(b, sc, info);
-    if (b.action === 'avaget') return act_avaget(b, sc, info);
+    if (!sc) return json_({ok: false, error: 'auth'});
+    // a person's own profile and avatar: the handler itself checks the phone against the token (ownPhoneOk_)
     if (b.action === 'custprof') return act_custprof(b, sc, info);
     if (b.action === 'custget') return act_custget(b, sc, info);
-    // MOVE2
-    if (!sc) return json_({ok: false, error: 'auth'});
+    if (b.action === 'avaset') return act_avaset(b, sc, info);
+    if (b.action === 'avaget') return act_avaget(b, sc, info);
     if (sc === 'customer' && !/^(auth|logout|chpw|chemail|chemaildone)$/.test(b.action)) return json_({ok: false, error: 'scope'});
     // actions a read-only orders token may use
     if (b.action === 'auth') return act_auth(b, sc, info);
@@ -113,7 +113,7 @@ if (b.action === 'rdping' || b.action === 'rdend') {
     if (b.action === 'pushunreg') return act_pushunreg(b, sc, info);
     if (b.action === 'pushtest') return act_pushtest(b, sc, info);
     if (b.action === 'ordbak') return act_ordbak(b, sc, info);
-  if (b.action === 'orders') return act_orders(b, sc, info);
+    if (b.action === 'orders') return act_orders(b, sc, info);
     // own-account actions: the full owner token or a person's own token; the shared legacy login never qualifies
     if (b.action === 'chpw' || b.action === 'chemail' || b.action === 'chemaildone') {
       if (sc !== 'full' && !info.uid) return json_({ok: false, error: 'scope'});
