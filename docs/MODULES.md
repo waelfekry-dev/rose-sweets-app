@@ -44,7 +44,6 @@
 | `shop/mn-sec-tog` | `src/js/shop/features/mn-sec-tog.js` | `mnSecTog` |
 | `shop/pref-mute` | `src/js/shop/features/pref-mute.js` | `prefMute` |
 | `shop/help-open` | `src/js/shop/features/help-open.js` | `helpOpen` |
-| `shop/stg-upd` | `src/js/shop/features/stg-upd.js` |  |
 | `shop/sup-open` | `src/js/shop/features/sup-open.js` | `supOpen` |
 | `shop/soc-open2` | `src/js/shop/features/soc-open2.js` | `socOpen2` |
 | `shop/mnu` | `src/js/shop/features/mnu.js` | `mnu` |
@@ -63,7 +62,6 @@
 | `shop/nav-home` | `src/js/shop/features/nav-home.js` | `navHome` |
 | `shop/sw-toast` | `src/js/shop/features/sw-toast.js` | `swToast` |
 | `shop/cart-keep` | `src/js/shop/features/cart-keep.js` | `cartKeep` |
-| `shop/menu-upd` | `src/js/shop/features/menu-upd.js` |  |
 | `shop/app-upd` | `src/js/shop/features/app-upd.js` |  |
 | `shop/code-open` | `src/js/shop/features/code-open.js` | `codeOpen` |
 | `shop/xt-mode` | `src/js/shop/features/xt-mode.js` | `xtMode` |
